@@ -1,0 +1,91 @@
+### Clay Golem => Golem d'argile
+[T] Absorption de l'acide :: Chaque fois que le golem est soumis à des dégâts d'acide, il ne subit aucun dégât et récupère à la place un nombre de points de vie égal aux dégâts d'acide infligés.
+[T] Folie furieuse :: Chaque fois que le golem commence son tour avec 60 points de vie ou moins, lancez un d6. Sur un 6, le golem entre en folie furieuse. À chacun de ses tours, tant qu'il est en folie furieuse, il attaque la créature la plus proche qu'il peut voir. Si aucune créature n'est assez proche pour qu'il s'en approche et l'attaque, le golem attaque un objet, de préférence plus petit que lui. Une fois en folie furieuse, le golem le reste jusqu'à ce qu'il soit détruit ou qu'il récupère tous ses points de vie.
+[T] Forme immuable :: Le golem est immunisé contre tout sort ou effet qui modifierait sa forme.
+[T] Résistance à la magie :: Le golem a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Armes magiques :: Les attaques d'arme du golem sont magiques.
+[A] Attaques multiples :: Le golem effectue deux attaques de coup.
+[A] Coup :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 16 (2d10 + 5) dégâts contondants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Constitution DD 15, sinon son maximum de points de vie est réduit d'un montant égal aux dégâts subis. La cible meurt si cette attaque réduit son maximum de points de vie à 0. La réduction dure jusqu'à ce qu'elle soit annulée par le sort restauration supérieure ou une autre magie.
+[A] Hâte (recharge 5-6) :: Jusqu'à la fin de son prochain tour, le golem bénéficie magiquement d'un bonus de +2 à la CA, a l'avantage aux jets de sauvegarde de Dextérité et peut utiliser son attaque de coup par une action bonus.
+### Cloud Giant => Géant des nuages
+[T] Odorat aiguisé :: Le géant a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[T] Incantation innée :: La caractéristique d'incantation innée du géant est le Charisme. Il peut lancer les sorts suivants de manière innée, sans composantes matérielles :
+
+À volonté : détection de la magie, nappe de brouillard, lumière
+3/jour chacun : feuille morte, vol, foulée brumeuse, télékinésie
+1/jour chacun : contrôle du climat, forme gazeuse
+[A] Lancer :: Le géant tente de lancer une créature de taille P ou M située à 3 m ou moins de lui. La cible doit réussir un jet de sauvegarde de Dextérité DD 20, sinon elle est projetée jusqu'à 18 m à l'horizontale dans la direction choisie par le géant et retombe à terre, en subissant 1d8 dégâts contondants par tranche de 3 m parcourue.
+[A] Aura de vent :: Une aura magique de vent entoure le géant. L'aura est une sphère de 3 m de rayon qui dure tant que le géant maintient sa concentration (comme pour un sort). Tant que l'aura est active, le géant bénéficie d'un bonus de +2 à la CA contre les attaques d'arme à distance, et toutes les flammes nues dans l'aura s'éteignent, sauf si elles sont magiques.
+[A] Attaques multiples :: Le géant effectue deux attaques d'étoile du matin.
+[A] Étoile du matin :: Attaque d'arme au corps à corps : +12 au toucher, allonge 3 m, une cible. Touché : 21 (3d8 + 8) dégâts perforants.
+[A] Rocher :: Attaque d'arme à distance : +12 au toucher, portée 18/72 m, une cible. Touché : 30 (4d10 + 8) dégâts contondants.
+### Fire Giant => Géant du feu
+[A] Attaques multiples :: Le géant effectue deux attaques d'épée à deux mains.
+[A] Épée à deux mains :: Attaque d'arme au corps à corps : +11 au toucher, allonge 3 m, une cible. Touché : 28 (6d6 + 7) dégâts tranchants.
+[A] Rocher :: Attaque d'arme à distance : +11 au toucher, portée 18/72 m, une cible. Touché : 29 (4d10 + 7) dégâts contondants.
+### Glabrezu => Glabrezu
+[T] Incantation innée :: La caractéristique d'incantation du glabrezu est l'Intelligence (DD de sauvegarde des sorts 16). Le glabrezu peut lancer les sorts suivants de manière innée, sans composantes matérielles :
+À volonté : ténèbres, détection de la magie, dissipation de la magie
+1/jour chacun : confusion, vol, mot de pouvoir étourdissant
+[T] Résistance à la magie :: Le glabrezu a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[A] Attaques multiples :: Le glabrezu effectue quatre attaques : deux avec ses pinces et deux avec ses poings. Il peut aussi effectuer deux attaques avec ses pinces et lancer un sort.
+[A] Pince :: Attaque d'arme au corps à corps : +9 au toucher, allonge 3 m, une cible. Touché : 16 (2d10 + 5) dégâts contondants. Si la cible est une créature de taille M ou inférieure, elle est agrippée (DD 15 pour s'échapper). Le glabrezu a deux pinces, et chacune ne peut agripper qu'une seule cible.
+[A] Poing :: Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une cible. Touché : 7 (2d4 + 2) dégâts contondants.
+[A] Variante : convocation de démon (1/jour) :: Le démon choisit ce qu'il convoque et tente une convocation magique.
+Un glabrezu a 30 % de chances de convoquer 1d3 vrocks, 1d2 hezrous ou un glabrezu.
+Un démon convoqué apparaît dans un espace inoccupé situé à 18 m ou moins de celui qui l'a convoqué, agit comme son allié et ne peut pas convoquer d'autres démons. Il reste pendant 1 minute, jusqu'à ce que lui-même ou celui qui l'a convoqué meure, ou jusqu'à ce que ce dernier le congédie par une action.
+### Treant => Sylvanien
+[T] Apparence trompeuse :: Tant que le sylvanien reste immobile, il est impossible de le distinguer d'un arbre ordinaire.
+[T] Monstre de siège :: Le sylvanien inflige des dégâts doublés aux objets et aux structures.
+[A] Attaques multiples :: Le sylvanien effectue deux attaques de coup.
+[A] Coup :: Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une cible. Touché : 16 (3d6 + 6) dégâts contondants.
+[A] Rocher :: Attaque d'arme à distance : +10 au toucher, portée 18/54 m, une cible. Touché : 28 (4d10 + 6) dégâts contondants.
+[A] Animation des arbres (1/jour) :: Le sylvanien anime magiquement un ou deux arbres qu'il peut voir à 18 m ou moins de lui. Ces arbres ont les mêmes statistiques qu'un sylvanien, mais leurs valeurs d'Intelligence et de Charisme sont de 1, ils ne peuvent pas parler et ne disposent que de l'action Coup. Un arbre animé agit comme un allié du sylvanien. L'arbre reste animé pendant 1 jour ou jusqu'à ce qu'il meure, jusqu'à ce que le sylvanien meure ou se trouve à plus de 36 m de lui, ou jusqu'à ce que le sylvanien utilise une action bonus pour le rendre de nouveau inanimé. L'arbre prend alors racine si possible.
+### Young Blue Dragon => Jeune dragon bleu
+[A] Attaques multiples :: Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +9 au toucher, allonge 3 m, une cible. Touché : 16 (2d10 + 5) dégâts perforants plus 5 (1d10) dégâts de foudre.
+[A] Griffes :: Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une cible. Touché : 12 (2d6 + 5) dégâts tranchants.
+[A] Souffle de foudre (recharge 5-6) :: Le dragon exhale de la foudre sur une ligne de 18 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 16 ; elle subit 55 (10d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Young Silver Dragon => Jeune dragon d'argent
+[A] Attaques multiples :: Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 17 (2d10 + 6) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d6 + 6) dégâts tranchants.
+[A] Armes de souffle (recharge 5-6) :: Le dragon utilise l'une des armes de souffle suivantes.
+Souffle de froid. Le dragon exhale un souffle glacial dans un cône de 9 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 17 ; elle subit 54 (12d8) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle paralysant. Le dragon exhale un gaz paralysant dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 17, sinon elle est paralysée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+### Aboleth => Aboleth
+[T] Amphibie :: L'aboleth peut respirer à l'air libre et sous l'eau.
+[T] Nuage de mucus :: Sous l'eau, l'aboleth est entouré d'un mucus transformateur. Une créature qui touche l'aboleth, ou qui le touche avec une attaque au corps à corps en se trouvant à 1,50 m ou moins de lui, doit effectuer un jet de sauvegarde de Constitution DD 14. En cas d'échec, la créature est malade pendant 1d4 heures. La créature malade ne peut respirer que sous l'eau.
+[T] Télépathie sondeuse :: Si une créature communique par télépathie avec l'aboleth, celui-ci apprend ses désirs les plus profonds s'il peut la voir.
+[A] Attaques multiples :: L'aboleth effectue trois attaques de tentacule.
+[A] Tentacule :: Attaque d'arme au corps à corps : +9 au toucher, allonge 3 m, une cible. Touché : 12 (2d6 + 5) dégâts contondants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Constitution DD 14, sinon elle tombe malade. La maladie n'a aucun effet pendant 1 minute et peut être guérie par toute magie qui soigne les maladies. Au bout d'une minute, la peau de la créature malade devient translucide et visqueuse, la créature ne peut récupérer de points de vie que sous l'eau, et la maladie ne peut être guérie que par guérison ou un autre sort de niveau 6 ou supérieur qui soigne les maladies. Lorsque la créature se trouve hors de l'eau, elle subit 6 (1d12) dégâts d'acide toutes les 10 minutes, sauf si l'on humidifie sa peau avant que 10 minutes se soient écoulées.
+[A] Queue :: Attaque d'arme au corps à corps : +9 au toucher, allonge 3 m, une cible. Touché : 15 (3d6 + 5) dégâts contondants.
+[A] Asservissement (3/jour) :: L'aboleth cible une créature qu'il peut voir à 9 m ou moins de lui. La cible doit réussir un jet de sauvegarde de Sagesse DD 14, sinon elle est charmée magiquement par l'aboleth jusqu'à ce que celui-ci meure ou se trouve sur un autre plan d'existence que la cible. La cible charmée est sous le contrôle de l'aboleth et ne peut pas effectuer de réactions, et l'aboleth et la cible peuvent communiquer par télépathie quelle que soit la distance.
+Chaque fois que la cible charmée subit des dégâts, elle peut répéter le jet de sauvegarde. En cas de réussite, l'effet prend fin. Au plus une fois toutes les 24 heures, la cible peut aussi répéter le jet de sauvegarde lorsqu'elle se trouve à au moins 1,5 km de l'aboleth.
+[L] Détection :: L'aboleth effectue un test de Sagesse (Perception).
+[L] Coup de queue :: L'aboleth effectue une attaque de queue.
+[L] Absorption psychique (coûte 2 actions) :: Une créature charmée par l'aboleth subit 10 (3d6) dégâts psychiques, et l'aboleth récupère un nombre de points de vie égal aux dégâts subis.
+### Deva => Deva
+[T] Armes angéliques :: Les attaques d'arme du deva sont magiques. Lorsque le deva touche avec une arme, celle-ci inflige 4d8 dégâts radiants supplémentaires (inclus dans l'attaque).
+[T] Incantation innée :: La caractéristique d'incantation du deva est le Charisme (DD de sauvegarde des sorts 17). Le deva peut lancer les sorts suivants de manière innée, avec seulement des composantes verbales :
+À volonté : détection du mal et du bien
+1/jour chacun : communion, rappel à la vie
+[T] Résistance à la magie :: Le deva a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[A] Attaques multiples :: Le deva effectue deux attaques au corps à corps.
+[A] Masse d'armes :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d6 + 4) dégâts contondants plus 18 (4d8) dégâts radiants.
+[A] Toucher guérisseur (3/jour) :: Le deva touche une autre créature. La cible récupère magiquement 20 (4d8 + 2) points de vie et est libérée de toute malédiction, maladie, poison, cécité ou surdité.
+[A] Changement de forme :: Le deva se métamorphose magiquement en humanoïde ou en bête dont la puissance est inférieure ou égale à la sienne, ou reprend sa véritable forme. Il reprend sa véritable forme s'il meurt. L'équipement qu'il porte ou transporte est absorbé ou porté par la nouvelle forme (au choix du deva).
+Sous une nouvelle forme, le deva conserve ses statistiques de jeu et sa capacité à parler, mais sa CA, ses modes de déplacement, sa Force, sa Dextérité et ses sens particuliers sont remplacés par ceux de la nouvelle forme, et il gagne les statistiques et capacités de la nouvelle forme qu'il ne possède pas (à l'exception des aptitudes de classe, des actions légendaires et des actions d'antre).
+### Guardian Naga => Naga gardien
+[T] Reconstitution :: S'il meurt, le naga revient à la vie au bout de 1d6 jours et récupère tous ses points de vie. Seul un sort de souhait peut empêcher ce trait de fonctionner.
+[T] Incantation :: Le naga est un lanceur de sorts de niveau 11. Sa caractéristique d'incantation est la Sagesse (DD de sauvegarde des sorts 16, +8 au toucher pour les attaques de sort), et il n'a besoin que de composantes verbales pour lancer ses sorts. Il a préparé les sorts de clerc suivants :
+
+• Sorts mineurs (à volonté) : réparation, flamme sacrée, thaumaturgie
+• Niveau 1 (4 emplacements) : injonction, soins, bouclier de la foi
+• Niveau 2 (3 emplacements) : apaisement des émotions, immobilisation de personne
+• Niveau 3 (3 emplacements) : malédiction, clairvoyance
+• Niveau 4 (3 emplacements) : bannissement, liberté de mouvement
+• Niveau 5 (2 emplacements) : colonne de flamme, quête
+• Niveau 6 (1 emplacement) : vision suprême
+[A] Morsure :: Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une créature. Touché : 8 (1d8 + 4) dégâts perforants, et la cible doit effectuer un jet de sauvegarde de Constitution DD 15 ; elle subit 45 (10d8) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[A] Crachat de poison :: Attaque d'arme à distance : +8 au toucher, portée 4,50/9 m, une créature. Touché : la cible doit effectuer un jet de sauvegarde de Constitution DD 15 ; elle subit 45 (10d8) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
