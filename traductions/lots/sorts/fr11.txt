@@ -1,0 +1,165 @@
+### Animate Objects => Animation d'objets
+Des objets prennent vie sur votre ordre. Choisissez à portée jusqu'à dix objets non magiques qui ne sont ni portés ni transportés. Une cible de taille M compte pour deux objets, une cible de taille G pour quatre et une cible de taille TG pour huit. Vous ne pouvez pas animer d'objet de taille supérieure à TG. Chaque cible s'anime et devient une créature sous votre contrôle jusqu'à la fin du sort ou jusqu'à ce qu'elle tombe à 0 point de vie.
+
+Par une action bonus, vous pouvez donner mentalement un ordre à toute créature créée par ce sort si elle se trouve à 150 mètres ou moins de vous (si vous contrôlez plusieurs créatures, vous pouvez donner un ordre à n'importe lesquelles d'entre elles ou à toutes en même temps, en donnant le même ordre à chacune). Vous décidez de l'action que la créature effectuera et de l'endroit où elle se déplacera lors de son prochain tour, ou vous pouvez donner un ordre général, comme garder une salle ou un couloir particulier. Si vous ne donnez aucun ordre, la créature se contente de se défendre contre les créatures hostiles. Une fois l'ordre donné, la créature continue de le suivre jusqu'à ce que sa tâche soit accomplie.
+
+Statistiques des objets animés
+
+TP - PV : 20, CA : 18, attaque : +8 au toucher, 1d4 + 4 dégâts, For : 4, Dex : 18
+
+P - PV : 25, CA : 16, attaque : +6 au toucher, 1d8 + 2 dégâts, For : 6, Dex : 14
+
+M - PV : 40, CA : 13, attaque : +5 au toucher, 2d6 + 1 dégâts, For : 10, Dex : 12
+
+G - PV : 50, CA : 10, attaque : +6 au toucher, 2d10 + 2 dégâts, For : 14, Dex : 10
+
+TG - PV : 80, CA : 10, attaque : +8 au toucher, 2d12 + 4 dégâts, For : 18, Dex : 6
+
+Un objet animé est une créature artificielle dont la CA, les points de vie, les attaques, la Force et la Dextérité dépendent de sa taille. Sa Constitution est de 10, son Intelligence et sa Sagesse de 3, et son Charisme de 1. Sa vitesse est de 9 mètres ; si l'objet n'a pas de jambes ou d'autres appendices lui permettant de se déplacer, il a plutôt une vitesse de vol de 9 mètres et peut faire du surplace. Si l'objet est solidement fixé à une surface ou à un objet plus grand, comme une chaîne scellée dans un mur, sa vitesse est de 0. Il dispose de la vision aveugle dans un rayon de 9 mètres et il est aveugle au-delà. Lorsque l'objet animé tombe à 0 point de vie, il reprend sa forme d'objet d'origine, et tout excédent de dégâts est reporté sur cette forme.
+
+Si vous ordonnez à un objet d'attaquer, il peut effectuer une seule attaque au corps à corps contre une créature située à 1,50 mètre ou moins de lui. Il effectue une attaque de coup dont le bonus d'attaque et les dégâts contondants dépendent de sa taille. Le MD peut décider qu'un objet particulier inflige des dégâts tranchants ou perforants en raison de sa forme.
+
+Aux niveaux supérieurs : si vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, vous pouvez animer deux objets supplémentaires par niveau d'emplacement au-delà du niveau 5.
+
+### Antilife Shell => Coquille antivie
+Une barrière chatoyante de 3 mètres de rayon se forme autour de vous et se déplace avec vous, en restant centrée sur vous et en repoussant les créatures autres que les morts-vivants et les créatures artificielles.
+
+La barrière dure pour toute la durée du sort. Elle empêche une créature affectée de la traverser ou de passer le bras au travers. Une créature affectée peut lancer des sorts ou effectuer des attaques avec des armes à distance ou à allonge à travers la barrière.
+
+Si vous vous déplacez de telle sorte qu'une créature affectée est forcée de traverser la barrière, le sort prend fin.
+
+### Arcane Hand => Main de Bigby
+M: une coquille d'œuf et un gant en peau de serpent
+Vous créez une main de taille G, faite d'une force translucide et chatoyante, dans un espace inoccupé que vous pouvez voir à portée. La main dure pour toute la durée du sort et se déplace sur votre ordre, en imitant les mouvements de votre propre main.
+
+La main est un objet qui a une CA de 20 et un nombre de points de vie égal à votre maximum de points de vie. Si elle tombe à 0 point de vie, le sort prend fin. Elle a une Force de 26 (+8) et une Dextérité de 10 (+0). La main ne remplit pas son espace.
+
+Lorsque vous lancez le sort, puis par une action bonus lors de vos tours suivants, vous pouvez déplacer la main de 18 mètres au maximum, puis lui faire produire l'un des effets suivants.
+
+Poing serré. La main frappe une créature ou un objet situé à 1,50 mètre ou moins d'elle. Faites une attaque de sort au corps à corps pour la main en utilisant vos statistiques de jeu. En cas de réussite, la cible subit 4d8 dégâts de force.
+
+Main puissante. La main tente de pousser une créature située à 1,50 mètre ou moins d'elle dans la direction de votre choix. Effectuez un test avec la Force de la main, opposé au test de Force (Athlétisme) de la cible. Si la cible est de taille M ou inférieure, vous avez un avantage au test. En cas de réussite, la main repousse la cible de 1,50 mètre plus une distance égale à 1,50 mètre multiplié par le modificateur de votre caractéristique d'incantation. La main se déplace avec la cible pour rester à 1,50 mètre ou moins d'elle.
+
+Main agrippante. La main tente d'agripper une créature de taille TG ou inférieure située à 1,50 mètre ou moins d'elle. Vous utilisez la valeur de Force de la main pour résoudre l'empoignade. Si la cible est de taille M ou inférieure, vous avez un avantage au test. Tant que la main agrippe la cible, vous pouvez utiliser une action bonus pour que la main l'écrase. La cible subit alors des dégâts contondants égaux à 2d6 + le modificateur de votre caractéristique d'incantation.
+
+Main interposée. La main s'interpose entre vous et une créature de votre choix jusqu'à ce que vous lui donniez un autre ordre. La main se déplace pour rester entre vous et la cible, ce qui vous confère un abri partiel contre celle-ci. La cible ne peut pas traverser l'espace de la main si sa valeur de Force est inférieure ou égale à celle de la main. Si sa valeur de Force est supérieure, la cible peut se diriger vers vous en traversant l'espace de la main, mais cet espace est un terrain difficile pour elle.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, les dégâts de l'option poing serré augmentent de 2d8 et ceux de la main agrippante de 2d6 par niveau d'emplacement au-delà du niveau 5.
+
+### Awaken => Éveil
+M: une agate d'une valeur minimale de 1 000 po, que le sort consume
+Après avoir passé le temps d'incantation à tracer des chemins magiques dans une pierre précieuse, vous touchez une bête ou une plante de taille TG ou inférieure. La cible doit n'avoir aucune valeur d'Intelligence ou une Intelligence de 3 ou moins. La cible obtient une Intelligence de 10. Elle gagne aussi la capacité de parler une langue que vous connaissez. Si la cible est une plante, elle gagne la capacité de mouvoir ses branches, ses racines, ses lianes, ses vrilles, etc., ainsi que des sens similaires à ceux d'un humain. Votre MD choisit des statistiques adaptées à la plante éveillée, comme celles de l'arbuste éveillé ou de l'arbre éveillé.
+
+La bête ou la plante éveillée est charmée par vous pendant 30 jours, ou jusqu'à ce que vous ou vos compagnons lui fassiez du mal. Lorsque l'état charmé prend fin, la créature éveillée choisit de rester amicale envers vous ou non, selon la manière dont vous l'avez traitée pendant qu'elle était charmée.
+
+### Cloudkill => Brume mortelle
+Vous créez une sphère de brouillard toxique jaune-vert de 6 mètres de rayon centrée sur un point de votre choix à portée. Le brouillard contourne les angles. Il dure pour toute la durée du sort ou jusqu'à ce qu'un vent fort le disperse, ce qui met fin au sort. Sa zone est une zone à visibilité nulle.
+
+Lorsqu'une créature entre dans la zone du sort pour la première fois lors d'un tour, ou y commence son tour, elle doit effectuer un jet de sauvegarde de Constitution. Elle subit 5d8 dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Les créatures sont affectées même si elles retiennent leur souffle ou n'ont pas besoin de respirer.
+
+Le brouillard s'éloigne de vous de 3 mètres au début de chacun de vos tours, en roulant à la surface du sol. Les vapeurs, plus lourdes que l'air, descendent jusqu'au point le plus bas du terrain et se déversent même dans les ouvertures.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, les dégâts augmentent de 1d8 par niveau d'emplacement au-delà du niveau 5.
+
+### Commune => Communion
+M: de l'encens et une fiole d'eau bénite ou impie
+Vous contactez votre divinité ou un intermédiaire divin et posez jusqu'à trois questions auxquelles on peut répondre par oui ou par non. Vous devez poser vos questions avant la fin du sort. Vous recevez une réponse exacte à chaque question.
+
+Les êtres divins ne sont pas forcément omniscients : vous pouvez donc recevoir la réponse « incertain » si une question porte sur des informations qui dépassent les connaissances de la divinité. Si une réponse d'un seul mot risque d'être trompeuse ou contraire aux intérêts de la divinité, le MD peut répondre plutôt par une courte phrase.
+
+Si vous lancez ce sort deux fois ou plus avant la fin de votre prochain repos long, il y a, pour chaque incantation après la première, 25 % de chances cumulatives de n'obtenir aucune réponse. Le MD effectue ce jet en secret.
+
+### Commune with Nature => Communion avec la nature
+Vous ne faites plus qu'un avec la nature pendant un bref instant et obtenez des connaissances sur le territoire environnant. En extérieur, le sort vous renseigne sur le terrain dans un rayon de 4,5 kilomètres autour de vous. Dans les grottes et autres milieux souterrains naturels, le rayon est limité à 90 mètres. Le sort ne fonctionne pas là où la nature a été remplacée par des constructions, comme dans les donjons et les villes.
+
+Vous apprenez instantanément jusqu'à trois faits de votre choix concernant la zone, parmi les sujets suivants : le relief et les étendues d'eau ; les plantes, minéraux, animaux ou peuples dominants ; les célestes, fées, fiélons, élémentaires ou morts-vivants puissants ; l'influence d'autres plans d'existence ; les bâtiments.
+
+Par exemple, vous pourriez déterminer l'emplacement de morts-vivants puissants dans la zone, celui des principales sources d'eau potable et celui des villes voisines.
+
+### Cone of Cold => Cône de froid
+M: un petit cône de cristal ou de verre
+Un souffle d'air glacé jaillit de vos mains. Chaque créature située dans un cône de 18 mètres doit effectuer un jet de sauvegarde de Constitution. Une créature subit 8d8 dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Une créature tuée par ce sort devient une statue gelée jusqu'à ce qu'elle dégèle.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, les dégâts augmentent de 1d8 par niveau d'emplacement au-delà du niveau 5.
+
+### Conjure Elemental => Invocation d'élémentaire
+M: de l'encens allumé pour l'air, de l'argile molle pour la terre, du soufre et du phosphore pour le feu, ou de l'eau et du sable pour l'eau
+Vous appelez un serviteur élémentaire. Choisissez à portée une zone d'air, de terre, de feu ou d'eau qui remplit un cube de 3 mètres d'arête. Un élémentaire de puissance 5 ou inférieure, adapté à la zone choisie, apparaît dans un espace inoccupé situé à 3 mètres ou moins de celle-ci. Par exemple, un élémentaire du feu surgit d'un feu de joie, et un élémentaire de la terre s'élève du sol. L'élémentaire disparaît lorsqu'il tombe à 0 point de vie ou lorsque le sort prend fin.
+
+L'élémentaire est amical envers vous et vos compagnons pour la durée du sort. Lancez l'initiative de l'élémentaire, qui a ses propres tours. Il obéit à tous les ordres verbaux que vous lui donnez (aucune action requise de votre part). Si vous ne lui donnez aucun ordre, il se défend contre les créatures hostiles, mais n'effectue aucune autre action.
+
+Si votre concentration est rompue, l'élémentaire ne disparaît pas. Vous en perdez plutôt le contrôle : il devient hostile envers vous et vos compagnons, et il peut attaquer. Vous ne pouvez pas congédier un élémentaire incontrôlé, et il disparaît 1 heure après avoir été convoqué. Le MD dispose des statistiques de l'élémentaire.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, la puissance augmente de 1 par niveau d'emplacement au-delà du niveau 5.
+
+### Contact Other Plane => Contact avec les plans
+Vous entrez mentalement en contact avec un demi-dieu, l'esprit d'un sage mort depuis longtemps ou une autre entité mystérieuse d'un autre plan. Contacter cette intelligence extraplanaire peut éprouver votre esprit, voire le briser. Lorsque vous lancez ce sort, effectuez un jet de sauvegarde d'Intelligence DD 15. En cas d'échec, vous subissez 6d6 dégâts psychiques et vous êtes fou jusqu'à la fin de votre prochain repos long. Tant que vous êtes fou, vous ne pouvez pas effectuer d'actions, ne comprenez pas ce que disent les autres créatures, ne pouvez pas lire et ne prononcez que des paroles incohérentes. Un sort de restauration supérieure lancé sur vous met fin à cet effet.
+
+En cas de réussite, vous pouvez poser jusqu'à cinq questions à l'entité. Vous devez poser vos questions avant la fin du sort. Le MD répond à chaque question par un seul mot, comme « oui », « non », « peut-être », « jamais », « sans importance » ou « incertain » (si l'entité ne connaît pas la réponse). Si une réponse d'un seul mot risque d'être trompeuse, le MD peut répondre plutôt par une courte phrase.
+
+### Contagion => Contagion
+Votre contact transmet une maladie. Faites une attaque de sort au corps à corps contre une créature à votre allonge. En cas de réussite, vous infligez à la créature une maladie de votre choix parmi celles décrites ci-dessous.
+
+À la fin de chacun de ses tours, la cible doit effectuer un jet de sauvegarde de Constitution. Après trois échecs, les effets de la maladie durent pour toute la durée du sort, et la créature cesse d'effectuer ces jets. Après trois réussites, la créature guérit de la maladie et le sort prend fin.
+
+Comme ce sort provoque une maladie naturelle chez sa cible, tout effet qui guérit une maladie ou en atténue les effets s'y applique.
+
+Mal aveuglant : la douleur envahit l'esprit de la créature, et ses yeux deviennent d'un blanc laiteux. La créature a un désavantage aux tests et aux jets de sauvegarde de Sagesse, et elle est aveuglée.
+
+Fièvre répugnante : une fièvre violente envahit le corps de la créature. Elle a un désavantage aux tests et aux jets de sauvegarde de Force, ainsi qu'aux jets d'attaque qui utilisent la Force.
+
+Pourriture de la chair : la chair de la créature se décompose. Elle a un désavantage aux tests de Charisme et une vulnérabilité à tous les dégâts.
+
+Fièvre cérébrale : l'esprit de la créature devient fiévreux. Elle a un désavantage aux tests et aux jets de sauvegarde d'Intelligence, et elle se comporte en combat comme si elle était sous l'effet du sort confusion.
+
+Crise : la créature est prise de tremblements. Elle a un désavantage aux tests et aux jets de sauvegarde de Dextérité, ainsi qu'aux jets d'attaque qui utilisent la Dextérité.
+
+Fléau visqueux : la créature se met à saigner de manière incontrôlable. Elle a un désavantage aux tests et aux jets de sauvegarde de Constitution. De plus, chaque fois qu'elle subit des dégâts, elle est étourdie jusqu'à la fin de son prochain tour.
+
+### Creation => Création
+M: un minuscule morceau de matière du même type que l'objet que vous comptez créer
+Vous puisez des volutes de matière d'ombre dans Gisombre pour créer, à portée, un objet non vivant de matière végétale : tissu, corde, bois ou quelque chose de similaire. Vous pouvez aussi utiliser ce sort pour créer des objets minéraux comme de la pierre, du cristal ou du métal. L'objet créé ne doit pas dépasser un cube de 1,50 mètre d'arête, et il doit avoir une forme et une matière que vous avez déjà vues.
+
+La durée dépend de la matière de l'objet. Si l'objet est composé de plusieurs matières, utilisez la durée la plus courte.
+
+Matière - durée :
+Matière végétale - 1 jour
+Pierre/cristal - 12 heures
+Métaux précieux - 1 heure
+Gemmes - 10 minutes
+Adamantium/mithral - 1 minute
+
+Utiliser une matière créée par ce sort comme composante matérielle d'un autre sort fait échouer ce dernier.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, l'arête du cube augmente de 1,50 mètre par niveau d'emplacement au-delà du niveau 5.
+
+### Dispel Evil and Good => Dissipation du mal et du bien
+M: de l'eau bénite ou de la poudre d'argent et de fer
+Une énergie chatoyante vous entoure et vous protège des fées, des morts-vivants et des créatures venues d'au-delà du plan matériel. Pour la durée du sort, les célestes, les élémentaires, les fées, les fiélons et les morts-vivants ont un désavantage aux jets d'attaque contre vous. Vous pouvez mettre fin au sort prématurément en utilisant l'une des fonctions spéciales suivantes.
+
+Rupture d'enchantement : par une action, vous touchez une créature à votre allonge qui est charmée, effrayée ou possédée par un céleste, un élémentaire, une fée, un fiélon ou un mort-vivant. La créature touchée n'est plus charmée, effrayée ni possédée par de telles créatures.
+
+Renvoi : par une action, faites une attaque de sort au corps à corps contre un céleste, un élémentaire, une fée, un fiélon ou un mort-vivant à votre allonge. En cas de réussite, vous tentez de renvoyer la créature sur son plan d'origine. La créature doit réussir un jet de sauvegarde de Charisme, sinon elle est renvoyée sur son plan d'origine (si elle n'y est pas déjà). S'ils ne sont pas sur leur plan d'origine, les morts-vivants sont envoyés dans Gisombre et les fées dans la Féerie.
+
+### Dominate Person => Domination de personne
+Vous tentez d'envoûter un humanoïde que vous pouvez voir à portée. Il doit réussir un jet de sauvegarde de Sagesse ou être charmé par vous pour la durée du sort. Si vous ou des créatures qui vous sont amicales le combattez, il a un avantage à ce jet.
+
+Tant que la cible est charmée, vous partagez avec elle un lien télépathique, à condition que vous soyez tous deux sur le même plan d'existence. Vous pouvez utiliser ce lien pour donner des ordres à la créature tant que vous êtes conscient (aucune action requise), et elle fait de son mieux pour obéir. Vous pouvez indiquer une ligne de conduite simple et générale, comme « Attaque cette créature », « Cours là-bas » ou « Va chercher cet objet ». Si la créature accomplit l'ordre et ne reçoit pas d'autres instructions de votre part, elle se défend et se préserve de son mieux.
+
+Vous pouvez utiliser votre action pour prendre le contrôle total et précis de la cible. Jusqu'à la fin de votre prochain tour, la créature n'effectue que les actions que vous choisissez et ne fait rien que vous ne l'autorisiez à faire. Pendant ce temps, vous pouvez aussi faire utiliser une réaction à la créature, mais vous devez alors utiliser également votre propre réaction.
+
+Chaque fois que la cible subit des dégâts, elle effectue un nouveau jet de sauvegarde de Sagesse contre le sort. En cas de réussite, le sort prend fin.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort avec un emplacement de sort de niveau 6, la durée devient « concentration, jusqu'à 10 minutes ». Avec un emplacement de niveau 7, la durée devient « concentration, jusqu'à 1 heure ». Avec un emplacement de niveau 8 ou supérieur, la durée devient « concentration, jusqu'à 8 heures ».
+
+### Dream => Rêve
+M: une poignée de sable, une goutte d'encre et une plume d'écriture arrachée à un oiseau endormi
+Ce sort façonne les rêves d'une créature. Choisissez comme cible une créature que vous connaissez. La cible doit se trouver sur le même plan d'existence que vous. Les créatures qui ne dorment pas, comme les elfes, ne peuvent pas être contactées par ce sort. Vous, ou une créature consentante que vous touchez, entrez en transe et servez de messager. Pendant la transe, le messager est conscient de ce qui l'entoure, mais il ne peut ni agir ni se déplacer.
+
+Si la cible est endormie, le messager apparaît dans ses rêves et peut converser avec elle tant qu'elle reste endormie, pendant toute la durée du sort. Le messager peut aussi façonner le décor du rêve, en créant des paysages, des objets et d'autres images. Il peut sortir de sa transe à tout moment, ce qui met fin prématurément à l'effet du sort. La cible se souvient parfaitement du rêve à son réveil. Si la cible est éveillée lorsque vous lancez le sort, le messager le sait, et il peut soit mettre fin à la transe (et au sort), soit attendre que la cible s'endorme, moment où il apparaît dans ses rêves.
+
+Vous pouvez donner au messager une apparence monstrueuse et terrifiante aux yeux de la cible. Dans ce cas, le messager peut transmettre un message de dix mots au maximum, puis la cible doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec, les échos de cette monstruosité fantasmagorique engendrent un cauchemar qui dure tout le sommeil de la cible et l'empêche de tirer le moindre bénéfice de ce repos. De plus, au réveil, la cible subit 3d6 dégâts psychiques.
+
+Si vous possédez une partie du corps de la cible, une mèche de cheveux, une rognure d'ongle ou un fragment similaire, la cible effectue son jet de sauvegarde avec un désavantage.

@@ -36,6 +36,9 @@ def des(t):
     return sorted(re.sub(r"\s", "", d) for d in DES.findall(t))
 
 
+# Descriptions anglaises avec un paragraphe en double : on compare les dés sans tenir compte des répétitions
+DOUBLONS_SOURCE = {"Cloudkill", "Clairvoyance"}
+
 anglais = {s["Name"]: s for s in json.load(open(BASE + "/ogl_spells.json"))}
 resultat, erreurs, noms_fr = collections.OrderedDict(), [], {}
 for chemin in sorted(glob.glob(BASE + "/traductions/lots/sorts/fr*.txt")):
@@ -46,7 +49,9 @@ for chemin in sorted(glob.glob(BASE + "/traductions/lots/sorts/fr*.txt")):
         if fr["Name"].lower() in noms_fr:
             erreurs.append(f"{nom} : nom français « {fr['Name']} » déjà pris par {noms_fr[fr['Name'].lower()]}")
         noms_fr[fr["Name"].lower()] = nom
-        if des(en["Description"]) != des(fr["Description"]):
+        egal = (set(des(en["Description"])) == set(des(fr["Description"]))) if nom in DOUBLONS_SOURCE \
+            else des(en["Description"]) == des(fr["Description"])
+        if not egal:
             erreurs.append(f"{nom} : dés {des(en['Description'])} != {des(fr['Description'])}")
         if re.search(r"\b(ft|feet|foot|miles?|pounds?|inch|inches|gallons?)\b|\d pieds?\b", fr["Description"]):
             erreurs.append(f"{nom} : distance en pieds ou miles restante")
