@@ -1,0 +1,42 @@
+# Initiative Améliorée
+
+Version française et locale d'[Improved Initiative](https://github.com/cynicaloptimist/improved-initiative),
+le suivi de combat pour D&D 5e d'Evan Bailey (licence MIT, conservée dans le fichier `license`).
+
+Elle tourne sur votre propre PC, sans compte et sans internet pendant la partie. Les données (monstres,
+rencontres, héros) restent dans le navigateur, comme sur le site officiel.
+
+## Installation (une seule fois par PC)
+
+1. Installer **Node.js** (version LTS) depuis https://nodejs.org, options par défaut.
+2. Récupérer ce dépôt (Visual Studio : **Git > Cloner**, ou télécharger le ZIP depuis GitHub).
+3. Double-cliquer sur **`Installer.bat`**. Il faut internet pour cette étape (quelques minutes) :
+   il installe les dépendances, construit l'application et compile le lanceur.
+
+Après une mise à jour du dépôt (**Git > Tirer**), relancer `Installer.bat`.
+
+## Utilisation
+
+Double-cliquer sur **`Serveur InitiativeAmelioree.exe`** :
+
+| Bouton | Effet |
+| --- | --- |
+| **Activation locale** | Le site n'est accessible que depuis ce PC : http://localhost:8080 |
+| **Activation réseau** | Accessible aussi depuis une tablette, un téléphone ou un autre PC du même réseau, à l'adresse affichée (ex. http://192.168.1.20:8080) |
+| **Arrêter** | Coupe le serveur (il s'arrête aussi en fermant la fenêtre) |
+
+Le voyant indique l'état : gris = arrêté, orange = démarrage, vert = local, bleu = réseau.
+
+- La première activation réseau, Windows demande l'autorisation pour « Node.js » dans le pare-feu :
+  cocher **Réseaux privés** et accepter.
+- Le port (8080 par défaut) se change dans la fenêtre quand le serveur est arrêté.
+- Les données sont liées à l'adresse utilisée : `localhost:8080` et `192.168.1.20:8080` sont vues par le
+  navigateur comme deux sites différents. Utilisez toujours la même adresse sur un appareil donné, et
+  passez par **Settings > Account > Export / Import** pour transférer vos données.
+
+## Différences avec la version officielle
+
+- Pas de base de données ni de compte Patreon : tout reste dans le navigateur.
+- Le contenu Open5e (monstres tiers chargés depuis internet) est désactivé pour fonctionner hors ligne.
+  Les monstres et sorts OGL intégrés restent disponibles.
+- Le serveur écoute sur l'adresse choisie par le lanceur (variable `HOST`).

@@ -29,7 +29,16 @@ async function improvedInitiativeServer() {
 
   const defaultPort = parseInt(process.env.PORT || "80");
 
-  await server.listen(defaultPort);
+  // Initiative Améliorée : HOST=127.0.0.1 (cette machine seulement) ou 0.0.0.0 (réseau local)
+  const host = process.env.HOST;
+  await new Promise<void>((resolve, reject) => {
+    server.once("error", reject);
+    if (host) {
+      server.listen(defaultPort, host, () => resolve());
+    } else {
+      server.listen(defaultPort, () => resolve());
+    }
+  });
   console.log("Launched Improved Initiative server.");
 
   const io = new SocketIO.Server(server);
@@ -40,4 +49,13 @@ async function improvedInitiativeServer() {
   }
 }
 
-improvedInitiativeServer();
+improvedInitiativeServer().catch(error => {
+  if (error && error.code === "EADDRINUSE") {
+    console.error(
+      "ERREUR : le port " + (process.env.PORT || "80") + " est déjà utilisé par un autre programme."
+    );
+  } else {
+    console.error("ERREUR au démarrage du serveur :", error);
+  }
+  process.exit(1);
+});

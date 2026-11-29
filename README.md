@@ -1,3 +1,5 @@
+> **Initiative Améliorée** : version française et locale de ce projet. Mode d'emploi en français : [LISEZ-MOI.md](./LISEZ-MOI.md).
+
 # improved-initiative
 
 _Combat tracker for Dungeons and Dragons (D&amp;D) 5th Edition_

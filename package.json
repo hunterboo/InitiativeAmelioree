@@ -125,6 +125,11 @@
     "test:e2e": "grunt build_min && playwright test",
     "lint": "eslint . --ext .ts,.tsx",
     "lint-and-fix": "eslint . --ext .ts,.tsx --fix",
-    "copy-fonts": "cp -r ./node_modules/@fortawesome/fontawesome-free/webfonts/ ./public/webfonts/"
+    "copy-fonts": "node -e \"require('fs').cpSync('./node_modules/@fortawesome/fontawesome-free/webfonts', './public/webfonts', { recursive: true })\""
+  },
+  "config": {
+    "mongodbMemoryServer": {
+      "disablePostinstall": "1"
+    }
   }
 }

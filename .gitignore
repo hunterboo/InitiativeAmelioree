@@ -24,3 +24,7 @@ public/webfonts/*
 playwright-report/
 test-results/
 tmp
+
+# Initiative Améliorée
+*.exe
+lanceur.ini
