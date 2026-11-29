@@ -1,0 +1,153 @@
+### Find the Path => Orientation
+M: un ensemble d'instruments divinatoires (osselets, bâtonnets d'ivoire, cartes, dents ou runes gravées, par exemple) d'une valeur de 100 po et un objet provenant du lieu que vous souhaitez trouver
+Ce sort vous permet de trouver l'itinéraire physique le plus court et le plus direct vers un lieu fixe précis que vous connaissez bien, sur le même plan d'existence. Si vous nommez une destination située sur un autre plan d'existence, une destination mobile (comme une forteresse ambulante) ou une destination imprécise (comme « l'antre d'un dragon vert »), le sort échoue.
+
+Pour la durée du sort, tant que vous êtes sur le même plan d'existence que la destination, vous savez à quelle distance et dans quelle direction elle se trouve. Pendant le trajet, chaque fois que plusieurs chemins s'offrent à vous, vous déterminez automatiquement lequel est l'itinéraire le plus court et le plus direct (mais pas forcément le plus sûr) jusqu'à la destination.
+
+### Flesh to Stone => Pétrification
+M: une pincée de chaux, de l'eau et de la terre
+Vous tentez de changer en pierre une créature que vous pouvez voir à portée. Si le corps de la cible est fait de chair, la créature doit effectuer un jet de sauvegarde de Constitution. En cas d'échec, elle est entravée tandis que sa chair commence à durcir. En cas de réussite, la créature n'est pas affectée.
+
+Une créature entravée par ce sort doit effectuer un nouveau jet de sauvegarde de Constitution à la fin de chacun de ses tours. Si elle réussit trois jets contre ce sort, le sort prend fin. Si elle en rate trois, elle est changée en pierre et soumise à l'état pétrifié pour la durée du sort. Les réussites et les échecs n'ont pas besoin d'être consécutifs : notez les deux jusqu'à ce que la cible en accumule trois du même type.
+
+Si la créature est physiquement brisée pendant qu'elle est pétrifiée, elle souffre de difformités similaires si elle retrouve son état d'origine.
+
+Si vous maintenez votre concentration sur ce sort pendant toute la durée possible, la créature reste changée en pierre jusqu'à ce que l'effet soit annulé.
+
+### Forbiddance => Interdiction
+M: quelques gouttes d'eau bénite, de l'encens rare et de la poudre de rubis d'une valeur minimale de 1 000 po
+Vous créez une protection contre les voyages magiques qui couvre jusqu'à 3 600 mètres carrés de surface au sol, sur une hauteur de 9 mètres au-dessus du sol. Pour la durée du sort, les créatures ne peuvent pas se téléporter dans la zone ni utiliser de portails, comme ceux créés par le sort portail, pour y entrer. Le sort protège la zone contre les voyages planaires et empêche donc les créatures d'y accéder par le plan astral, le plan éthéré, la Féerie, Gisombre ou le sort changement de plan.
+
+De plus, le sort inflige des dégâts aux types de créatures que vous choisissez en le lançant. Choisissez un ou plusieurs des types suivants : célestes, élémentaires, fées, fiélons et morts-vivants. Lorsqu'une créature d'un type choisi entre dans la zone du sort pour la première fois lors d'un tour, ou y commence son tour, elle subit 5d10 dégâts radiants ou nécrotiques (au choix, lorsque vous lancez ce sort).
+
+Lorsque vous lancez ce sort, vous pouvez définir un mot de passe. Une créature qui prononce le mot de passe en entrant dans la zone ne subit aucun dégât du sort.
+
+La zone du sort ne peut pas chevaucher celle d'un autre sort d'interdiction. Si vous lancez interdiction chaque jour pendant 30 jours au même endroit, le sort dure jusqu'à ce qu'il soit dissipé, et les composantes matérielles sont consumées lors de la dernière incantation.
+
+### Freezing Sphere => Sphère glaciale d'Otiluke
+M: une petite sphère de cristal
+Un globe glacial d'énergie froide file du bout de vos doigts vers un point de votre choix à portée, où il explose en une sphère de 18 mètres de rayon. Chaque créature dans la zone doit effectuer un jet de sauvegarde de Constitution. En cas d'échec, elle subit 10d6 dégâts de froid. En cas de réussite, elle subit la moitié de ces dégâts.
+
+Si le globe frappe une étendue d'eau ou un liquide composé principalement d'eau (à l'exclusion des créatures faites d'eau), il gèle le liquide sur une profondeur de 15 centimètres et sur un carré de 9 mètres de côté. Cette glace dure 1 minute. Les créatures qui nageaient à la surface de l'eau gelée sont prises dans la glace. Une créature prise au piège peut utiliser une action pour effectuer un test de Force contre le DD de sauvegarde de votre sort afin de se libérer.
+
+Si vous le souhaitez, vous pouvez vous abstenir de lancer le globe une fois l'incantation terminée. Un petit globe de la taille d'une pierre de fronde, froid au toucher, apparaît alors dans votre main. À tout moment, vous ou une créature à qui vous donnez le globe pouvez le lancer (jusqu'à 12 mètres) ou le projeter avec une fronde (à la portée normale de la fronde). Il se brise à l'impact, avec le même effet qu'une incantation normale du sort. Vous pouvez aussi poser le globe sans le briser. Au bout d'une minute, si le globe ne s'est pas encore brisé, il explose.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou supérieur, les dégâts augmentent de 1d6 par niveau d'emplacement au-delà du niveau 6.
+
+### Globe of Invulnerability => Globe d'invulnérabilité
+M: une perle de verre ou de cristal qui se brise à la fin du sort
+Une barrière immobile, légèrement chatoyante, apparaît dans un rayon de 3 mètres autour de vous et persiste pour la durée du sort.
+
+Aucun sort de niveau 5 ou inférieur lancé depuis l'extérieur de la barrière ne peut affecter les créatures ou les objets qui s'y trouvent, même s'il est lancé avec un emplacement de sort de niveau supérieur. Un tel sort peut cibler des créatures et des objets situés dans la barrière, mais il n'a aucun effet sur eux. De même, la zone située dans la barrière est exclue des zones affectées par de tels sorts.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou supérieur, la barrière bloque les sorts d'un niveau supplémentaire par niveau d'emplacement au-delà du niveau 6.
+
+### Guards and Wards => Protections et sceaux
+M: de l'encens allumé, un peu de soufre et d'huile, une ficelle nouée, un peu de sang de mastodonte des ombres et une petite baguette d'argent d'une valeur minimale de 10 po
+Vous créez une protection qui couvre jusqu'à 225 mètres carrés de surface au sol (un carré de 15 mètres de côté, soit cent cases de 1,50 mètre ou vingt-cinq cases de 3 mètres). La zone protégée peut mesurer jusqu'à 6 mètres de haut et avoir la forme de votre choix. Vous pouvez protéger plusieurs étages d'une forteresse en répartissant la zone entre eux, à condition de pouvoir vous rendre à pied dans chaque zone contiguë pendant l'incantation.
+
+Lorsque vous lancez ce sort, vous pouvez désigner des individus qui ne seront pas affectés par tout ou partie des effets choisis. Vous pouvez aussi définir un mot de passe qui, prononcé à voix haute, immunise celui qui le prononce contre ces effets.
+
+Protections et sceaux crée les effets suivants dans la zone protégée.
+
+Couloirs : du brouillard emplit tous les couloirs protégés, qui deviennent des zones à visibilité nulle. De plus, à chaque intersection ou embranchement offrant un choix de direction, il y a 50 % de chances qu'une créature autre que vous croie aller dans la direction opposée à celle qu'elle choisit.
+
+Portes : toutes les portes de la zone protégée sont verrouillées magiquement, comme par un sort de verrou magique. De plus, vous pouvez recouvrir jusqu'à dix portes d'une illusion (équivalente à la fonction « objet illusoire » du sort illusion mineure) pour qu'elles ressemblent à de simples pans de mur.
+
+Escaliers : des toiles d'araignée emplissent tous les escaliers de la zone protégée de haut en bas, comme le sort toile d'araignée. Ces fils repoussent en 10 minutes s'ils sont brûlés ou arrachés tant que protections et sceaux dure.
+
+Autre effet de sort : vous pouvez placer l'un des effets magiques suivants, au choix, dans la zone protégée de la forteresse.
+
+• Placer des lumières dansantes dans quatre couloirs. Vous pouvez définir un programme simple que les lumières répètent tant que protections et sceaux dure.
+
+• Placer une bouche magique à deux endroits.
+
+• Placer un nuage puant à deux endroits. Les vapeurs apparaissent aux endroits que vous désignez ; elles reviennent dans les 10 minutes si le vent les disperse tant que protections et sceaux dure.
+
+• Placer une bourrasque permanente dans un couloir ou une pièce. Placer une suggestion à un endroit. Vous choisissez une zone de 1,50 mètre de côté au maximum, et toute créature qui entre dans la zone ou la traverse reçoit mentalement la suggestion.
+
+Toute la zone protégée émet une aura magique. Une dissipation de la magie lancée sur un effet précis ne supprime, en cas de réussite, que cet effet.
+
+Vous pouvez rendre une structure protégée de façon permanente en y lançant ce sort chaque jour pendant un an.
+
+### Harm => Mise à mal
+Vous libérez une maladie virulente sur une créature que vous pouvez voir à portée. La cible doit effectuer un jet de sauvegarde de Constitution. Elle subit 14d6 dégâts nécrotiques en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Les dégâts ne peuvent pas réduire les points de vie de la cible en dessous de 1. Si la cible échoue au jet de sauvegarde, son maximum de points de vie est réduit pendant 1 heure d'un montant égal aux dégâts nécrotiques subis. Tout effet qui guérit une maladie permet au maximum de points de vie de la créature de revenir à la normale avant la fin de ce délai.
+
+### Heal => Guérison
+Choisissez une créature que vous pouvez voir à portée. Une vague d'énergie positive traverse la créature, qui récupère 70 points de vie. Le sort met aussi fin à la cécité, à la surdité et à toutes les maladies qui affectent la cible. Ce sort n'a aucun effet sur les créatures artificielles et les morts-vivants.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou supérieur, les soins augmentent de 10 par niveau d'emplacement au-delà du niveau 6.
+
+### Heroes' Feast => Festin des héros
+M: un bol incrusté de gemmes d'une valeur minimale de 1 000 po, que le sort consume
+Vous faites apparaître un grand festin, avec des mets et des boissons magnifiques. Il faut 1 heure pour consommer le festin, qui disparaît au terme de ce délai ; ses effets bénéfiques ne se font sentir qu'une fois cette heure écoulée. Jusqu'à douze autres créatures peuvent prendre part au festin.
+
+Une créature qui prend part au festin en tire plusieurs bénéfices. Elle est guérie de toutes les maladies et de tous les poisons, devient immunisée contre le poison et l'état effrayé, et effectue tous ses jets de sauvegarde de Sagesse avec un avantage. Son maximum de points de vie augmente également de 2d10, et elle gagne le même nombre de points de vie. Ces bénéfices durent 24 heures.
+
+### Instant Summons => Convocation instantanée de Drawmij
+M: un saphir d'une valeur de 1 000 po
+Vous touchez un objet pesant 5 kg ou moins, dont la plus grande dimension ne dépasse pas 1,80 mètre. Le sort laisse une marque invisible à sa surface et inscrit de manière invisible le nom de l'objet sur le saphir qui sert de composante matérielle. Chaque fois que vous lancez ce sort, vous devez utiliser un saphir différent.
+
+À tout moment par la suite, vous pouvez utiliser votre action pour prononcer le nom de l'objet et écraser le saphir. L'objet apparaît instantanément dans votre main, quelles que soient les distances physiques ou planaires, et le sort prend fin.
+
+Si une autre créature tient ou transporte l'objet, écraser le saphir ne vous l'apporte pas, mais vous apprenez qui est la créature qui le possède et où elle se trouve approximativement à cet instant.
+
+Une dissipation de la magie ou un effet similaire appliqué avec succès au saphir met fin à l'effet de ce sort.
+
+### Irresistible Dance => Danse irrésistible d'Otto
+Choisissez une créature que vous pouvez voir à portée. La cible se met à danser sur place de manière comique, en traînant les pieds, en tapant du pied et en faisant des cabrioles pour la durée du sort. Les créatures qui ne peuvent pas être charmées sont immunisées contre ce sort.
+
+Une créature qui danse doit utiliser tout son déplacement pour danser sans quitter son espace, et elle a un désavantage aux jets de sauvegarde de Dextérité et aux jets d'attaque. Tant que la cible est affectée par ce sort, les autres créatures ont un avantage aux jets d'attaque contre elle. Par une action, une créature qui danse peut effectuer un jet de sauvegarde de Sagesse pour reprendre le contrôle d'elle-même. En cas de réussite, le sort prend fin.
+
+### Magic Jar => Possession
+M: une gemme, un cristal, un reliquaire ou un autre contenant ornemental d'une valeur minimale de 500 po
+Votre corps tombe dans un état catatonique tandis que votre âme le quitte et entre dans le contenant utilisé comme composante matérielle du sort. Tant que votre âme habite le contenant, vous êtes conscient de ce qui vous entoure comme si vous vous trouviez dans l'espace du contenant. Vous ne pouvez ni vous déplacer ni utiliser de réactions. La seule action que vous pouvez effectuer consiste à projeter votre âme jusqu'à 30 mètres hors du contenant, soit pour regagner votre corps vivant (ce qui met fin au sort), soit pour tenter de posséder le corps d'un humanoïde.
+
+Vous pouvez tenter de posséder tout humanoïde que vous pouvez voir à 30 mètres ou moins de vous (les créatures protégées par un sort de protection contre le mal et le bien ou de cercle magique ne peuvent pas être possédées). La cible doit effectuer un jet de sauvegarde de Charisme. En cas d'échec, votre âme entre dans le corps de la cible, et l'âme de celle-ci se retrouve piégée dans le contenant. En cas de réussite, la cible résiste à vos efforts, et vous ne pouvez plus tenter de la posséder pendant 24 heures.
+
+Une fois que vous possédez le corps d'une créature, vous le contrôlez. Vos statistiques de jeu sont remplacées par celles de la créature, mais vous conservez votre alignement et vos valeurs d'Intelligence, de Sagesse et de Charisme. Vous conservez le bénéfice de vos propres aptitudes de classe. Si la cible a des niveaux de classe, vous ne pouvez utiliser aucune de ses aptitudes de classe.
+
+Pendant ce temps, l'âme de la créature possédée peut percevoir son environnement depuis le contenant grâce à ses propres sens, mais elle ne peut ni se déplacer ni effectuer la moindre action.
+
+Lorsque vous possédez un corps, vous pouvez utiliser votre action pour regagner le contenant depuis le corps hôte, s'il se trouve à 30 mètres ou moins de vous, ce qui rend son âme à la créature hôte. Si le corps hôte meurt alors que vous l'occupez, la créature meurt, et vous devez effectuer un jet de sauvegarde de Charisme contre votre propre DD d'incantation. En cas de réussite, vous regagnez le contenant s'il se trouve à 30 mètres ou moins de vous. Sinon, vous mourez.
+
+Si le contenant est détruit ou si le sort prend fin, votre âme regagne immédiatement votre corps. Si votre corps se trouve à plus de 30 mètres de vous, ou s'il est mort lorsque vous tentez de le regagner, vous mourez. Si l'âme d'une autre créature se trouve dans le contenant lorsqu'il est détruit, elle regagne son corps s'il est vivant et à 30 mètres ou moins. Sinon, cette créature meurt.
+
+Lorsque le sort prend fin, le contenant est détruit.
+
+### Mass Suggestion => Suggestion de groupe
+M: une langue de serpent et un morceau de rayon de miel ou une goutte d'huile douce
+Vous suggérez une ligne de conduite (limitée à une ou deux phrases) et influencez magiquement jusqu'à douze créatures de votre choix que vous pouvez voir à portée et qui peuvent vous entendre et vous comprendre. Les créatures qui ne peuvent pas être charmées sont immunisées contre cet effet. La suggestion doit être formulée de manière à rendre la ligne de conduite raisonnable. Demander à la créature de se poignarder, de se jeter sur une lance, de s'immoler ou de commettre un autre acte manifestement nuisible annule automatiquement l'effet du sort.
+
+Chaque cible doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec, elle suit de son mieux la ligne de conduite que vous avez décrite. La ligne de conduite suggérée peut se poursuivre pendant toute la durée du sort. Si l'activité suggérée peut être accomplie en moins de temps, le sort prend fin lorsque la cible a terminé ce qu'on lui a demandé.
+
+Vous pouvez aussi préciser des conditions qui déclencheront une activité particulière pendant la durée du sort. Par exemple, vous pouvez suggérer à un groupe de soldats de donner tout leur argent au premier mendiant qu'ils rencontreront. Si la condition n'est pas remplie avant la fin du sort, l'activité n'est pas accomplie.
+
+Si vous ou l'un de vos compagnons infligez des dégâts à une créature affectée par ce sort, le sort prend fin pour elle.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort avec un emplacement de sort de niveau 7, la durée est de 10 jours. Avec un emplacement de niveau 8, elle est de 30 jours. Avec un emplacement de niveau 9, elle est d'un an et un jour.
+
+### Move Earth => Glissement de terrain
+M: une lame de fer et un petit sac contenant un mélange de terres (argile, terreau et sable)
+Choisissez à portée une zone de terrain qui ne dépasse pas 12 mètres de côté. Pour la durée du sort, vous pouvez remodeler à votre guise la terre, le sable ou l'argile de la zone. Vous pouvez élever ou abaisser le niveau de la zone, creuser ou combler une tranchée, élever ou aplanir un mur, ou former un pilier. L'ampleur de ces changements ne peut pas dépasser la moitié de la plus grande dimension de la zone. Ainsi, si vous affectez un carré de 12 mètres de côté, vous pouvez créer un pilier de 6 mètres de haut au maximum, élever ou abaisser le niveau du carré de 6 mètres au maximum, creuser une tranchée de 6 mètres de profondeur au maximum, etc. Il faut 10 minutes pour que ces changements soient achevés.
+
+À la fin de chaque période de 10 minutes de concentration sur le sort, vous pouvez choisir une nouvelle zone de terrain à affecter.
+
+Comme la transformation du terrain se fait lentement, les créatures présentes dans la zone ne peuvent généralement pas être piégées ou blessées par les mouvements du sol.
+
+Ce sort ne peut pas manipuler la pierre naturelle ni les constructions en pierre. Les rochers et les structures se déplacent pour s'adapter au nouveau terrain. Si la façon dont vous remodelez le terrain rend une structure instable, celle-ci peut s'effondrer.
+
+De même, ce sort n'affecte pas directement la croissance des plantes. La terre déplacée emporte les plantes avec elle.
+
+### Planar Ally => Allié planaire
+Vous implorez l'aide d'une entité d'un autre monde. Cet être doit vous être connu : un dieu, un primordial, un prince démon ou un autre être d'une puissance cosmique. Cette entité vous envoie, pour vous aider, un céleste, un élémentaire ou un fiélon qui lui est loyal, et le fait apparaître dans un espace inoccupé à portée. Si vous connaissez le nom d'une créature précise, vous pouvez le prononcer en lançant ce sort pour la demander, mais vous pouvez tout de même obtenir une autre créature (au choix du MD).
+
+Lorsque la créature apparaît, elle n'est contrainte à aucun comportement particulier. Vous pouvez lui demander d'accomplir un service en échange d'une rétribution, mais elle n'est pas obligée d'accepter. La tâche demandée peut être simple (« Fais-nous traverser le gouffre en volant » ou « Aide-nous à livrer une bataille ») ou complexe (« Espionne nos ennemis » ou « Protège-nous pendant notre incursion dans le donjon »). Vous devez pouvoir communiquer avec la créature pour négocier ses services.
+
+La rétribution peut prendre des formes variées. Un céleste peut exiger un don important d'or ou d'objets magiques à un temple allié, tandis qu'un fiélon peut réclamer un sacrifice vivant ou un trésor. Certaines créatures peuvent échanger leurs services contre une quête que vous accomplissez.
+
+En règle générale, une tâche qui se mesure en minutes exige une rétribution de 100 po par minute. Une tâche qui se mesure en heures exige 1 000 po par heure. Et une tâche qui se mesure en jours (10 jours au maximum) exige 10 000 po par jour. Le MD peut ajuster ces rétributions selon les circonstances dans lesquelles vous lancez le sort. Si la tâche correspond aux valeurs de la créature, la rétribution peut être réduite de moitié, voire supprimée. Les tâches sans danger n'exigent généralement que la moitié de la rétribution suggérée, tandis que les tâches particulièrement dangereuses peuvent exiger davantage. Les créatures acceptent rarement des tâches qui semblent suicidaires.
+
+Une fois la tâche accomplie, ou à l'expiration de la durée de service convenue, la créature retourne sur son plan d'origine après vous en avoir rendu compte, si la tâche s'y prête et si c'est possible. Si vous ne parvenez pas à vous entendre sur le prix de ses services, la créature retourne immédiatement sur son plan d'origine.
+
+Une créature enrôlée dans votre groupe compte comme l'un de ses membres et reçoit une part entière des points d'expérience accordés.
