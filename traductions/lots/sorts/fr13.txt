@@ -1,0 +1,127 @@
+### Seeming => Apparence trompeuse
+Ce sort vous permet de modifier l'apparence d'un nombre quelconque de créatures que vous pouvez voir à portée. Vous donnez à chaque cible choisie une nouvelle apparence illusoire. Une cible non consentante peut effectuer un jet de sauvegarde de Charisme ; en cas de réussite, elle n'est pas affectée par ce sort.
+
+Le sort déguise l'apparence physique ainsi que les vêtements, l'armure, les armes et l'équipement. Vous pouvez faire paraître chaque créature 30 centimètres plus petite ou plus grande, et la faire sembler mince, grosse ou entre les deux. Vous ne pouvez pas changer la morphologie d'une cible : vous devez choisir une forme qui a la même disposition de membres. Pour le reste, l'étendue de l'illusion est à votre discrétion. Le sort dure pour toute sa durée, à moins que vous n'utilisiez votre action pour y mettre fin plus tôt.
+
+Les changements opérés par ce sort ne résistent pas à un examen physique. Par exemple, si vous ajoutez un chapeau à la tenue d'une créature, les objets traversent le chapeau, et quiconque le touche ne sentira rien ou sentira la tête et les cheveux de la créature. Si vous paraissez plus mince que vous ne l'êtes, la main de quelqu'un qui tend le bras pour vous toucher vous heurtera alors qu'elle semble encore être dans le vide.
+
+Une créature peut utiliser son action pour examiner une cible et effectuer un test d'Intelligence (Investigation) contre le DD de sauvegarde de votre sort. En cas de réussite, elle se rend compte que la cible est déguisée.
+
+### Telekinesis => Télékinésie
+Vous gagnez la capacité de déplacer ou de manipuler des créatures ou des objets par la pensée. Lorsque vous lancez le sort, puis par une action à chaque round pendant sa durée, vous pouvez exercer votre volonté sur une créature ou un objet que vous pouvez voir à portée, ce qui produit l'effet approprié ci-dessous. Vous pouvez affecter la même cible round après round, ou en choisir une nouvelle à tout moment. Si vous changez de cible, la précédente n'est plus affectée par le sort.
+
+Créature : vous pouvez tenter de déplacer une créature de taille TG ou inférieure. Effectuez un test de caractéristique avec votre caractéristique d'incantation, opposé au test de Force de la créature. Si vous remportez l'opposition, vous déplacez la créature de 9 mètres au maximum dans n'importe quelle direction, y compris vers le haut, mais pas au-delà de la portée du sort. Jusqu'à la fin de votre prochain tour, la créature est entravée par votre emprise télékinésique. Une créature soulevée reste suspendue dans les airs.
+
+Lors des rounds suivants, vous pouvez utiliser votre action pour tenter de maintenir votre emprise télékinésique sur la créature en répétant l'opposition.
+
+Objet : vous pouvez tenter de déplacer un objet pesant jusqu'à 500 kg. Si l'objet n'est ni porté ni transporté, vous le déplacez automatiquement de 9 mètres au maximum dans n'importe quelle direction, mais pas au-delà de la portée du sort.
+
+Si l'objet est porté ou transporté par une créature, vous devez effectuer un test de caractéristique avec votre caractéristique d'incantation, opposé au test de Force de cette créature. En cas de réussite, vous arrachez l'objet à la créature et pouvez le déplacer de 9 mètres au maximum dans n'importe quelle direction, mais pas au-delà de la portée du sort.
+
+Votre emprise télékinésique vous permet un contrôle précis des objets : manipuler un outil simple, ouvrir une porte ou un contenant, ranger ou récupérer un objet dans un contenant ouvert, ou verser le contenu d'une fiole.
+
+### Telepathic Bond => Lien télépathique de Rary
+M: des morceaux de coquilles d'œufs de deux espèces différentes de créatures
+Vous forgez un lien télépathique entre un maximum de huit créatures consentantes de votre choix à portée, reliant psychiquement chacune d'elles à toutes les autres pour la durée du sort. Les créatures dont la valeur d'Intelligence est de 2 ou moins ne sont pas affectées par ce sort.
+
+Jusqu'à la fin du sort, les cibles peuvent communiquer par télépathie grâce au lien, qu'elles aient une langue commune ou non. La communication est possible quelle que soit la distance, mais elle ne peut pas s'étendre à d'autres plans d'existence.
+
+### Teleportation Circle => Cercle de téléportation
+M: des craies et des encres rares imprégnées de pierres précieuses d'une valeur de 50 po, que le sort consume
+En lançant le sort, vous tracez au sol un cercle de 3 mètres de diamètre, gravé de symboles qui relient votre emplacement à un cercle de téléportation permanent de votre choix, dont vous connaissez la séquence de symboles et qui se trouve sur le même plan d'existence que vous. Un portail chatoyant s'ouvre dans le cercle que vous avez tracé et reste ouvert jusqu'à la fin de votre prochain tour. Toute créature qui entre dans le portail apparaît instantanément à 1,50 mètre ou moins du cercle de destination, ou dans l'espace inoccupé le plus proche si cet espace est occupé.
+
+De nombreux grands temples, guildes et autres lieux importants possèdent des cercles de téléportation permanents gravés quelque part dans leur enceinte. Chacun de ces cercles comprend une séquence de symboles unique : une suite de runes magiques disposées selon un motif particulier. Lorsque vous obtenez la capacité de lancer ce sort, vous apprenez les séquences de symboles de deux destinations du plan matériel, déterminées par le MD. Vous pouvez apprendre d'autres séquences au cours de vos aventures. Vous pouvez mémoriser une nouvelle séquence après l'avoir étudiée pendant 1 minute.
+
+Vous pouvez créer un cercle de téléportation permanent en lançant ce sort au même endroit chaque jour pendant un an. Vous n'avez pas besoin d'utiliser le cercle pour vous téléporter lorsque vous lancez le sort de cette manière.
+
+### Tree Stride => Voie végétale
+Vous gagnez la capacité d'entrer dans un arbre et de vous déplacer de l'intérieur de celui-ci jusqu'à l'intérieur d'un autre arbre de la même espèce, situé à 150 mètres ou moins. Les deux arbres doivent être vivants et au moins de votre taille. Vous devez utiliser 1,50 mètre de déplacement pour entrer dans un arbre. Vous connaissez instantanément l'emplacement de tous les autres arbres de la même espèce situés à 150 mètres ou moins et, dans le cadre du déplacement utilisé pour entrer dans l'arbre, vous pouvez passer dans l'un de ces arbres ou ressortir de celui dans lequel vous vous trouvez. Vous apparaissez à l'endroit de votre choix, à 1,50 mètre ou moins de l'arbre de destination, en utilisant 1,50 mètre de déplacement supplémentaire. S'il ne vous reste plus de déplacement, vous apparaissez à 1,50 mètre ou moins de l'arbre dans lequel vous êtes entré.
+
+Vous pouvez utiliser cette capacité de transport une fois par round pendant la durée du sort. Vous devez terminer chaque tour hors d'un arbre.
+
+### Wall of Force => Mur de force
+M: une pincée de poudre obtenue en broyant une pierre précieuse transparente
+Un mur de force invisible apparaît en un point de votre choix à portée. Le mur apparaît dans l'orientation de votre choix : barrière horizontale, verticale ou inclinée. Il peut flotter librement ou reposer sur une surface solide. Vous pouvez lui donner la forme d'un dôme hémisphérique ou d'une sphère de 3 mètres de rayon au maximum, ou celle d'une surface plane composée de dix panneaux de 3 mètres sur 3 mètres. Chaque panneau doit être contigu à un autre. Quelle que soit sa forme, le mur a une épaisseur de 6 millimètres. Il dure pour toute la durée du sort. Si le mur traverse l'espace d'une créature lorsqu'il apparaît, la créature est repoussée d'un côté du mur (de votre choix).
+
+Rien ne peut traverser physiquement le mur. Il est immunisé contre tous les dégâts et ne peut pas être dissipé par dissipation de la magie. Un sort de désintégration le détruit cependant instantanément. Le mur s'étend aussi dans le plan éthéré, ce qui bloque les déplacements éthérés à travers lui.
+
+### Wall of Stone => Mur de pierre
+M: un petit bloc de granit
+Un mur non magique de pierre massive apparaît en un point de votre choix à portée. Le mur a une épaisseur de 15 centimètres et se compose de dix panneaux de 3 mètres sur 3 mètres. Chaque panneau doit être contigu à au moins un autre panneau. Vous pouvez aussi créer des panneaux de 3 mètres sur 6 mètres qui n'ont que 7,5 centimètres d'épaisseur.
+
+Si le mur traverse l'espace d'une créature lorsqu'il apparaît, la créature est repoussée d'un côté du mur (de votre choix). Si une créature devait se retrouver entourée de tous côtés par le mur (ou par le mur et une autre surface solide), elle peut effectuer un jet de sauvegarde de Dextérité. En cas de réussite, elle peut utiliser sa réaction pour se déplacer d'une distance égale à sa vitesse afin de ne plus être enfermée par le mur.
+
+Le mur peut avoir la forme que vous souhaitez, mais il ne peut pas occuper le même espace qu'une créature ou un objet. Il n'a pas besoin d'être vertical ni de reposer sur des fondations solides. Il doit cependant se fondre dans de la pierre existante et y être solidement soutenu. Vous pouvez ainsi utiliser ce sort pour franchir un gouffre ou créer une rampe.
+
+Si vous créez une travée de plus de 6 mètres de long, vous devez réduire de moitié la taille de chaque panneau pour créer des supports. Vous pouvez façonner grossièrement le mur pour créer des créneaux, des remparts, etc.
+
+Le mur est un objet en pierre qui peut être endommagé, et donc percé. Chaque panneau a une CA de 15 et 30 points de vie par tranche de 2,5 centimètres d'épaisseur. Réduire un panneau à 0 point de vie le détruit et peut, à la discrétion du MD, provoquer l'effondrement des panneaux qui lui sont reliés.
+
+Si vous maintenez votre concentration sur ce sort pendant toute sa durée, le mur devient permanent et ne peut pas être dissipé. Sinon, le mur disparaît à la fin du sort.
+
+### Blade Barrier => Barrière de lames
+Vous créez un mur vertical de lames tourbillonnantes, tranchantes comme des rasoirs, faites d'énergie magique. Le mur apparaît à portée et dure pour toute la durée du sort. Vous pouvez créer un mur droit de 30 mètres de long, 6 mètres de haut et 1,50 mètre d'épaisseur au maximum, ou un mur circulaire de 18 mètres de diamètre, 6 mètres de haut et 1,50 mètre d'épaisseur au maximum. Le mur confère un abri important aux créatures situées derrière lui, et son espace est un terrain difficile.
+
+Lorsqu'une créature entre dans la zone du mur pour la première fois lors d'un tour, ou y commence son tour, elle doit effectuer un jet de sauvegarde de Dextérité. En cas d'échec, elle subit 6d10 dégâts tranchants. En cas de réussite, elle subit la moitié de ces dégâts.
+
+### Chain Lightning => Chaîne d'éclairs
+M: un peu de fourrure, un morceau d'ambre, de verre ou une baguette de cristal, et trois épingles d'argent
+Vous créez un éclair qui file vers une cible de votre choix que vous pouvez voir à portée. Trois éclairs jaillissent ensuite de cette cible vers un maximum de trois autres cibles, chacune devant se trouver à 9 mètres ou moins de la première. Une cible peut être une créature ou un objet, et elle ne peut être ciblée que par un seul des éclairs.
+
+Une cible doit effectuer un jet de sauvegarde de Dextérité. Elle subit 10d8 dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou supérieur, un éclair supplémentaire jaillit de la première cible vers une autre cible par niveau d'emplacement au-delà du niveau 6.
+
+### Circle of Death => Cercle de mort
+M: la poudre d'une perle noire broyée d'une valeur minimale de 500 po
+Une sphère d'énergie négative de 18 mètres de rayon se propage en ondulant à partir d'un point à portée. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution. Une cible subit 8d6 dégâts nécrotiques en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou supérieur, les dégâts augmentent de 2d6 par niveau d'emplacement au-delà du niveau 6.
+
+### Conjure Fey => Invocation de fée
+Vous convoquez une fée de puissance 6 ou inférieure, ou un esprit féerique qui prend la forme d'une bête de puissance 6 ou inférieure. Elle apparaît dans un espace inoccupé que vous pouvez voir à portée. La fée disparaît lorsqu'elle tombe à 0 point de vie ou lorsque le sort prend fin.
+
+La fée est amicale envers vous et vos compagnons pour la durée du sort. Lancez l'initiative de la créature, qui a ses propres tours. Elle obéit à tous les ordres verbaux que vous lui donnez (aucune action requise de votre part), tant qu'ils ne vont pas à l'encontre de son alignement. Si vous ne lui donnez aucun ordre, elle se défend contre les créatures hostiles, mais n'effectue aucune autre action.
+
+Si votre concentration est rompue, la fée ne disparaît pas. Vous en perdez plutôt le contrôle : elle devient hostile envers vous et vos compagnons, et elle peut attaquer. Vous ne pouvez pas congédier une fée incontrôlée, et elle disparaît 1 heure après avoir été convoquée. Le MD dispose des statistiques de la fée.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou supérieur, la puissance augmente de 1 par niveau d'emplacement au-delà du niveau 6.
+
+### Contingency => Contingence
+M: une statuette de vous-même sculptée dans l'ivoire et ornée de gemmes d'une valeur minimale de 1 500 po
+Choisissez un sort de niveau 5 ou inférieur que vous pouvez lancer, dont le temps d'incantation est de 1 action et qui peut vous cibler. Vous lancez ce sort, appelé sort contingent, dans le cadre de l'incantation de contingence, en dépensant des emplacements de sort pour les deux, mais le sort contingent ne prend pas effet. Il prend plutôt effet lorsqu'une certaine circonstance se produit. Vous décrivez cette circonstance en lançant les deux sorts. Par exemple, une contingence lancée avec respiration aquatique peut stipuler que respiration aquatique prend effet lorsque vous êtes submergé par de l'eau ou un liquide similaire.
+
+Le sort contingent prend effet immédiatement après que la circonstance s'est produite pour la première fois, que vous le vouliez ou non, puis contingence prend fin.
+
+Le sort contingent ne prend effet que sur vous, même s'il peut normalement cibler d'autres créatures. Vous ne pouvez avoir qu'un seul sort de contingence actif à la fois. Si vous lancez de nouveau ce sort, l'effet de l'autre sort de contingence prend fin. De plus, contingence prend fin si sa composante matérielle n'est plus sur vous.
+
+### Create Undead => Création de mort-vivant
+M: un pot d'argile rempli de terre de tombe, un pot d'argile rempli d'eau saumâtre et, pour chaque cadavre, une pierre d'onyx noir de 150 po
+Vous ne pouvez lancer ce sort que la nuit. Choisissez à portée jusqu'à trois cadavres d'humanoïdes de taille M ou P. Chaque cadavre devient une goule sous votre contrôle. (Le MD dispose des statistiques de jeu de ces créatures.)
+
+Par une action bonus à chacun de vos tours, vous pouvez donner mentalement un ordre à toute créature animée par ce sort si elle se trouve à 36 mètres ou moins de vous (si vous contrôlez plusieurs créatures, vous pouvez donner un ordre à n'importe lesquelles d'entre elles ou à toutes en même temps, en donnant le même ordre à chacune). Vous décidez de l'action que la créature effectuera et de l'endroit où elle se déplacera lors de son prochain tour, ou vous pouvez donner un ordre général, comme garder une salle ou un couloir particulier. Si vous ne donnez aucun ordre, la créature se contente de se défendre contre les créatures hostiles. Une fois l'ordre donné, la créature continue de le suivre jusqu'à ce que sa tâche soit accomplie.
+
+La créature est sous votre contrôle pendant 24 heures, après quoi elle cesse d'obéir aux ordres que vous lui avez donnés. Pour garder le contrôle de la créature pendant 24 heures de plus, vous devez lancer ce sort sur elle avant la fin de la période de 24 heures en cours. Cette utilisation du sort réaffirme votre contrôle sur un maximum de trois créatures que vous avez animées avec ce sort, au lieu d'en animer de nouvelles.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort avec un emplacement de sort de niveau 7, vous pouvez animer quatre goules ou réaffirmer votre contrôle sur elles. Avec un emplacement de niveau 8, vous pouvez animer cinq goules ou deux blêmes ou nécrophages, ou réaffirmer votre contrôle sur eux. Avec un emplacement de niveau 9, vous pouvez animer six goules, trois blêmes ou nécrophages, ou deux momies, ou réaffirmer votre contrôle sur eux.
+
+### Disintegrate => Désintégration
+M: une magnétite et une pincée de poussière
+Un mince rayon vert jaillit de votre doigt pointé vers une cible que vous pouvez voir à portée. La cible peut être une créature, un objet ou une création de force magique, comme le mur créé par mur de force.
+
+Une créature ciblée par ce sort doit effectuer un jet de sauvegarde de Dextérité. En cas d'échec, la cible subit 10d6+40 dégâts de force. Si ces dégâts réduisent la cible à 0 point de vie, elle est désintégrée.
+
+Une créature désintégrée et tout ce qu'elle porte et transporte, à l'exception des objets magiques, sont réduits à un petit tas de fine poussière grise. La créature ne peut être ramenée à la vie que par un sort de résurrection suprême ou de souhait.
+
+Ce sort désintègre automatiquement un objet non magique de taille G ou inférieure, ou une création de force magique. Si la cible est un objet ou une création de force de taille TG ou supérieure, ce sort en désintègre une portion correspondant à un cube de 3 mètres d'arête. Un objet magique n'est pas affecté par ce sort.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou supérieur, les dégâts augmentent de 3d6 par niveau d'emplacement au-delà du niveau 6.
+
+### Eyebite => Mauvais œil
+Pour la durée du sort, vos yeux deviennent un vide d'encre empli d'un pouvoir terrible. Une créature de votre choix que vous pouvez voir à 18 mètres ou moins de vous doit réussir un jet de sauvegarde de Sagesse, sinon elle est affectée, pour la durée du sort, par l'un des effets suivants de votre choix. À chacun de vos tours jusqu'à la fin du sort, vous pouvez utiliser votre action pour cibler une autre créature, mais vous ne pouvez pas cibler de nouveau une créature qui a réussi un jet de sauvegarde contre cette incantation de mauvais œil.
+
+Endormi : la cible tombe inconsciente. Elle se réveille si elle subit des dégâts ou si une autre créature utilise son action pour la secouer afin de la réveiller.
+
+Paniqué : la cible est effrayée par vous. À chacun de ses tours, la créature effrayée doit effectuer l'action Foncer et s'éloigner de vous par le chemin le plus sûr et le plus court, à moins qu'elle n'ait nulle part où aller. Si la cible atteint un endroit situé à au moins 18 mètres de vous d'où elle ne peut plus vous voir, cet effet prend fin.
+
+Nauséeux : la cible a un désavantage aux jets d'attaque et aux tests de caractéristique. À la fin de chacun de ses tours, elle peut effectuer un nouveau jet de sauvegarde de Sagesse. En cas de réussite, l'effet prend fin.
