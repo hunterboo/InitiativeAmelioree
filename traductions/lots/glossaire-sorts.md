@@ -5,6 +5,7 @@
 | Anglais | Français |
 | --- | --- |
 | Blade Barrier | Barrière de lames |
+| Cloudkill | Brume mortelle |
 | Commune | Communion |
 | Cone of Cold | Cône de froid |
 | Conjure Elemental | Invocation d'élémentaire |
@@ -12,9 +13,12 @@
 | Contagion | Contagion |
 | Control Weather | Contrôle du climat |
 | Creation | Création |
+| Disintegrate | Désintégration |
 | Dispel Evil and Good | Dissipation du mal et du bien |
+| Dominate Monster | Domination de monstre |
 | Dominate Person | Domination de personne |
 | Eyebite | Mauvais œil |
+| Finger of Death | Doigt de mort |
 | Flame Strike | Colonne de flamme |
 | Geas | Quête |
 | Globe of Invulnerability | Globe d'invulnérabilité |
@@ -27,9 +31,11 @@
 | Legend Lore | Mythes et légendes |
 | Mind Blank | Esprit impénétrable |
 | Plane Shift | Changement de plan |
+| Power Word Kill | Mot de pouvoir mortel |
 | Power Word Stun | Mot de pouvoir étourdissant |
 | Raise Dead | Rappel à la vie |
 | Ray of Sickness | Rayon empoisonné |
+| Resurrection | Résurrection |
 | Scrying | Scrutation |
 | Telekinesis | Télékinésie |
 | Teleport | Téléportation |

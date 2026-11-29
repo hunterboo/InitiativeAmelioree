@@ -30,7 +30,7 @@ d'Improved Initiative, risque de compilation minimal).
 - [x] Chargement hors ligne des règles de base (ogl_creatures.json, ogl_spells.json) côté client.
 - [x] Mécanisme de traduction côté serveur (`traductions/*.fr.json`, identifiants stables, recherche FR/EN).
 - [x] Monstres FP 0 à 4 : 205 fiches (lots contrôlés automatiquement).
-- [ ] Monstres FP 5 et plus (112 fiches).
+- [x] Monstres FP 5 et plus (112 fiches) : les 317 monstres sont traduits.
 - [x] Sorts de niveau 0 à 4 : 200 fiches (`traductions/sorts.fr.json`, lots contrôlés automatiquement).
 - [ ] Sorts de niveau 5 et plus (119 fiches).
 - [x] Liens vers les sorts compatibles avec les noms accentués (`concatenatedStringRegex`).

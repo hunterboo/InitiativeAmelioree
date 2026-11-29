@@ -1,0 +1,173 @@
+### Ancient Black Dragon => Dragon noir vénérable
+[T] Amphibie :: Le dragon peut respirer à l'air libre et sous l'eau.
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +15 au toucher, allonge 4,50 m, une cible. Touché : 19 (2d10 + 8) dégâts perforants plus 9 (2d8) dégâts d'acide.
+[A] Griffes :: Attaque d'arme au corps à corps : +15 au toucher, allonge 3 m, une cible. Touché : 15 (2d6 + 8) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +15 au toucher, allonge 6 m, une cible. Touché : 17 (2d8 + 8) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 19, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Souffle d'acide (recharge 5-6) :: Le dragon exhale de l'acide sur une ligne de 27 m de long et 3 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 22 ; elle subit 67 (15d8) dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 4,50 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 23, sinon elle subit 15 (2d6 + 8) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Ancient Copper Dragon => Dragon de cuivre vénérable
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +15 au toucher, allonge 4,50 m, une cible. Touché : 19 (2d10 + 8) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +15 au toucher, allonge 3 m, une cible. Touché : 15 (2d6 + 8) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +15 au toucher, allonge 6 m, une cible. Touché : 17 (2d8 + 8) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 19, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Armes de souffle (recharge 5-6) :: Le dragon utilise l'une des armes de souffle suivantes.
+Souffle d'acide. Le dragon exhale de l'acide sur une ligne de 27 m de long et 3 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 22 ; elle subit 63 (14d8) dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle ralentissant. Le dragon exhale un gaz dans un cône de 27 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 22. En cas d'échec, la créature ne peut pas utiliser de réactions, sa vitesse est réduite de moitié et elle ne peut pas effectuer plus d'une attaque lors de son tour. De plus, elle peut utiliser soit une action, soit une action bonus lors de son tour, mais pas les deux. Ces effets durent 1 minute. La créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+[A] Changement de forme :: Le dragon se métamorphose magiquement en humanoïde ou en bête dont la puissance ne dépasse pas la sienne, ou reprend sa véritable forme. Il reprend sa véritable forme s'il meurt. L'équipement qu'il porte ou transporte est absorbé ou porté par la nouvelle forme (au choix du dragon).
+Sous une nouvelle forme, le dragon conserve son alignement, ses points de vie, ses dés de vie, sa capacité à parler, ses maîtrises, sa Résistance légendaire, ses actions d'antre et ses valeurs d'Intelligence, de Sagesse et de Charisme, ainsi que cette action. Ses autres statistiques et capacités sont remplacées par celles de la nouvelle forme, à l'exception des aptitudes de classe et des actions légendaires de cette forme.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 4,50 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 23, sinon elle subit 15 (2d6 + 8) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Lich => Liche
+[T] Résistance légendaire (3/jour) :: Si la liche échoue à un jet de sauvegarde, elle peut choisir de le réussir à la place.
+[T] Reconstitution :: Si elle possède un phylactère, une liche détruite obtient un nouveau corps en 1d10 jours ; elle récupère alors tous ses points de vie et redevient active. Le nouveau corps apparaît à 1,50 m ou moins du phylactère.
+[T] Incantation :: La liche est une lanceuse de sorts de niveau 18. Sa caractéristique d'incantation est l'Intelligence (DD de sauvegarde des sorts 20, +12 au toucher pour les attaques de sort). La liche a préparé les sorts de magicien suivants :
+
+• Sorts mineurs (à volonté) : main de mage, prestidigitation, rayon de givre
+• Niveau 1 (4 emplacements) : détection de la magie, projectile magique, bouclier, vague tonnante
+• Niveau 2 (3 emplacements) : détection des pensées, invisibilité, flèche acide de Melf, image miroir
+• Niveau 3 (3 emplacements) : animation des morts, contresort, dissipation de la magie, boule de feu
+• Niveau 4 (3 emplacements) : flétrissement, porte dimensionnelle
+• Niveau 5 (3 emplacements) : brume mortelle, scrutation
+• Niveau 6 (1 emplacement) : désintégration, globe d'invulnérabilité
+• Niveau 7 (1 emplacement) : doigt de mort, changement de plan
+• Niveau 8 (1 emplacement) : domination de monstre, mot de pouvoir étourdissant
+• Niveau 9 (1 emplacement) : mot de pouvoir mortel
+[T] Résistance au renvoi :: La liche a l'avantage aux jets de sauvegarde contre tout effet qui renvoie les morts-vivants.
+[A] Contact paralysant :: Attaque de sort au corps à corps : +12 au toucher, allonge 1,50 m, une créature. Touché : 10 (3d6) dégâts de froid. La cible doit réussir un jet de sauvegarde de Constitution DD 18, sinon elle est paralysée pendant 1 minute. La cible peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+[L] Sort mineur :: La liche lance un sort mineur.
+[L] Contact paralysant (coûte 2 actions) :: La liche utilise son Contact paralysant.
+[L] Regard effrayant (coûte 2 actions) :: La liche fixe son regard sur une créature qu'elle peut voir à 3 m ou moins d'elle. La cible doit réussir un jet de sauvegarde de Sagesse DD 18 contre cette magie, sinon elle est effrayée pendant 1 minute. La cible effrayée peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une cible réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre le regard de la liche pendant les 24 heures suivantes.
+[L] Perturbation de la vie (coûte 3 actions) :: Chaque créature non morte-vivante située à 6 m ou moins de la liche doit effectuer un jet de sauvegarde de Constitution DD 18 contre cette magie ; elle subit 21 (6d6) dégâts nécrotiques en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Solar => Solar
+[T] Armes angéliques :: Les attaques d'arme du solar sont magiques. Lorsque le solar touche avec une arme, celle-ci inflige 6d8 dégâts radiants supplémentaires (inclus dans l'attaque).
+[T] Conscience divine :: Le solar sait lorsqu'il entend un mensonge.
+[T] Incantation innée :: La caractéristique d'incantation du solar est le Charisme (DD de sauvegarde des sorts 25). Il peut lancer les sorts suivants de manière innée, sans composantes matérielles :
+À volonté : détection du mal et du bien, invisibilité (lui-même uniquement)
+3/jour chacun : barrière de lames, dissipation du mal et du bien, résurrection
+1/jour chacun : communion, contrôle du climat
+[T] Résistance à la magie :: Le solar a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[A] Attaques multiples :: Le solar effectue deux attaques d'épée à deux mains.
+[A] Épée à deux mains :: Attaque d'arme au corps à corps : +15 au toucher, allonge 1,50 m, une cible. Touché : 22 (4d6 + 8) dégâts tranchants plus 27 (6d8) dégâts radiants.
+[A] Arc long tueur :: Attaque d'arme à distance : +13 au toucher, portée 45/180 m, une cible. Touché : 15 (2d8 + 6) dégâts perforants plus 27 (6d8) dégâts radiants. Si la cible est une créature qui a 190 points de vie ou moins, elle doit réussir un jet de sauvegarde de Constitution DD 15, sinon elle meurt.
+[A] Épée volante :: Le solar lâche son épée à deux mains, qui flotte magiquement dans un espace inoccupé situé à 1,50 m ou moins de lui. S'il peut voir l'épée, le solar peut lui ordonner mentalement, par une action bonus, de voler de 15 m au maximum et d'effectuer une attaque contre une cible ou de revenir dans ses mains. Si l'épée flottante est ciblée par un effet, le solar est considéré comme la tenant. L'épée flottante tombe si le solar meurt.
+[A] Toucher guérisseur (4/jour) :: Le solar touche une autre créature. La cible récupère magiquement 40 (8d8 + 4) points de vie et est libérée de toute malédiction, maladie, poison, cécité ou surdité.
+[L] Téléportation :: Le solar se téléporte magiquement, avec l'équipement qu'il porte ou transporte, de 36 m au maximum vers un espace inoccupé qu'il peut voir.
+[L] Explosion ardente (coûte 2 actions) :: Le solar émet une énergie divine et magique. Chaque créature de son choix située dans un rayon de 3 m doit effectuer un jet de sauvegarde de Dextérité DD 23 ; elle subit 14 (4d6) dégâts de feu plus 14 (4d6) dégâts radiants en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[L] Regard aveuglant (coûte 3 actions) :: Le solar cible une créature qu'il peut voir à 9 m ou moins de lui. Si la cible peut le voir, elle doit réussir un jet de sauvegarde de Constitution DD 15, sinon elle est aveuglée jusqu'à ce qu'une magie comme le sort restauration partielle mette fin à la cécité.
+### Ancient Bronze Dragon => Dragon de bronze vénérable
+[T] Amphibie :: Le dragon peut respirer à l'air libre et sous l'eau.
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +16 au toucher, allonge 4,50 m, une cible. Touché : 20 (2d10 + 9) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +16 au toucher, allonge 3 m, une cible. Touché : 16 (2d6 + 9) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +16 au toucher, allonge 6 m, une cible. Touché : 18 (2d8 + 9) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 20, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Armes de souffle (recharge 5-6) :: Le dragon utilise l'une des armes de souffle suivantes.
+Souffle de foudre. Le dragon exhale de la foudre sur une ligne de 36 m de long et 3 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 23 ; elle subit 88 (16d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle répulsif. Le dragon exhale une énergie répulsive dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Force DD 23. En cas d'échec, elle est repoussée à 18 m du dragon.
+[A] Changement de forme :: Le dragon se métamorphose magiquement en humanoïde ou en bête dont la puissance ne dépasse pas la sienne, ou reprend sa véritable forme. Il reprend sa véritable forme s'il meurt. L'équipement qu'il porte ou transporte est absorbé ou porté par la nouvelle forme (au choix du dragon).
+Sous une nouvelle forme, le dragon conserve son alignement, ses points de vie, ses dés de vie, sa capacité à parler, ses maîtrises, sa Résistance légendaire, ses actions d'antre et ses valeurs d'Intelligence, de Sagesse et de Charisme, ainsi que cette action. Ses autres statistiques et capacités sont remplacées par celles de la nouvelle forme, à l'exception des aptitudes de classe et des actions légendaires de cette forme.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 4,50 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 24, sinon elle subit 16 (2d6 + 9) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Ancient Green Dragon => Dragon vert vénérable
+[T] Amphibie :: Le dragon peut respirer à l'air libre et sous l'eau.
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +15 au toucher, allonge 4,50 m, une cible. Touché : 19 (2d10 + 8) dégâts perforants plus 10 (3d6) dégâts de poison.
+[A] Griffes :: Attaque d'arme au corps à corps : +15 au toucher, allonge 3 m, une cible. Touché : 22 (4d6 + 8) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +15 au toucher, allonge 6 m, une cible. Touché : 17 (2d8 + 8) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 19, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Souffle empoisonné (recharge 5-6) :: Le dragon exhale un gaz toxique dans un cône de 27 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 22 ; elle subit 77 (22d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 4,50 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 23, sinon elle subit 15 (2d6 + 8) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Ancient Blue Dragon => Dragon bleu vénérable
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +16 au toucher, allonge 4,50 m, une cible. Touché : 20 (2d10 + 9) dégâts perforants plus 11 (2d10) dégâts de foudre.
+[A] Griffes :: Attaque d'arme au corps à corps : +16 au toucher, allonge 3 m, une cible. Touché : 16 (2d6 + 9) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +16 au toucher, allonge 6 m, une cible. Touché : 18 (2d8 + 9) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 20, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Souffle de foudre (recharge 5-6) :: Le dragon exhale de la foudre sur une ligne de 36 m de long et 3 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 23 ; elle subit 88 (16d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 4,50 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 24, sinon elle subit 16 (2d6 + 9) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Ancient Silver Dragon => Dragon d'argent vénérable
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +17 au toucher, allonge 4,50 m, une cible. Touché : 21 (2d10 + 10) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +17 au toucher, allonge 3 m, une cible. Touché : 17 (2d6 + 10) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +17 au toucher, allonge 6 m, une cible. Touché : 19 (2d8 + 10) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 21, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Armes de souffle (recharge 5-6) :: Le dragon utilise l'une des armes de souffle suivantes.
+Souffle de froid. Le dragon exhale un souffle glacial dans un cône de 27 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 24 ; elle subit 67 (15d8) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle paralysant. Le dragon exhale un gaz paralysant dans un cône de 27 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 24, sinon elle est paralysée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+[A] Changement de forme :: Le dragon se métamorphose magiquement en humanoïde ou en bête dont la puissance ne dépasse pas la sienne, ou reprend sa véritable forme. Il reprend sa véritable forme s'il meurt. L'équipement qu'il porte ou transporte est absorbé ou porté par la nouvelle forme (au choix du dragon).
+Sous une nouvelle forme, le dragon conserve son alignement, ses points de vie, ses dés de vie, sa capacité à parler, ses maîtrises, sa Résistance légendaire, ses actions d'antre et ses valeurs d'Intelligence, de Sagesse et de Charisme, ainsi que cette action. Ses autres statistiques et capacités sont remplacées par celles de la nouvelle forme, à l'exception des aptitudes de classe et des actions légendaires de cette forme.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 4,50 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 25, sinon elle subit 17 (2d6 + 10) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Kraken => Kraken
+[T] Amphibie :: Le kraken peut respirer à l'air libre et sous l'eau.
+[T] Liberté de mouvement :: Le kraken ignore le terrain difficile, et les effets magiques ne peuvent ni réduire sa vitesse ni le rendre entravé. Il peut dépenser 1,50 m de déplacement pour se libérer d'entraves non magiques ou d'une empoignade.
+[T] Monstre de siège :: Le kraken inflige des dégâts doublés aux objets et aux structures.
+[A] Attaques multiples :: Le kraken effectue trois attaques de tentacule, chacune pouvant être remplacée par une utilisation de Projection.
+[A] Morsure :: Attaque d'arme au corps à corps : +17 au toucher, allonge 1,50 m, une cible. Touché : 23 (3d8 + 10) dégâts perforants. Si la cible est une créature de taille G ou inférieure agrippée par le kraken, elle est engloutie, et l'empoignade prend fin. Tant qu'elle est engloutie, la créature est aveuglée et entravée, elle bénéficie d'un abri total contre les attaques et autres effets provenant de l'extérieur du kraken, et elle subit 42 (12d6) dégâts d'acide au début de chacun des tours du kraken. Si le kraken subit 50 dégâts ou plus en un seul tour de la part d'une créature qu'il a engloutie, il doit réussir un jet de sauvegarde de Constitution DD 25 à la fin de ce tour, sinon il régurgite toutes les créatures englouties, qui tombent à terre dans un espace situé à 3 m ou moins de lui. Si le kraken meurt, une créature engloutie n'est plus entravée et peut s'échapper du cadavre en dépensant 4,50 m de déplacement ; elle en sort à terre.
+[A] Tentacule :: Attaque d'arme au corps à corps : +17 au toucher, allonge 9 m, une cible. Touché : 20 (3d6 + 10) dégâts contondants, et la cible est agrippée (DD 18 pour s'échapper). Tant que l'empoignade dure, la cible est entravée. Le kraken a dix tentacules, et chacun peut agripper une cible.
+[A] Projection :: Un objet de taille G ou inférieure tenu par le kraken, ou une créature qu'il agrippe, est projeté jusqu'à 18 m dans une direction aléatoire et tombe à terre. Si une cible projetée heurte une surface solide, elle subit 3 (1d6) dégâts contondants par tranche de 3 m parcourue. Si la cible est projetée sur une autre créature, celle-ci doit réussir un jet de sauvegarde de Dextérité DD 18 ou subir les mêmes dégâts et tomber à terre.
+[A] Tempête de foudre :: Le kraken crée magiquement trois éclairs, chacun pouvant frapper une cible qu'il peut voir à 36 m ou moins de lui. Une cible doit effectuer un jet de sauvegarde de Dextérité DD 23 ; elle subit 22 (4d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[L] Attaque de tentacule ou projection :: Le kraken effectue une attaque de tentacule ou utilise Projection.
+[L] Tempête de foudre (coûte 2 actions) :: Le kraken utilise Tempête de foudre.
+[L] Nuage d'encre (coûte 3 actions) :: Sous l'eau, le kraken expulse un nuage d'encre dans un rayon de 18 m. Le nuage contourne les angles, et la zone est une zone à visibilité nulle pour les créatures autres que le kraken. Chaque créature autre que le kraken qui y termine son tour doit réussir un jet de sauvegarde de Constitution DD 23 ; elle subit 16 (3d10) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Un courant fort disperse le nuage, qui disparaît sinon à la fin du prochain tour du kraken.
+### Ancient Gold Dragon => Dragon d'or vénérable
+[T] Amphibie :: Le dragon peut respirer à l'air libre et sous l'eau.
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +17 au toucher, allonge 4,50 m, une cible. Touché : 21 (2d10 + 10) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +17 au toucher, allonge 3 m, une cible. Touché : 17 (2d6 + 10) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +17 au toucher, allonge 6 m, une cible. Touché : 19 (2d8 + 10) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 24, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Armes de souffle (recharge 5-6) :: Le dragon utilise l'une des armes de souffle suivantes.
+Souffle de feu. Le dragon exhale du feu dans un cône de 27 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Dextérité DD 24 ; elle subit 71 (13d10) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle affaiblissant. Le dragon exhale un gaz dans un cône de 27 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Force DD 24, sinon elle a un désavantage aux jets d'attaque basés sur la Force, aux tests de Force et aux jets de sauvegarde de Force pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+[A] Changement de forme :: Le dragon se métamorphose magiquement en humanoïde ou en bête dont la puissance ne dépasse pas la sienne, ou reprend sa véritable forme. Il reprend sa véritable forme s'il meurt. L'équipement qu'il porte ou transporte est absorbé ou porté par la nouvelle forme (au choix du dragon).
+Sous une nouvelle forme, le dragon conserve son alignement, ses points de vie, ses dés de vie, sa capacité à parler, ses maîtrises, sa Résistance légendaire, ses actions d'antre et ses valeurs d'Intelligence, de Sagesse et de Charisme, ainsi que cette action. Ses autres statistiques et capacités sont remplacées par celles de la nouvelle forme, à l'exception des aptitudes de classe et des actions légendaires de cette forme.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 4,50 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 25, sinon elle subit 17 (2d6 + 10) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Ancient Red Dragon => Dragon rouge vénérable
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +17 au toucher, allonge 4,50 m, une cible. Touché : 21 (2d10 + 10) dégâts perforants plus 14 (4d6) dégâts de feu.
+[A] Griffes :: Attaque d'arme au corps à corps : +17 au toucher, allonge 3 m, une cible. Touché : 17 (2d6 + 10) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +17 au toucher, allonge 6 m, une cible. Touché : 19 (2d8 + 10) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 21, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Souffle de feu (recharge 5-6) :: Le dragon exhale du feu dans un cône de 27 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Dextérité DD 24 ; elle subit 91 (26d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 4,50 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 25, sinon elle subit 17 (2d6 + 10) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Tarrasque => Tarasque
+[T] Résistance légendaire (3/jour) :: Si la tarasque échoue à un jet de sauvegarde, elle peut choisir de le réussir à la place.
+[T] Résistance à la magie :: La tarasque a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Carapace réfléchissante :: Chaque fois que la tarasque est ciblée par un sort de projectile magique, un sort en ligne ou un sort qui nécessite un jet d'attaque à distance, lancez un d6. Sur un résultat de 1 à 5, la tarasque n'est pas affectée. Sur un 6, la tarasque n'est pas affectée et l'effet est renvoyé vers le lanceur, comme s'il provenait de la tarasque : le lanceur devient la cible.
+[T] Monstre de siège :: La tarasque inflige des dégâts doublés aux objets et aux structures.
+[A] Attaques multiples :: La tarasque peut utiliser sa Présence terrifiante. Elle effectue ensuite cinq attaques : une avec sa morsure, deux avec ses griffes, une avec ses cornes et une avec sa queue. Elle peut utiliser Engloutissement à la place de sa morsure.
+[A] Morsure :: Attaque d'arme au corps à corps : +19 au toucher, allonge 3 m, une cible. Touché : 36 (4d12 + 10) dégâts perforants. Si la cible est une créature, elle est agrippée (DD 20 pour s'échapper). Tant que l'empoignade dure, la cible est entravée, et la tarasque ne peut pas mordre une autre cible.
+[A] Griffes :: Attaque d'arme au corps à corps : +19 au toucher, allonge 4,50 m, une cible. Touché : 28 (4d8 + 10) dégâts tranchants.
+[A] Cornes :: Attaque d'arme au corps à corps : +19 au toucher, allonge 3 m, une cible. Touché : 32 (4d10 + 10) dégâts perforants.
+[A] Queue :: Attaque d'arme au corps à corps : +19 au toucher, allonge 6 m, une cible. Touché : 24 (4d6 + 10) dégâts contondants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 20, sinon elle tombe à terre.
+[A] Présence terrifiante :: Chaque créature du choix de la tarasque située à 36 m ou moins d'elle et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 17, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, avec un désavantage si la tarasque est dans son champ de vision, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante de la tarasque pendant les 24 heures suivantes.
+[A] Engloutissement :: La tarasque effectue une attaque de morsure contre une créature de taille G ou inférieure qu'elle agrippe. Si l'attaque touche, la cible subit les dégâts de la morsure, elle est engloutie et l'empoignade prend fin. Tant qu'elle est engloutie, la créature est aveuglée et entravée, elle bénéficie d'un abri total contre les attaques et autres effets provenant de l'extérieur de la tarasque, et elle subit 56 (16d6) dégâts d'acide au début de chacun des tours de la tarasque.
+Si la tarasque subit 60 dégâts ou plus en un seul tour de la part d'une créature qu'elle a engloutie, elle doit réussir un jet de sauvegarde de Constitution DD 20 à la fin de ce tour, sinon elle régurgite toutes les créatures englouties, qui tombent à terre dans un espace situé à 3 m ou moins d'elle. Si la tarasque meurt, une créature engloutie n'est plus entravée et peut s'échapper du cadavre en dépensant 9 m de déplacement ; elle en sort à terre.
+[L] Attaque :: La tarasque effectue une attaque de griffes ou de queue.
+[L] Déplacement :: La tarasque se déplace d'une distance égale à la moitié de sa vitesse.
+[L] Croquer (coûte 2 actions) :: La tarasque effectue une attaque de morsure ou utilise Engloutissement.
