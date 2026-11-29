@@ -16984,119 +16984,70 @@
   "DamageImmunities": [
    "acide"
   ],
-  "ConditionImmunities": []
- },
- "Adult Blue Dragon": {
-  "Type": "Dragon de taille TG, loyal mauvais",
-  "AC": {
-   "Value": 19,
-   "Notes": ""
-  },
-  "Speed": [
-   "12 m",
-   "creusement 9 m",
-   "vol 24 m"
-  ],
-  "Senses": [
-   "vision aveugle 18 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
+  "ConditionImmunities": [],
+  "Name": "Dragon noir adulte",
+  "Traits": [
    {
-    "Name": "Perception",
-    "Modifier": 12
+    "Name": "Amphibie",
+    "Content": "Le dragon peut respirer à l'air libre et sous l'eau.",
+    "Usage": ""
    },
    {
-    "Name": "Discrétion",
-    "Modifier": 5
+    "Name": "Résistance légendaire (3/jour)",
+    "Content": "Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.",
+    "Usage": ""
    }
   ],
-  "Saves": [
+  "Actions": [
    {
-    "Name": "Dex",
-    "Modifier": 5
+    "Name": "Attaques multiples",
+    "Content": "Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
    },
    {
-    "Name": "Con",
-    "Modifier": 11
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 3 m, une cible. Touché : 17 (2d10 + 6) dégâts perforants plus 4 (1d8) dégâts d'acide.",
+    "Usage": ""
    },
    {
-    "Name": "Sag",
-    "Modifier": 7
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d6 + 6) dégâts tranchants.",
+    "Usage": ""
    },
    {
-    "Name": "Cha",
-    "Modifier": 9
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 4,50 m, une cible. Touché : 15 (2d8 + 6) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Présence terrifiante",
+    "Content": "Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 16, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Souffle d'acide (recharge 5-6)",
+    "Content": "Le dragon exhale de l'acide sur une ligne de 18 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 18 ; elle subit 54 (12d8) dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
    }
   ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "foudre"
-  ],
-  "ConditionImmunities": []
- },
- "Adult Bronze Dragon": {
-  "Type": "Dragon de taille TG, loyal bon",
-  "AC": {
-   "Value": 19,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "vol 24 m",
-   "nage 12 m"
-  ],
-  "Senses": [
-   "vision aveugle 18 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
+  "Reactions": [],
+  "LegendaryActions": [
    {
-    "Name": "Perspicacité",
-    "Modifier": 7
+    "Name": "Détection",
+    "Content": "Le dragon effectue un test de Sagesse (Perception).",
+    "Usage": ""
    },
    {
-    "Name": "Perception",
-    "Modifier": 12
+    "Name": "Attaque de queue",
+    "Content": "Le dragon effectue une attaque de queue.",
+    "Usage": ""
    },
    {
-    "Name": "Discrétion",
-    "Modifier": 5
+    "Name": "Attaque d'ailes (coûte 2 actions)",
+    "Content": "Le dragon bat des ailes. Chaque créature située à 3 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 19, sinon elle subit 13 (2d6 + 6) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.",
+    "Usage": ""
    }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 5
-   },
-   {
-    "Name": "Con",
-    "Modifier": 11
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 7
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 9
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "foudre"
-  ],
-  "ConditionImmunities": []
+  ]
  },
  "Adult Copper Dragon": {
   "Type": "Dragon de taille TG, chaotique bon",
@@ -17154,9 +17105,159 @@
   "DamageImmunities": [
    "acide"
   ],
-  "ConditionImmunities": []
+  "ConditionImmunities": [],
+  "Name": "Dragon de cuivre adulte",
+  "Traits": [
+   {
+    "Name": "Résistance légendaire (3/jour)",
+    "Content": "Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 3 m, une cible. Touché : 17 (2d10 + 6) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d6 + 6) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 4,50 m, une cible. Touché : 15 (2d8 + 6) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Présence terrifiante",
+    "Content": "Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 16, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes de souffle (recharge 5-6)",
+    "Content": "Le dragon utilise l'une des armes de souffle suivantes.\nSouffle d'acide. Le dragon exhale de l'acide sur une ligne de 18 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 18 ; elle subit 54 (12d8) dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\nSouffle ralentissant. Le dragon exhale un gaz dans un cône de 18 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 18. En cas d'échec, la créature ne peut pas utiliser de réactions, sa vitesse est réduite de moitié et elle ne peut pas effectuer plus d'une attaque lors de son tour. De plus, elle peut utiliser soit une action, soit une action bonus lors de son tour, mais pas les deux. Ces effets durent 1 minute. La créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": [
+   {
+    "Name": "Détection",
+    "Content": "Le dragon effectue un test de Sagesse (Perception).",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque de queue",
+    "Content": "Le dragon effectue une attaque de queue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque d'ailes (coûte 2 actions)",
+    "Content": "Le dragon bat des ailes. Chaque créature située à 3 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 19, sinon elle subit 13 (2d6 + 6) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.",
+    "Usage": ""
+   }
+  ]
  },
- "Adult Gold Dragon": {
+ "Ice Devil": {
+  "Type": "Fiélon (diable) de taille G, loyal mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ],
+  "Name": "Diable gelé",
+  "Traits": [
+   {
+    "Name": "Vision du diable",
+    "Content": "Les ténèbres magiques ne gênent pas la vision dans le noir du diable.",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance à la magie",
+    "Content": "Le diable a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le diable effectue trois attaques : une avec sa morsure, une avec ses griffes et une avec sa queue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une cible. Touché : 12 (2d6 + 5) dégâts perforants plus 10 (3d6) dégâts de froid.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d4 + 5) dégâts tranchants plus 10 (3d6) dégâts de froid.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 12 (2d6 + 5) dégâts contondants plus 10 (3d6) dégâts de froid.",
+    "Usage": ""
+   },
+   {
+    "Name": "Mur de glace",
+    "Content": "Le diable forme magiquement un mur de glace opaque sur une surface solide qu'il peut voir à 18 m ou moins de lui. Le mur mesure 30 cm d'épaisseur et jusqu'à 9 m de long et 3 m de haut, ou forme un dôme hémisphérique de 6 m de diamètre au maximum.\nLorsque le mur apparaît, chaque créature présente dans son espace en est repoussée par le chemin le plus court. La créature choisit de quel côté du mur elle se retrouve, sauf si elle est neutralisée. Elle effectue ensuite un jet de sauvegarde de Dextérité DD 17 ; elle subit 35 (10d6) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\nLe mur dure 1 minute, ou jusqu'à ce que le diable soit neutralisé ou meure. Le mur peut être endommagé et percé ; chaque section de 3 m a une CA de 5, 30 points de vie, une vulnérabilité aux dégâts de feu et l'immunité aux dégâts d'acide, de froid, nécrotiques, de poison et psychiques. Si une section est détruite, elle laisse derrière elle une nappe d'air glacial dans l'espace qu'occupait le mur. Chaque fois qu'une créature termine un déplacement à travers l'air glacial lors d'un tour, volontairement ou non, elle doit effectuer un jet de sauvegarde de Constitution DD 17 ; elle subit 17 (5d6) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite. L'air glacial se dissipe lorsque le reste du mur disparaît.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Adult Bronze Dragon": {
   "Type": "Dragon de taille TG, loyal bon",
   "AC": {
    "Value": 19,
@@ -17178,45 +17279,104 @@
   "Skills": [
    {
     "Name": "Perspicacité",
-    "Modifier": 8
+    "Modifier": 7
    },
    {
     "Name": "Perception",
-    "Modifier": 14
-   },
-   {
-    "Name": "Persuasion",
-    "Modifier": 13
+    "Modifier": 12
    },
    {
     "Name": "Discrétion",
-    "Modifier": 8
+    "Modifier": 5
    }
   ],
   "Saves": [
    {
     "Name": "Dex",
-    "Modifier": 8
+    "Modifier": 5
    },
    {
     "Name": "Con",
-    "Modifier": 13
+    "Modifier": 11
    },
    {
     "Name": "Sag",
-    "Modifier": 8
+    "Modifier": 7
    },
    {
     "Name": "Cha",
-    "Modifier": 13
+    "Modifier": 9
    }
   ],
   "DamageVulnerabilities": [],
   "DamageResistances": [],
   "DamageImmunities": [
-   "feu"
+   "foudre"
   ],
-  "ConditionImmunities": []
+  "ConditionImmunities": [],
+  "Name": "Dragon de bronze adulte",
+  "Traits": [
+   {
+    "Name": "Amphibie",
+    "Content": "Le dragon peut respirer à l'air libre et sous l'eau.",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance légendaire (3/jour)",
+    "Content": "Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +12 au toucher, allonge 3 m, une cible. Touché : 18 (2d10 + 7) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +12 au toucher, allonge 1,50 m, une cible. Touché : 14 (2d6 + 7) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +12 au toucher, allonge 4,50 m, une cible. Touché : 16 (2d8 + 7) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Présence terrifiante",
+    "Content": "Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 17, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes de souffle (recharge 5-6)",
+    "Content": "Le dragon utilise l'une des armes de souffle suivantes.\nSouffle de foudre. Le dragon exhale de la foudre sur une ligne de 27 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 19 ; elle subit 66 (12d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\nSouffle répulsif. Le dragon exhale une énergie répulsive dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Force DD 19. En cas d'échec, elle est repoussée à 18 m du dragon.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": [
+   {
+    "Name": "Détection",
+    "Content": "Le dragon effectue un test de Sagesse (Perception).",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque de queue",
+    "Content": "Le dragon effectue une attaque de queue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque d'ailes (coûte 2 actions)",
+    "Content": "Le dragon bat des ailes. Chaque créature située à 3 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 20, sinon elle subit 14 (2d6 + 7) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.",
+    "Usage": ""
+   }
+  ]
  },
  "Adult Green Dragon": {
   "Type": "Dragon de taille TG, loyal mauvais",
@@ -17284,17 +17444,263 @@
   ],
   "ConditionImmunities": [
    "empoisonné"
+  ],
+  "Name": "Dragon vert adulte",
+  "Traits": [
+   {
+    "Name": "Amphibie",
+    "Content": "Le dragon peut respirer à l'air libre et sous l'eau.",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance légendaire (3/jour)",
+    "Content": "Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 3 m, une cible. Touché : 17 (2d10 + 6) dégâts perforants plus 7 (2d6) dégâts de poison.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d6 + 6) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 4,50 m, une cible. Touché : 15 (2d8 + 6) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Présence terrifiante",
+    "Content": "Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 16, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Souffle empoisonné (recharge 5-6)",
+    "Content": "Le dragon exhale un gaz toxique dans un cône de 18 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 18 ; elle subit 56 (16d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": [
+   {
+    "Name": "Détection",
+    "Content": "Le dragon effectue un test de Sagesse (Perception).",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque de queue",
+    "Content": "Le dragon effectue une attaque de queue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque d'ailes (coûte 2 actions)",
+    "Content": "Le dragon bat des ailes. Chaque créature située à 3 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 19, sinon elle subit 13 (2d6 + 6) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.",
+    "Usage": ""
+   }
   ]
  },
- "Adult Red Dragon": {
-  "Type": "Dragon de taille TG, chaotique mauvais",
+ "Mummy Lord": {
+  "Type": "Mort-vivant de taille M, loyal mauvais",
   "AC": {
-   "Value": 19,
+   "Value": 17,
    "Notes": "(armure naturelle)"
   },
   "Speed": [
+   "6 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "les langues qu'il connaissait de son vivant"
+  ],
+  "Skills": [
+   {
+    "Name": "Histoire",
+    "Modifier": 5
+   },
+   {
+    "Name": "Religion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Int",
+    "Modifier": 5
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [
+   "contondant"
+  ],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "nécrotique",
+   "poison",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "empoisonné"
+  ],
+  "Name": "Seigneur momie",
+  "Traits": [
+   {
+    "Name": "Résistance à la magie",
+    "Content": "Le seigneur momie a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Reconstitution",
+    "Content": "Un seigneur momie détruit obtient un nouveau corps en 24 heures si son cœur est intact ; il récupère alors tous ses points de vie et redevient actif. Le nouveau corps apparaît à 1,50 m ou moins du cœur du seigneur momie.",
+    "Usage": ""
+   },
+   {
+    "Name": "Incantation",
+    "Content": "Le seigneur momie est un lanceur de sorts de niveau 10. Sa caractéristique d'incantation est la Sagesse (DD de sauvegarde des sorts 17, +9 au toucher pour les attaques de sort). Il a préparé les sorts de clerc suivants :\n\n• Sorts mineurs (à volonté) : flamme sacrée, thaumaturgie\n• Niveau 1 (4 emplacements) : injonction, éclair traçant, bouclier de la foi\n• Niveau 2 (3 emplacements) : immobilisation de personne, silence, arme spirituelle\n• Niveau 3 (3 emplacements) : animation des morts, dissipation de la magie\n• Niveau 4 (3 emplacements) : divination, gardien de la foi\n• Niveau 5 (2 emplacements) : contagion, fléau d'insectes\n• Niveau 6 (1 emplacement) : mise à mal",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "La momie peut utiliser son Regard terrifiant et effectue une attaque avec son poing putréfié.",
+    "Usage": ""
+   },
+   {
+    "Name": "Poing putréfié",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une cible. Touché : 14 (3d6 + 4) dégâts contondants plus 21 (6d6) dégâts nécrotiques. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Constitution DD 16, sinon elle est atteinte de la malédiction de la pourriture de momie. La cible maudite ne peut pas récupérer de points de vie, et son maximum de points de vie diminue de 10 (3d6) toutes les 24 heures. Si la malédiction réduit son maximum de points de vie à 0, la cible meurt et son corps tombe en poussière. La malédiction dure jusqu'à ce qu'elle soit levée par le sort délivrance des malédictions ou une autre magie.",
+    "Usage": ""
+   },
+   {
+    "Name": "Regard terrifiant",
+    "Content": "Le seigneur momie cible une créature qu'il peut voir à 18 m ou moins de lui. Si la cible peut voir le seigneur momie, elle doit réussir un jet de sauvegarde de Sagesse DD 16 contre cette magie, sinon elle est effrayée jusqu'à la fin du prochain tour de la momie. Si la cible échoue de 5 ou plus, elle est aussi paralysée pour la même durée. Une cible qui réussit son jet est immunisée contre le Regard terrifiant de toutes les momies et de tous les seigneurs momies pendant les 24 heures suivantes.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": [
+   {
+    "Name": "Attaque",
+    "Content": "Le seigneur momie effectue une attaque avec son poing putréfié ou utilise son Regard terrifiant.",
+    "Usage": ""
+   },
+   {
+    "Name": "Poussière aveuglante",
+    "Content": "De la poussière et du sable aveuglants tourbillonnent magiquement autour du seigneur momie. Chaque créature située à 1,50 m ou moins de lui doit réussir un jet de sauvegarde de Constitution DD 16, sinon elle est aveuglée jusqu'à la fin de son prochain tour.",
+    "Usage": ""
+   },
+   {
+    "Name": "Parole blasphématoire (coûte 2 actions)",
+    "Content": "Le seigneur momie prononce une parole blasphématoire. Chaque créature non morte-vivante située à 3 m ou moins de lui et qui peut entendre cette parole magique doit réussir un jet de sauvegarde de Constitution DD 16, sinon elle est étourdie jusqu'à la fin du prochain tour du seigneur momie.",
+    "Usage": ""
+   },
+   {
+    "Name": "Canalisation d'énergie négative (coûte 2 actions)",
+    "Content": "Le seigneur momie libère magiquement de l'énergie négative. Les créatures situées à 18 m ou moins de lui, y compris celles qui se trouvent derrière des obstacles ou au détour d'un angle, ne peuvent pas récupérer de points de vie jusqu'à la fin du prochain tour du seigneur momie.",
+    "Usage": ""
+   },
+   {
+    "Name": "Tourbillon de sable (coûte 2 actions)",
+    "Content": "Le seigneur momie se transforme magiquement en tourbillon de sable, se déplace de 18 m au maximum, puis reprend sa forme normale. Sous forme de tourbillon, il est immunisé contre tous les dégâts et ne peut être ni agrippé, ni pétrifié, ni jeté à terre, ni entravé, ni étourdi. L'équipement qu'il porte ou transporte reste en sa possession.",
+    "Usage": ""
+   }
+  ]
+ },
+ "Purple Worm": {
+  "Type": "Créature monstrueuse de taille Gig, sans alignement",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "15 m",
+   "creusement 9 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "perception des vibrations 18 m"
+  ],
+  "Languages": [],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 11
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Ver pourpre",
+  "Traits": [
+   {
+    "Name": "Tunnelier",
+    "Content": "Le ver peut creuser la roche solide à la moitié de sa vitesse de fouissement, en laissant derrière lui un tunnel de 3 m de diamètre.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le ver effectue deux attaques : une avec sa morsure et une avec son dard.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 3 m, une cible. Touché : 22 (3d8 + 9) dégâts perforants. Si la cible est une créature de taille G ou inférieure, elle doit réussir un jet de sauvegarde de Dextérité DD 19, sinon elle est engloutie par le ver. Une créature engloutie est aveuglée et entravée, elle bénéficie d'un abri total contre les attaques et autres effets provenant de l'extérieur du ver, et elle subit 21 (6d6) dégâts d'acide au début de chacun des tours du ver.\nSi le ver subit 30 dégâts ou plus en un seul tour de la part d'une créature qu'il a engloutie, il doit réussir un jet de sauvegarde de Constitution DD 21 à la fin de ce tour, sinon il régurgite toutes les créatures englouties, qui tombent à terre dans un espace situé à 3 m ou moins de lui. Si le ver meurt, une créature engloutie n'est plus entravée et peut s'échapper du cadavre en dépensant 6 m de déplacement ; elle en sort à terre.",
+    "Usage": ""
+   },
+   {
+    "Name": "Dard caudal",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 3 m, une créature. Touché : 19 (3d6 + 9) dégâts perforants, et la cible doit effectuer un jet de sauvegarde de Constitution DD 19 ; elle subit 42 (12d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Adult Blue Dragon": {
+  "Type": "Dragon de taille TG, loyal mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": ""
+  },
+  "Speed": [
    "12 m",
-   "escalade 12 m",
+   "creusement 9 m",
    "vol 24 m"
   ],
   "Senses": [
@@ -17308,21 +17714,21 @@
   "Skills": [
    {
     "Name": "Perception",
-    "Modifier": 13
+    "Modifier": 12
    },
    {
     "Name": "Discrétion",
-    "Modifier": 6
+    "Modifier": 5
    }
   ],
   "Saves": [
    {
     "Name": "Dex",
-    "Modifier": 6
+    "Modifier": 5
    },
    {
     "Name": "Con",
-    "Modifier": 13
+    "Modifier": 11
    },
    {
     "Name": "Sag",
@@ -17330,15 +17736,73 @@
    },
    {
     "Name": "Cha",
-    "Modifier": 11
+    "Modifier": 9
    }
   ],
   "DamageVulnerabilities": [],
   "DamageResistances": [],
   "DamageImmunities": [
-   "feu"
+   "foudre"
   ],
-  "ConditionImmunities": []
+  "ConditionImmunities": [],
+  "Name": "Dragon bleu adulte",
+  "Traits": [
+   {
+    "Name": "Résistance légendaire (3/jour)",
+    "Content": "Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +12 au toucher, allonge 3 m, une cible. Touché : 18 (2d10 + 7) dégâts perforants plus 5 (1d10) dégâts de foudre.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +12 au toucher, allonge 1,50 m, une cible. Touché : 14 (2d6 + 7) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +12 au toucher, allonge 4,50 m, une cible. Touché : 16 (2d8 + 7) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Présence terrifiante",
+    "Content": "Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 17, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Souffle de foudre (recharge 5-6)",
+    "Content": "Le dragon exhale de la foudre sur une ligne de 27 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 19 ; elle subit 66 (12d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": [
+   {
+    "Name": "Détection",
+    "Content": "Le dragon effectue un test de Sagesse (Perception).",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque de queue",
+    "Content": "Le dragon effectue une attaque de queue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque d'ailes (coûte 2 actions)",
+    "Content": "Le dragon bat des ailes. Chaque créature située à 3 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 20, sinon elle subit 14 (2d6 + 7) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.",
+    "Usage": ""
+   }
+  ]
  },
  "Adult Silver Dragon": {
   "Type": "Dragon de taille TG, loyal bon",
@@ -17398,6 +17862,263 @@
   "DamageResistances": [],
   "DamageImmunities": [
    "froid"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Dragon d'argent adulte",
+  "Traits": [
+   {
+    "Name": "Résistance légendaire (3/jour)",
+    "Content": "Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +13 au toucher, allonge 3 m, une cible. Touché : 19 (2d10 + 8) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +13 au toucher, allonge 1,50 m, une cible. Touché : 15 (2d6 + 8) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +13 au toucher, allonge 4,50 m, une cible. Touché : 17 (2d8 + 8) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Présence terrifiante",
+    "Content": "Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 18, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes de souffle (recharge 5-6)",
+    "Content": "Le dragon utilise l'une des armes de souffle suivantes.\nSouffle de froid. Le dragon exhale un souffle glacial dans un cône de 18 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 20 ; elle subit 58 (13d8) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\nSouffle paralysant. Le dragon exhale un gaz paralysant dans un cône de 18 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 20, sinon elle est paralysée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": [
+   {
+    "Name": "Détection",
+    "Content": "Le dragon effectue un test de Sagesse (Perception).",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque de queue",
+    "Content": "Le dragon effectue une attaque de queue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque d'ailes (coûte 2 actions)",
+    "Content": "Le dragon bat des ailes. Chaque créature située à 3 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 22, sinon elle subit 15 (2d6 + 8) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.",
+    "Usage": ""
+   }
+  ]
+ },
+ "Iron Golem": {
+  "Type": "Créature artificielle de taille G, sans alignement",
+  "AC": {
+   "Value": 20,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "comprend les langues de son créateur mais ne peut pas parler"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu",
+   "poison",
+   "psychique",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non en adamantium"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné"
+  ],
+  "Name": "Golem de fer",
+  "Traits": [
+   {
+    "Name": "Absorption du feu",
+    "Content": "Chaque fois que le golem est soumis à des dégâts de feu, il ne subit aucun dégât et récupère à la place un nombre de points de vie égal aux dégâts de feu infligés.",
+    "Usage": ""
+   },
+   {
+    "Name": "Forme immuable",
+    "Content": "Le golem est immunisé contre tout sort ou effet qui modifierait sa forme.",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance à la magie",
+    "Content": "Le golem a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes magiques",
+    "Content": "Les attaques d'arme du golem sont magiques.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le golem effectue deux attaques au corps à corps.",
+    "Usage": ""
+   },
+   {
+    "Name": "Coup",
+    "Content": "Attaque d'arme au corps à corps : +13 au toucher, allonge 1,50 m, une cible. Touché : 20 (3d8 + 7) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Épée",
+    "Content": "Attaque d'arme au corps à corps : +13 au toucher, allonge 3 m, une cible. Touché : 23 (3d10 + 7) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Souffle empoisonné (recharge 5-6)",
+    "Content": "Le golem exhale un gaz toxique dans un cône de 4,50 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 19 ; elle subit 45 (10d8) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Adult Gold Dragon": {
+  "Type": "Dragon de taille TG, loyal bon",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perspicacité",
+    "Modifier": 8
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 14
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 13
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 8
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 8
+   },
+   {
+    "Name": "Con",
+    "Modifier": 13
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 8
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 13
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Adult Red Dragon": {
+  "Type": "Dragon de taille TG, chaotique mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "escalade 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 13
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 13
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 11
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
   ],
   "ConditionImmunities": []
  },
@@ -18140,92 +18861,6 @@
   "DamageImmunities": [],
   "ConditionImmunities": []
  },
- "Ice Devil": {
-  "Type": "Fiélon (diable) de taille G, loyal mauvais",
-  "AC": {
-   "Value": 18,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m"
-  ],
-  "Senses": [
-   "vision aveugle 18 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "infernal",
-   "télépathie 36 m"
-  ],
-  "Skills": [],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 7
-   },
-   {
-    "Name": "Con",
-    "Modifier": 9
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 7
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 9
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques et non argentées"
-  ],
-  "DamageImmunities": [
-   "feu",
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "empoisonné"
-  ]
- },
- "Iron Golem": {
-  "Type": "Créature artificielle de taille G, sans alignement",
-  "AC": {
-   "Value": 20,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "comprend les langues de son créateur mais ne peut pas parler"
-  ],
-  "Skills": [],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "feu",
-   "poison",
-   "psychique",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques et non en adamantium"
-  ],
-  "ConditionImmunities": [
-   "charmé",
-   "épuisement",
-   "effrayé",
-   "paralysé",
-   "pétrifié",
-   "empoisonné"
-  ]
- },
  "Kraken": {
   "Type": "Créature monstrueuse (titan) de taille Gig, chaotique mauvais",
   "AC": {
@@ -18400,68 +19035,6 @@
    "empoisonné"
   ]
  },
- "Mummy Lord": {
-  "Type": "Mort-vivant de taille M, loyal mauvais",
-  "AC": {
-   "Value": 17,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "6 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "les langues qu'il connaissait de son vivant"
-  ],
-  "Skills": [
-   {
-    "Name": "Histoire",
-    "Modifier": 5
-   },
-   {
-    "Name": "Religion",
-    "Modifier": 5
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Con",
-    "Modifier": 8
-   },
-   {
-    "Name": "Int",
-    "Modifier": 5
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 9
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 8
-   }
-  ],
-  "DamageVulnerabilities": [
-   "contondant"
-  ],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "nécrotique",
-   "poison",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques"
-  ],
-  "ConditionImmunities": [
-   "charmé",
-   "épuisement",
-   "effrayé",
-   "paralysé",
-   "empoisonné"
-  ]
- },
  "Pit Fiend": {
   "Type": "Fiélon (diable) de taille G, loyal mauvais",
   "AC": {
@@ -18559,37 +19132,6 @@
    "épuisement",
    "effrayé"
   ]
- },
- "Purple Worm": {
-  "Type": "Créature monstrueuse de taille Gig, sans alignement",
-  "AC": {
-   "Value": 18,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "15 m",
-   "creusement 9 m"
-  ],
-  "Senses": [
-   "vision aveugle 9 m",
-   "perception des vibrations 18 m"
-  ],
-  "Languages": [],
-  "Skills": [],
-  "Saves": [
-   {
-    "Name": "Con",
-    "Modifier": 11
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 4
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
  },
  "Solar": {
   "Type": "Céleste de taille G, loyal bon",
