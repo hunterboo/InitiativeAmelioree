@@ -3741,7 +3741,184 @@
   "Components": "V, S",
   "Description": "Une tempête faite de nappes de flammes rugissantes apparaît à un endroit de votre choix à portée. La zone de la tempête se compose de dix cubes de 3 mètres d'arête au maximum, que vous pouvez disposer à votre guise. Chaque cube doit avoir au moins une face adjacente à celle d'un autre cube. Chaque créature dans la zone doit effectuer un jet de sauvegarde de Dextérité. Elle subit 7d10 dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nLe feu endommage les objets de la zone et embrase les objets inflammables qui ne sont ni portés ni transportés. Si vous le souhaitez, la végétation de la zone n'est pas affectée par ce sort."
  },
+ "Forcecage": {
+  "Name": "Cage de force",
+  "School": "Évocation",
+  "Classes": [
+   "Barde",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "30 mètres",
+  "Duration": "1 heure",
+  "Components": "V, S, M (de la poussière de rubis d'une valeur de 1 500 po)",
+  "Description": "Une prison cubique, immobile et invisible, faite de force magique, apparaît autour d'une zone de votre choix à portée. La prison peut être une cage ou une boîte pleine, au choix.\n\nUne prison en forme de cage peut mesurer jusqu'à 6 mètres de côté ; elle est faite de barreaux de 1 centimètre de diamètre espacés de 1 centimètre.\n\nUne prison en forme de boîte peut mesurer jusqu'à 3 mètres de côté ; elle crée une barrière pleine qui empêche toute matière de la traverser et bloque tous les sorts lancés vers l'intérieur ou l'extérieur de la zone.\n\nLorsque vous lancez le sort, toute créature qui se trouve entièrement dans la zone de la cage est prise au piège. Les créatures qui ne s'y trouvent que partiellement, ou qui sont trop grandes pour y tenir, sont repoussées loin du centre de la zone jusqu'à en être entièrement sorties.\n\nUne créature enfermée dans la cage ne peut pas en sortir par des moyens non magiques. Si elle tente d'en sortir par téléportation ou par voyage interplanaire, elle doit d'abord effectuer un jet de sauvegarde de Charisme. En cas de réussite, la créature peut utiliser cette magie pour sortir de la cage. En cas d'échec, elle ne peut pas en sortir et gaspille l'utilisation du sort ou de l'effet. La cage s'étend aussi dans le plan éthéré, ce qui bloque les déplacements éthérés.\n\nCe sort ne peut pas être dissipé par dissipation de la magie."
+ },
+ "Magnificent Mansion": {
+  "Name": "Manoir somptueux de Mordenkainen",
+  "School": "Invocation",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "90 mètres",
+  "Duration": "24 heures",
+  "Components": "V, S, M (un portail miniature sculpté dans l'ivoire, un petit morceau de marbre poli et une minuscule cuillère en argent, chacun d'une valeur minimale de 5 po)",
+  "Description": "Vous invoquez à portée une demeure extradimensionnelle qui dure pour toute la durée du sort. Vous choisissez l'emplacement de son unique entrée. L'entrée scintille légèrement et mesure 1,50 mètre de large et 3 mètres de haut. Vous et toute créature que vous désignez en lançant le sort pouvez entrer dans la demeure extradimensionnelle tant que le portail reste ouvert. Vous pouvez ouvrir ou fermer le portail si vous êtes à 9 mètres ou moins de lui. Une fois fermé, le portail est invisible.\n\nAu-delà du portail se trouve un magnifique vestibule qui donne sur de nombreuses pièces. L'atmosphère y est propre, fraîche et chaleureuse.\n\nVous pouvez créer le plan de votre choix, mais l'espace ne peut pas dépasser 50 cubes de 3 mètres d'arête. Le lieu est meublé et décoré à votre goût. Il contient assez de nourriture pour servir un banquet de neuf plats à 100 personnes au maximum. Un personnel de 100 serviteurs presque transparents s'occupe de tous ceux qui entrent. Vous décidez de l'apparence de ces serviteurs et de leur tenue. Ils obéissent entièrement à vos ordres. Chaque serviteur peut accomplir toute tâche dont serait capable un serviteur humain ordinaire, mais ils ne peuvent ni attaquer ni effectuer d'action qui blesserait directement une autre créature. Ils peuvent ainsi aller chercher des choses, nettoyer, raccommoder, plier des vêtements, allumer un feu, servir à manger, verser du vin, etc. Les serviteurs peuvent aller n'importe où dans le manoir, mais ne peuvent pas en sortir. Les meubles et autres objets créés par ce sort se dissipent en fumée s'ils sont emportés hors du manoir. Lorsque le sort prend fin, les créatures qui se trouvent dans l'espace extradimensionnel sont expulsées dans les espaces libres les plus proches de l'entrée."
+ },
+ "Mirage Arcane": {
+  "Name": "Mirage",
+  "School": "Illusion",
+  "Classes": [
+   "Barde",
+   "Druide",
+   "Magicien"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "Champ de vision",
+  "Duration": "10 jours",
+  "Components": "V, S",
+  "Description": "Vous donnez à un terrain situé dans une zone carrée de 1,5 kilomètre de côté au maximum l'apparence, les sons, les odeurs et même la texture d'un autre type de terrain. La forme générale du terrain reste cependant la même. Des champs ou une route peuvent ressembler à un marécage, une colline, une crevasse ou un autre terrain difficile ou infranchissable. Un étang peut sembler être une prairie herbeuse, un précipice une pente douce, ou un ravin jonché de rochers une route large et lisse.\n\nDe même, vous pouvez modifier l'apparence des constructions, ou en ajouter là où il n'y en a pas. Le sort ne déguise pas, ne dissimule pas et n'ajoute pas de créatures.\n\nL'illusion comprend des éléments sonores, visuels, tactiles et olfactifs : elle peut donc transformer un terrain dégagé en terrain difficile (ou l'inverse) ou gêner d'une autre manière les déplacements dans la zone. Tout élément du terrain illusoire (comme une pierre ou un bâton) emporté hors de la zone du sort disparaît immédiatement.\n\nLes créatures dotées de vision véritable voient à travers l'illusion la véritable forme du terrain ; tous les autres éléments de l'illusion demeurent cependant, de sorte que la créature, bien que consciente de la présence de l'illusion, peut toujours interagir physiquement avec elle."
+ },
+ "Plane Shift": {
+  "Name": "Changement de plan",
+  "School": "Invocation",
+  "Classes": [
+   "Clerc",
+   "Druide",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (une baguette de métal fourchue d'une valeur minimale de 250 po, accordée à un plan d'existence particulier)",
+  "Description": "Vous et jusqu'à huit créatures consentantes qui se tiennent par la main en cercle êtes transportés sur un autre plan d'existence. Vous pouvez indiquer une destination en termes généraux, comme la Cité d'Airain sur le plan élémentaire du Feu ou le palais de Dispater au deuxième niveau des Neuf Enfers, et vous apparaissez dans cette destination ou à proximité. Si vous tentez d'atteindre la Cité d'Airain, par exemple, vous pouvez arriver dans sa rue de l'Acier, devant sa porte des Cendres ou face à la ville, de l'autre côté de la mer de Feu, à la discrétion du MD.\n\nSi vous connaissez la séquence de symboles d'un cercle de téléportation situé sur un autre plan d'existence, ce sort peut aussi vous emmener jusqu'à ce cercle. Si le cercle de téléportation est trop petit pour accueillir toutes les créatures transportées, elles apparaissent dans les espaces inoccupés les plus proches du cercle.\n\nVous pouvez utiliser ce sort pour bannir une créature non consentante vers un autre plan. Choisissez une créature à votre allonge et faites une attaque de sort au corps à corps contre elle. En cas de réussite, la créature doit effectuer un jet de sauvegarde de Charisme. En cas d'échec, elle est transportée en un lieu aléatoire du plan d'existence que vous indiquez. Une créature ainsi transportée doit trouver elle-même le chemin du retour vers votre plan d'existence actuel."
+ },
+ "Prismatic Spray": {
+  "Name": "Rayons prismatiques",
+  "School": "Évocation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle (cône de 18 mètres)",
+  "Duration": "Instantanée",
+  "Components": "V, S",
+  "Description": "Huit rayons de lumière multicolores jaillissent de votre main. Chaque rayon a une couleur, un pouvoir et un effet différents. Chaque créature située dans un cône de 18 mètres doit effectuer un jet de sauvegarde de Dextérité. Pour chaque cible, lancez un d8 pour déterminer quel rayon coloré l'affecte.\n\n1 - Rouge : la cible subit 10d6 dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\n2 - Orange : la cible subit 10d6 dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\n3 - Jaune : la cible subit 10d6 dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\n4 - Vert : la cible subit 10d6 dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\n5 - Bleu : la cible subit 10d6 dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\n6 - Indigo : en cas d'échec, la cible est entravée. Elle doit ensuite effectuer un jet de sauvegarde de Constitution à la fin de chacun de ses tours. Si elle réussit trois jets, le sort prend fin. Si elle en rate trois, elle est définitivement changée en pierre et soumise à l'état pétrifié. Les réussites et les échecs n'ont pas besoin d'être consécutifs : notez les deux jusqu'à ce que la cible en accumule trois du même type.\n\n7 - Violet : en cas d'échec, la cible est aveuglée. Elle doit ensuite effectuer un jet de sauvegarde de Sagesse au début de votre prochain tour. Une réussite met fin à la cécité. En cas d'échec, la créature est transportée sur un autre plan d'existence choisi par le MD et n'est plus aveuglée. (En général, une créature qui se trouve sur un plan qui n'est pas son plan d'origine y est renvoyée, tandis que les autres créatures sont projetées dans le plan astral ou le plan éthéré.)\n\n8 - Spécial : la cible est frappée par deux rayons. Lancez deux fois de plus le dé, en relançant tout 8."
+ },
+ "Project Image": {
+  "Name": "Projection d'image",
+  "School": "Illusion",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "750 kilomètres",
+  "Duration": "Concentration, jusqu'à 1 jour",
+  "Components": "V, S, M (une petite réplique de vous-même, faite de matériaux d'une valeur minimale de 5 po)",
+  "Description": "Vous créez une copie illusoire de vous-même qui dure pour toute la durée du sort. La copie peut apparaître en n'importe quel endroit à portée que vous avez déjà vu, quels que soient les obstacles intermédiaires. L'illusion a votre apparence et votre voix, mais elle est intangible. Si l'illusion subit le moindre dégât, elle disparaît et le sort prend fin.\n\nVous pouvez utiliser votre action pour déplacer cette illusion d'une distance allant jusqu'à deux fois votre vitesse, et lui faire faire des gestes, parler et se comporter comme vous le souhaitez. Elle imite parfaitement vos manières.\n\nVous pouvez voir par ses yeux et entendre par ses oreilles comme si vous vous trouviez dans son espace. Lors de votre tour, par une action bonus, vous pouvez passer de ses sens aux vôtres, ou inversement. Tant que vous utilisez ses sens, vous êtes aveuglé et assourdi en ce qui concerne votre propre environnement.\n\nUne interaction physique avec l'image révèle qu'il s'agit d'une illusion, car les choses peuvent la traverser. Une créature qui utilise son action pour examiner l'image peut comprendre qu'il s'agit d'une illusion en réussissant un test d'Intelligence (Investigation) contre le DD de sauvegarde de votre sort. Si une créature perce l'illusion à jour, elle peut voir à travers l'image, et tous les sons qu'elle émet lui paraissent creux."
+ },
+ "Regenerate": {
+  "Name": "Régénération",
+  "School": "Transmutation",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Contact",
+  "Duration": "1 heure",
+  "Components": "V, S, M (un moulin à prières et de l'eau bénite)",
+  "Description": "Vous touchez une créature et stimulez sa capacité naturelle de guérison. La cible récupère 4d8 + 15 points de vie. Pour la durée du sort, elle récupère 1 point de vie au début de chacun de ses tours (10 points de vie par minute).\n\nLes membres tranchés de la cible (doigts, jambes, queue, etc.), le cas échéant, repoussent au bout de 2 minutes. Si vous avez la partie tranchée et la maintenez contre le moignon, le sort ressoude instantanément le membre au moignon."
+ },
+ "Resurrection": {
+  "Name": "Résurrection",
+  "School": "Nécromancie",
+  "Classes": [
+   "Barde",
+   "Clerc"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (un diamant d'une valeur minimale de 1 000 po, que le sort consume)",
+  "Description": "Vous touchez une créature morte depuis un siècle au plus, qui n'est pas morte de vieillesse et qui n'est pas un mort-vivant. Si son âme est libre et consentante, la cible revient à la vie avec tous ses points de vie.\n\nCe sort neutralise les poisons et guérit les maladies normales qui affligeaient la créature au moment de sa mort. Il ne supprime cependant pas les maladies magiques, les malédictions et les effets similaires ; si ceux-ci ne sont pas supprimés avant l'incantation, ils affligent la cible à son retour à la vie.\n\nCe sort referme toutes les blessures mortelles et restaure les parties du corps manquantes.\n\nRevenir d'entre les morts est une épreuve. La cible subit un malus de -4 à tous ses jets d'attaque, jets de sauvegarde et tests de caractéristique. Chaque fois qu'elle termine un repos long, le malus diminue de 1, jusqu'à disparaître.\n\nLancer ce sort pour ramener à la vie une créature morte depuis un an ou plus vous épuise considérablement. Jusqu'à la fin de votre prochain repos long, vous ne pouvez plus lancer de sorts, et vous avez un désavantage à tous les jets d'attaque, tests de caractéristique et jets de sauvegarde."
+ },
+ "Reverse Gravity": {
+  "Name": "Inversion de la gravité",
+  "School": "Transmutation",
+  "Classes": [
+   "Druide",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "30 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (une magnétite et de la limaille de fer)",
+  "Description": "Ce sort inverse la gravité dans un cylindre de 15 mètres de rayon et 30 mètres de haut centré sur un point à portée. Toutes les créatures et tous les objets de la zone qui ne sont pas ancrés au sol d'une manière ou d'une autre tombent vers le haut et atteignent le sommet de la zone lorsque vous lancez ce sort. Une créature peut effectuer un jet de sauvegarde de Dextérité pour s'agripper à un objet fixe à sa portée et éviter ainsi la chute.\n\nSi un objet solide (comme un plafond) se trouve sur le trajet de cette chute, les objets et les créatures qui tombent le heurtent comme lors d'une chute normale vers le bas. Si un objet ou une créature atteint le sommet de la zone sans rien heurter, il y reste, en oscillant légèrement, pour la durée du sort.\n\nÀ la fin du sort, les objets et créatures affectés retombent."
+ },
+ "Sequester": {
+  "Name": "Séquestration",
+  "School": "Transmutation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Contact",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M (une poudre composée de poussières de diamant, d'émeraude, de rubis et de saphir d'une valeur minimale de 5 000 po, que le sort consume)",
+  "Description": "Grâce à ce sort, une créature consentante ou un objet peut être caché et mis à l'abri de toute détection pour la durée du sort. Lorsque vous lancez le sort et touchez la cible, elle devient invisible et ne peut être ni ciblée par des sorts de divination ni perçue par les capteurs de scrutation créés par des sorts de divination.\n\nSi la cible est une créature, elle tombe dans un état d'animation suspendue. Le temps cesse de s'écouler pour elle, et elle ne vieillit pas.\n\nVous pouvez définir une condition qui met fin au sort prématurément. Cette condition peut être ce que vous voulez, mais elle doit se produire ou être visible à 1,5 kilomètre ou moins de la cible. Par exemple : « au bout de 1 000 ans » ou « lorsque la tarasque se réveillera ». Ce sort prend fin également si la cible subit le moindre dégât."
+ },
+ "Simulacrum": {
+  "Name": "Simulacre",
+  "School": "Illusion",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "12 heures",
+  "Range": "Contact",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M (de la neige ou de la glace en quantité suffisante pour faire une copie grandeur nature de la créature dupliquée, quelques cheveux, rognures d'ongles ou autres fragments du corps de cette créature placés dans la neige ou la glace, et de la poudre de rubis d'une valeur de 1 500 po saupoudrée sur le double, que le sort consume)",
+  "Description": "Vous façonnez le double illusoire d'une bête ou d'un humanoïde qui reste à portée pendant toute l'incantation du sort. Le double est une créature, en partie réelle et faite de glace ou de neige ; il peut effectuer des actions et être affecté comme une créature normale. Il paraît identique à l'original, mais il n'a que la moitié du maximum de points de vie de la créature et il est formé sans le moindre équipement. Pour le reste, l'illusion utilise toutes les statistiques de la créature qu'elle duplique.\n\nLe simulacre est amical envers vous et les créatures que vous désignez. Il obéit à vos ordres verbaux, se déplace et agit selon vos souhaits, et agit lors de votre tour en combat. Le simulacre est incapable d'apprendre ou de devenir plus puissant : il ne gagne jamais de niveau ni d'autres capacités, et il ne peut pas récupérer les emplacements de sorts dépensés.\n\nSi le simulacre est endommagé, vous pouvez le réparer dans un laboratoire d'alchimie, à l'aide d'herbes et de minéraux rares d'une valeur de 100 po par point de vie récupéré. Le simulacre dure jusqu'à ce qu'il tombe à 0 point de vie ; il redevient alors de la neige et fond instantanément.\n\nSi vous lancez de nouveau ce sort, tous les doubles actifs que vous avez créés avec ce sort sont instantanément détruits."
+ },
+ "Symbol": {
+  "Name": "Symbole",
+  "School": "Abjuration",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Contact",
+  "Duration": "Jusqu'à dissipation ou déclenchement",
+  "Components": "V, S, M (du mercure, du phosphore, et de la poudre de diamant et d'opale d'une valeur totale minimale de 1 000 po, que le sort consume)",
+  "Description": "Lorsque vous lancez ce sort, vous inscrivez un glyphe nuisible soit sur une surface (comme une portion de sol, un mur ou une table), soit à l'intérieur d'un objet qui peut être fermé pour dissimuler le glyphe (comme un livre, un parchemin ou un coffre au trésor). Si vous choisissez une surface, le glyphe peut couvrir une zone de cette surface de 3 mètres de diamètre au maximum. Si vous choisissez un objet, celui-ci doit rester en place : si l'objet est déplacé de plus de 3 mètres de l'endroit où vous avez lancé ce sort, le glyphe est brisé et le sort prend fin sans avoir été déclenché.\n\nLe glyphe est presque invisible ; il faut réussir un test d'Intelligence (Investigation) contre le DD de sauvegarde de votre sort pour le trouver.\n\nVous décidez de ce qui déclenche le glyphe lorsque vous lancez le sort. Pour les glyphes inscrits sur une surface, les déclencheurs les plus courants sont : toucher le glyphe ou marcher dessus, retirer un autre objet qui le recouvre, s'en approcher à une certaine distance, ou manipuler l'objet qui le porte. Pour les glyphes inscrits à l'intérieur d'un objet, les déclencheurs les plus courants sont : ouvrir l'objet, s'en approcher à une certaine distance, ou voir ou lire le glyphe.\n\nVous pouvez affiner le déclencheur pour que le sort ne s'active que dans certaines circonstances, selon les caractéristiques physiques d'une créature (comme sa taille ou son poids) ou selon son espèce (par exemple, la protection peut être réglée pour affecter les guenaudes ou les métamorphes). Vous pouvez aussi désigner des créatures qui ne déclenchent pas le glyphe, comme celles qui prononcent un certain mot de passe.\n\nLorsque vous inscrivez le glyphe, choisissez l'une des options ci-dessous pour son effet. Une fois déclenché, le glyphe brille et emplit une sphère de 18 mètres de rayon d'une lumière faible pendant 10 minutes, après quoi le sort prend fin. Chaque créature présente dans la sphère au moment où le glyphe s'active est ciblée par son effet, de même qu'une créature qui entre dans la sphère pour la première fois lors d'un tour ou qui y termine son tour.\n\nMort : chaque cible doit effectuer un jet de sauvegarde de Constitution ; elle subit 10d10 dégâts nécrotiques en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nDiscorde : chaque cible doit effectuer un jet de sauvegarde de Constitution. En cas d'échec, la cible se querelle et se dispute avec les autres créatures pendant 1 minute. Pendant ce temps, elle est incapable de communiquer de manière sensée et a un désavantage aux jets d'attaque et aux tests de caractéristique.\n\nTerreur : chaque cible doit effectuer un jet de sauvegarde de Sagesse et, en cas d'échec, elle est effrayée pendant 1 minute. Tant qu'elle est effrayée, la cible lâche ce qu'elle tient et doit s'éloigner d'au moins 9 mètres du glyphe à chacun de ses tours, si elle le peut.\n\nDésespoir : chaque cible doit effectuer un jet de sauvegarde de Charisme. En cas d'échec, la cible est accablée de désespoir pendant 1 minute. Pendant ce temps, elle ne peut ni attaquer ni cibler une créature avec des capacités, des sorts ou d'autres effets magiques nuisibles.\n\nFolie : chaque cible doit effectuer un jet de sauvegarde d'Intelligence. En cas d'échec, la cible devient folle pendant 1 minute. Une créature folle ne peut pas effectuer d'actions, ne comprend pas ce que disent les autres créatures, ne peut pas lire et ne prononce que des paroles incohérentes. Le MD contrôle ses déplacements, qui sont erratiques.\n\nDouleur : chaque cible doit effectuer un jet de sauvegarde de Constitution et, en cas d'échec, elle est neutralisée par une douleur atroce pendant 1 minute.\n\nSommeil : chaque cible doit effectuer un jet de sauvegarde de Sagesse et, en cas d'échec, elle tombe inconsciente pendant 10 minutes. Une créature se réveille si elle subit des dégâts ou si quelqu'un utilise une action pour la secouer ou la gifler afin de la réveiller.\n\nÉtourdissement : chaque cible doit effectuer un jet de sauvegarde de Sagesse et, en cas d'échec, elle est étourdie pendant 1 minute."
+ },
+ "Teleport": {
+  "Name": "Téléportation",
+  "School": "Invocation",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "3 mètres",
+  "Duration": "Instantanée",
+  "Components": "V",
+  "Description": "Ce sort transporte instantanément, vers une destination de votre choix, vous et jusqu'à huit créatures consentantes de votre choix que vous pouvez voir à portée, ou un unique objet que vous pouvez voir à portée. Si vous ciblez un objet, il doit pouvoir tenir entièrement dans un cube de 3 mètres d'arête, et il ne peut pas être tenu ou transporté par une créature non consentante. Vous devez connaître la destination choisie, et elle doit se trouver sur le même plan d'existence que vous. Votre familiarité avec la destination détermine si vous y arrivez sans encombre. Le MD lance un d100 et consulte la table.\n\nFamiliarité - Incident - Zone similaire - À côté de la cible - Sur la cible\nCercle permanent - x - x - x - 01-100\nObjet associé - x - x - x - 01-100\nTrès familier - 01-05 - 06-13 - 14-24 - 25-100\nVu en passant - 01-33 - 34-43 - 44-53 - 54-100\nVu une fois - 01-43 - 44-53 - 54-73 - 74-100\nDescription - 01-43 - 44-53 - 54-73 - 74-100\nFausse description - 01-50 - 51-100 - x - x\n\nFamiliarité : « cercle permanent » désigne un cercle de téléportation permanent dont vous connaissez la séquence de symboles. « Objet associé » signifie que vous possédez un objet provenant de la destination souhaitée, pris au cours des six derniers mois, comme un livre de la bibliothèque d'un magicien, des draps d'une suite royale ou un morceau de marbre du tombeau secret d'une liche.\n\n« Très familier » désigne un endroit où vous êtes allé très souvent, que vous avez étudié avec soin, ou que vous pouvez voir en lançant le sort. « Vu en passant » désigne un endroit que vous avez vu plus d'une fois, mais que vous ne connaissez pas très bien. « Vu une fois » désigne un endroit que vous avez vu une fois, éventuellement par magie. « Description » désigne un endroit dont vous connaissez l'emplacement et l'apparence grâce à la description de quelqu'un d'autre, peut-être une carte.\n\n« Fausse description » désigne un endroit qui n'existe pas. Vous avez peut-être tenté de scruter le sanctuaire d'un ennemi mais n'avez vu qu'une illusion, ou vous tentez de vous téléporter vers un lieu familier qui n'existe plus.\n\nSur la cible : vous et votre groupe (ou l'objet ciblé) apparaissez là où vous le souhaitez.\n\nÀ côté de la cible : vous et votre groupe (ou l'objet ciblé) apparaissez à une distance aléatoire de la destination, dans une direction aléatoire. L'écart correspond à 1d10 x 1d10 % de la distance à parcourir. Par exemple, si vous tentiez de parcourir 180 kilomètres, que vous arrivez à côté de la cible et obtenez 5 et 3 sur les deux d10, l'écart serait de 15 %, soit 27 kilomètres. Le MD détermine la direction au hasard en lançant un d8 : 1 pour le nord, 2 pour le nord-est, 3 pour l'est, et ainsi de suite sur la rose des vents. Si vous vous téléportiez vers une ville côtière et vous retrouviez à 27 kilomètres au large, vous pourriez avoir des ennuis.\n\nZone similaire : vous et votre groupe (ou l'objet ciblé) arrivez dans une zone différente, visuellement ou thématiquement similaire à la zone visée. Si vous vous rendiez dans votre propre laboratoire, par exemple, vous pourriez vous retrouver dans le laboratoire d'un autre magicien ou dans une boutique de fournitures alchimiques qui possède beaucoup des mêmes outils et instruments que votre laboratoire. En général, vous apparaissez dans l'endroit similaire le plus proche mais, comme le sort n'a pas de limite de portée, vous pourriez en théorie vous retrouver n'importe où sur le plan.\n\nIncident : la magie imprévisible du sort rend le voyage difficile. Chaque créature qui se téléporte (ou l'objet ciblé) subit 3d10 dégâts de force, et le MD relance le dé sur la table pour déterminer où vous arrivez (plusieurs incidents peuvent se produire, infligeant des dégâts à chaque fois)."
+ },
  "Animal Shapes": {
+  "Name": "Formes animales",
   "School": "Transmutation",
   "Classes": [
    "Druide"
@@ -3749,9 +3926,11 @@
   "CastingTime": "1 action",
   "Range": "9 mètres",
   "Duration": "Concentration, jusqu'à 24 heures",
-  "Components": "V, S"
+  "Components": "V, S",
+  "Description": "Votre magie transforme d'autres créatures en bêtes. Choisissez un nombre quelconque de créatures consentantes que vous pouvez voir à portée. Vous transformez chaque cible en une bête de taille G ou inférieure dont la puissance est de 4 ou moins. Lors des tours suivants, vous pouvez utiliser votre action pour donner une nouvelle forme aux créatures affectées.\n\nLa transformation dure, pour chaque cible, toute la durée du sort, ou jusqu'à ce que la cible tombe à 0 point de vie ou meure. Vous pouvez choisir une forme différente pour chaque cible. Les statistiques de jeu d'une cible sont remplacées par celles de la bête choisie, mais elle conserve son alignement et ses valeurs d'Intelligence, de Sagesse et de Charisme. La cible prend les points de vie de sa nouvelle forme et, lorsqu'elle reprend sa forme normale, elle retrouve le nombre de points de vie qu'elle avait avant sa transformation. Si elle reprend sa forme normale parce qu'elle est tombée à 0 point de vie, l'excédent de dégâts est reporté sur sa forme normale. Tant que cet excédent ne fait pas tomber la forme normale de la créature à 0 point de vie, elle ne perd pas connaissance. Les actions que la créature peut effectuer sont limitées par la nature de sa nouvelle forme, et elle ne peut ni parler ni lancer de sorts.\n\nL'équipement de la cible se fond dans sa nouvelle forme. La cible ne peut ni activer ni manier son équipement, ni en tirer le moindre bénéfice."
  },
  "Antimagic Field": {
+  "Name": "Champ antimagie",
   "School": "Abjuration",
   "Classes": [
    "Clerc",
@@ -3760,7 +3939,8 @@
   "CastingTime": "1 action",
   "Range": "Personnelle (sphère de 3 mètres de rayon)",
   "Duration": "Concentration, jusqu'à 1 heure",
-  "Components": "V, S M (a pinch of powdered iron or iron filings)"
+  "Components": "V, S M (une pincée de poudre de fer ou de limaille de fer)",
+  "Description": "Une sphère d'antimagie invisible de 3 mètres de rayon vous entoure. Cette zone est coupée de l'énergie magique qui imprègne le multivers. Dans la sphère, on ne peut pas lancer de sorts, les créatures convoquées disparaissent, et même les objets magiques deviennent ordinaires. Jusqu'à la fin du sort, la sphère se déplace avec vous, centrée sur vous.\n\nLes sorts et autres effets magiques, à l'exception de ceux créés par un artefact ou une divinité, sont suspendus dans la sphère et ne peuvent pas y pénétrer. Un emplacement dépensé pour lancer un sort suspendu est consommé. Tant qu'un effet est suspendu, il ne fonctionne pas, mais le temps passé suspendu est décompté de sa durée.\n\nEffets ciblés : les sorts et autres effets magiques, comme projectile magique et charme-personne, qui ciblent une créature ou un objet situé dans la sphère n'ont aucun effet sur cette cible.\n\nZones magiques : la zone d'un autre sort ou effet magique, comme boule de feu, ne peut pas s'étendre dans la sphère. Si la sphère chevauche une zone magique, la partie de la zone couverte par la sphère est suspendue. Par exemple, les flammes créées par un mur de feu sont suspendues dans la sphère, ce qui crée une brèche dans le mur si le chevauchement est assez important.\n\nSorts : tout sort ou autre effet magique actif sur une créature ou un objet situé dans la sphère est suspendu tant que la créature ou l'objet s'y trouve.\n\nObjets magiques : les propriétés et pouvoirs des objets magiques sont suspendus dans la sphère. Par exemple, une épée longue +1 située dans la sphère fonctionne comme une épée longue non magique. Les propriétés et pouvoirs d'une arme magique sont suspendus si elle est utilisée contre une cible située dans la sphère ou maniée par un attaquant situé dans la sphère. Si une arme magique ou une munition magique quitte entièrement la sphère (par exemple, si vous tirez une flèche magique ou lancez une lance magique sur une cible située hors de la sphère), la magie de l'objet cesse d'être suspendue dès qu'il en sort.\n\nVoyage magique : la téléportation et les voyages planaires ne fonctionnent pas dans la sphère, qu'elle soit la destination ou le point de départ de ce voyage magique. Un portail vers un autre lieu, un autre monde ou un autre plan d'existence, ainsi que l'ouverture d'un espace extradimensionnel comme celui créé par le sort corde enchantée, se ferme temporairement tant qu'il se trouve dans la sphère.\n\nCréatures et objets : une créature ou un objet convoqué ou créé par magie disparaît temporairement dans la sphère. Une telle créature réapparaît instantanément dès que l'espace qu'elle occupait ne se trouve plus dans la sphère.\n\nDissipation de la magie : les sorts et effets magiques comme dissipation de la magie n'ont aucun effet sur la sphère. De même, les sphères créées par différents sorts de champ antimagie ne s'annulent pas entre elles."
  },
  "Antipathy/Sympathy": {
   "School": "Enchantement",
@@ -3855,18 +4035,6 @@
   "Range": "45 mètres",
   "Duration": "Instantanée",
   "Components": "V, S, M (a handful of clay, crystal, glass, or mineral spheres)"
- },
- "Forcecage": {
-  "School": "Évocation",
-  "Classes": [
-   "Barde",
-   "Occultiste",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "30 mètres",
-  "Duration": "1 heure",
-  "Components": "V, S, M (ruby dust worth 1,500 gp)"
  },
  "Foresight": {
   "School": "Divination",
@@ -3978,43 +4146,6 @@
   "Duration": "24 heures",
   "Components": "V, S"
  },
- "Mirage Arcane": {
-  "School": "Illusion",
-  "Classes": [
-   "Barde",
-   "Druide",
-   "Magicien"
-  ],
-  "CastingTime": "10 minutes",
-  "Range": "Champ de vision",
-  "Duration": "10 jours",
-  "Components": "V, S"
- },
- "Magnificent Mansion": {
-  "School": "Invocation",
-  "Classes": [
-   "Barde",
-   "Magicien"
-  ],
-  "CastingTime": "1 minute",
-  "Range": "90 mètres",
-  "Duration": "24 heures",
-  "Components": "V, S, M (a miniature portal carved from ivory, a small piece of polished marble, and a tiny silver spoon, each item worth at least 5 gp)"
- },
- "Plane Shift": {
-  "School": "Invocation",
-  "Classes": [
-   "Clerc",
-   "Druide",
-   "Ensorceleur",
-   "Occultiste",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "Contact",
-  "Duration": "Instantanée",
-  "Components": "V, S, M (a forked, metal rod worth at least 250 gp, attuned to a particular plane of existence)"
- },
  "Power Word Kill": {
   "School": "Enchantement",
   "Classes": [
@@ -4041,17 +4172,6 @@
   "Duration": "Instantanée",
   "Components": "V"
  },
- "Prismatic Spray": {
-  "School": "Évocation",
-  "Classes": [
-   "Ensorceleur",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "Personnelle (cône de 18 mètres)",
-  "Duration": "Instantanée",
-  "Components": "V, S"
- },
  "Prismatic Wall": {
   "School": "Abjuration",
   "Classes": [
@@ -4061,62 +4181,6 @@
   "Range": "18 mètres",
   "Duration": "10 minutes",
   "Components": "V, S"
- },
- "Project Image": {
-  "School": "Illusion",
-  "Classes": [
-   "Barde",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "750 kilomètres",
-  "Duration": "Concentration, jusqu'à 1 jour",
-  "Components": "V, S, M (a small replica of you made from materials worth at least 5 gp)"
- },
- "Regenerate": {
-  "School": "Transmutation",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Druide"
-  ],
-  "CastingTime": "1 minute",
-  "Range": "Contact",
-  "Duration": "1 heure",
-  "Components": "V, S, M (a prayer wheel and holy water)"
- },
- "Resurrection": {
-  "School": "Nécromancie",
-  "Classes": [
-   "Barde",
-   "Clerc"
-  ],
-  "CastingTime": "1 heure",
-  "Range": "Contact",
-  "Duration": "Instantanée",
-  "Components": "V, S, M (a diamond worth at least 1,000 gp, which the spell consumes)"
- },
- "Reverse Gravity": {
-  "School": "Transmutation",
-  "Classes": [
-   "Druide",
-   "Ensorceleur",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "30 mètres",
-  "Duration": "Concentration, jusqu'à 1 minute",
-  "Components": "V, S, M (a lodestone and iron filings)"
- },
- "Sequester": {
-  "School": "Transmutation",
-  "Classes": [
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "Contact",
-  "Duration": "Jusqu'à dissipation",
-  "Components": "V, S, M (a powder composed of diamond, emerald, ruby, and sapphire dust worth at least 5,000 gp, which the spell consumes)"
  },
  "Shapechange": {
   "School": "Transmutation",
@@ -4128,16 +4192,6 @@
   "Range": "Personnelle",
   "Duration": "Concentration, jusqu'à 1 heure",
   "Components": "V, S, M (a jade circlet worth at least 1,500 gp, which you must place on your head before you cast the spell)"
- },
- "Simulacrum": {
-  "School": "Illusion",
-  "Classes": [
-   "Magicien"
-  ],
-  "CastingTime": "12 heures",
-  "Range": "Contact",
-  "Duration": "Jusqu'à dissipation",
-  "Components": "V, S, M (snow or ice in quantities sufficient to made a life-size copy of the duplicated creature some hair, fingernail clippings, or other piece of that creature's body placed inside the snow or ice and powdered ruby worth 1,500 gp, sprinkled over the duplicate and consumed by the spell)"
  },
  "Storm of Vengeance": {
   "School": "Invocation",
@@ -4160,30 +4214,6 @@
   "Range": "45 mètres",
   "Duration": "Instantanée",
   "Components": "V, S, M (fire and a piece of sunstone)"
- },
- "Symbol": {
-  "School": "Abjuration",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Magicien"
-  ],
-  "CastingTime": "1 minute",
-  "Range": "Contact",
-  "Duration": "Jusqu'à dissipation ou déclenchement",
-  "Components": "V, S, M (mercury, phosphorus, and powdered diamond and opal with a total value of at least 1,000 gp, which the spell consumes)"
- },
- "Teleport": {
-  "School": "Invocation",
-  "Classes": [
-   "Barde",
-   "Ensorceleur",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "3 mètres",
-  "Duration": "Instantanée",
-  "Components": "V"
  },
  "Time Stop": {
   "School": "Transmutation",
