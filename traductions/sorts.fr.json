@@ -3544,6 +3544,203 @@
   "Components": "V, S",
   "Description": "Vous implorez l'aide d'une entité d'un autre monde. Cet être doit vous être connu : un dieu, un primordial, un prince démon ou un autre être d'une puissance cosmique. Cette entité vous envoie, pour vous aider, un céleste, un élémentaire ou un fiélon qui lui est loyal, et le fait apparaître dans un espace inoccupé à portée. Si vous connaissez le nom d'une créature précise, vous pouvez le prononcer en lançant ce sort pour la demander, mais vous pouvez tout de même obtenir une autre créature (au choix du MD).\n\nLorsque la créature apparaît, elle n'est contrainte à aucun comportement particulier. Vous pouvez lui demander d'accomplir un service en échange d'une rétribution, mais elle n'est pas obligée d'accepter. La tâche demandée peut être simple (« Fais-nous traverser le gouffre en volant » ou « Aide-nous à livrer une bataille ») ou complexe (« Espionne nos ennemis » ou « Protège-nous pendant notre incursion dans le donjon »). Vous devez pouvoir communiquer avec la créature pour négocier ses services.\n\nLa rétribution peut prendre des formes variées. Un céleste peut exiger un don important d'or ou d'objets magiques à un temple allié, tandis qu'un fiélon peut réclamer un sacrifice vivant ou un trésor. Certaines créatures peuvent échanger leurs services contre une quête que vous accomplissez.\n\nEn règle générale, une tâche qui se mesure en minutes exige une rétribution de 100 po par minute. Une tâche qui se mesure en heures exige 1 000 po par heure. Et une tâche qui se mesure en jours (10 jours au maximum) exige 10 000 po par jour. Le MD peut ajuster ces rétributions selon les circonstances dans lesquelles vous lancez le sort. Si la tâche correspond aux valeurs de la créature, la rétribution peut être réduite de moitié, voire supprimée. Les tâches sans danger n'exigent généralement que la moitié de la rétribution suggérée, tandis que les tâches particulièrement dangereuses peuvent exiger davantage. Les créatures acceptent rarement des tâches qui semblent suicidaires.\n\nUne fois la tâche accomplie, ou à l'expiration de la durée de service convenue, la créature retourne sur son plan d'origine après vous en avoir rendu compte, si la tâche s'y prête et si c'est possible. Si vous ne parvenez pas à vous entendre sur le prix de ses services, la créature retourne immédiatement sur son plan d'origine.\n\nUne créature enrôlée dans votre groupe compte comme l'un de ses membres et reçoit une part entière des points d'expérience accordés."
  },
+ "Programmed Illusion": {
+  "Name": "Illusion programmée",
+  "School": "Illusion",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M",
+  "Description": "Vous créez, à portée, l'illusion d'un objet, d'une créature ou d'un autre phénomène visible, qui s'active lorsqu'une condition précise se produit. L'illusion est imperceptible jusque-là. Elle ne doit pas dépasser un cube de 9 mètres d'arête, et vous décidez, en lançant le sort, du comportement de l'illusion et des sons qu'elle émet. Cette représentation scénarisée peut durer jusqu'à 5 minutes.\n\nLorsque la condition que vous avez définie se produit, l'illusion apparaît et se comporte comme vous l'avez décrit. Une fois sa représentation terminée, l'illusion disparaît et reste en sommeil pendant 10 minutes. Passé ce délai, elle peut de nouveau être activée.\n\nLa condition de déclenchement peut être aussi générale ou détaillée que vous le souhaitez, mais elle doit reposer sur des conditions visuelles ou sonores qui se produisent à 9 mètres ou moins de la zone. Par exemple, vous pourriez créer une illusion de vous-même qui apparaît et met en garde ceux qui tentent d'ouvrir une porte piégée, ou faire en sorte que l'illusion ne se déclenche que lorsqu'une créature prononce le bon mot ou la bonne phrase.\n\nUne interaction physique avec l'image révèle qu'il s'agit d'une illusion, car les choses peuvent la traverser. Une créature qui utilise son action pour examiner l'image peut comprendre qu'il s'agit d'une illusion en réussissant un test d'Intelligence (Investigation) contre le DD de sauvegarde de votre sort. Si une créature perce l'illusion à jour, elle peut voir à travers l'image, et tous les sons qu'elle émet lui paraissent creux."
+ },
+ "Sunbeam": {
+  "Name": "Rayon de soleil",
+  "School": "Évocation",
+  "Classes": [
+   "Druide",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle (ligne de 18 mètres)",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (une loupe)",
+  "Description": "Un rayon de lumière éclatante jaillit de votre main sur une ligne de 18 mètres de long et 1,50 mètre de large. Chaque créature sur la ligne doit effectuer un jet de sauvegarde de Constitution. En cas d'échec, elle subit 6d8 dégâts radiants et est aveuglée jusqu'à votre prochain tour. En cas de réussite, elle subit la moitié de ces dégâts et n'est pas aveuglée par ce sort. Les morts-vivants et les vases ont un désavantage à ce jet de sauvegarde.\n\nPar une action, lors de n'importe quel tour jusqu'à la fin du sort, vous pouvez créer une nouvelle ligne de rayonnement.\n\nPour la durée du sort, une particule d'un éclat éblouissant brille dans votre main. Elle émet une lumière vive dans un rayon de 9 mètres et une lumière faible sur 9 mètres supplémentaires. Cette lumière est celle du soleil."
+ },
+ "Transport via Plants": {
+  "Name": "Voyage par les plantes",
+  "School": "Invocation",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "3 mètres",
+  "Duration": "1 round",
+  "Components": "V, S",
+  "Description": "Ce sort crée un lien magique entre une plante inanimée de taille G ou supérieure à portée et une autre plante, à n'importe quelle distance, sur le même plan d'existence. Vous devez avoir déjà vu ou touché la plante de destination au moins une fois. Pour la durée du sort, toute créature peut entrer dans la plante ciblée et ressortir de la plante de destination en dépensant 1,50 mètre de déplacement."
+ },
+ "True Seeing": {
+  "Name": "Vision suprême",
+  "School": "Divination",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Contact",
+  "Duration": "1 heure",
+  "Components": "V, S, M (un onguent pour les yeux d'une valeur de 25 po, fait de poudre de champignon, de safran et de graisse, que le sort consume)",
+  "Description": "Ce sort confère à la créature consentante que vous touchez la capacité de voir les choses telles qu'elles sont réellement. Pour la durée du sort, la créature bénéficie de la vision véritable, remarque les portes secrètes dissimulées par magie et peut voir dans le plan éthéré, le tout jusqu'à une portée de 36 mètres."
+ },
+ "Wall of Ice": {
+  "Name": "Mur de glace",
+  "School": "Évocation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S, M (un petit morceau de quartz)",
+  "Description": "Vous créez un mur de glace sur une surface solide à portée. Vous pouvez lui donner la forme d'un dôme hémisphérique ou d'une sphère de 3 mètres de rayon au maximum, ou celle d'une surface plane composée de dix panneaux de 3 mètres de côté. Chaque panneau doit être contigu à un autre. Quelle que soit sa forme, le mur a une épaisseur de 30 centimètres et dure pour toute la durée du sort.\n\nSi le mur traverse l'espace d'une créature lorsqu'il apparaît, la créature présente dans sa zone est repoussée d'un côté du mur et doit effectuer un jet de sauvegarde de Dextérité. Elle subit 10d6 dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nLe mur est un objet qui peut être endommagé, et donc percé. Il a une CA de 12 et 30 points de vie par section de 3 mètres, et il est vulnérable aux dégâts de feu. Réduire une section de 3 mètres à 0 point de vie la détruit et laisse derrière elle une nappe d'air glacial dans l'espace qu'occupait le mur. Une créature qui traverse la nappe d'air glacial pour la première fois lors d'un tour doit effectuer un jet de sauvegarde de Constitution. Elle subit 5d6 dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou supérieur, les dégâts infligés par le mur à son apparition augmentent de 2d6, et ceux infligés par la traversée de la nappe d'air glacial de 1d6, par niveau d'emplacement au-delà du niveau 6."
+ },
+ "Wall of Thorns": {
+  "Name": "Mur d'épines",
+  "School": "Invocation",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S, M (une poignée d'épines)",
+  "Description": "Vous créez un mur de broussailles résistantes, souples et enchevêtrées, hérissées d'épines acérées comme des aiguilles. Le mur apparaît à portée sur une surface solide et dure pour toute la durée du sort. Vous pouvez lui donner jusqu'à 18 mètres de long, 3 mètres de haut et 1,50 mètre d'épaisseur, ou en faire un cercle de 6 mètres de diamètre, jusqu'à 6 mètres de haut et 1,50 mètre d'épaisseur. Le mur bloque la ligne de vue.\n\nLorsque le mur apparaît, chaque créature située dans sa zone doit effectuer un jet de sauvegarde de Dextérité. Elle subit 7d8 dégâts perforants en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nUne créature peut traverser le mur, mais lentement et douloureusement. Pour chaque tranche de 1,50 mètre parcourue à travers le mur, elle doit dépenser 6 mètres de déplacement. De plus, la première fois qu'une créature entre dans le mur lors d'un tour, ou qu'elle y termine son tour, elle doit effectuer un jet de sauvegarde de Dextérité. Elle subit 7d8 dégâts tranchants en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou supérieur, les deux types de dégâts augmentent de 1d8 par niveau d'emplacement au-delà du niveau 6."
+ },
+ "Wind Walk": {
+  "Name": "Marche sur le vent",
+  "School": "Transmutation",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "9 mètres",
+  "Duration": "8 heures",
+  "Components": "V, S, M (du feu et de l'eau bénite)",
+  "Description": "Vous et jusqu'à dix créatures consentantes que vous pouvez voir à portée prenez une forme gazeuse pour la durée du sort, ressemblant à des volutes de nuage. Sous cette forme nuageuse, une créature a une vitesse de vol de 90 mètres et la résistance aux dégâts des armes non magiques. Les seules actions qu'une créature peut effectuer sous cette forme sont l'action Foncer ou le retour à sa forme normale. Ce retour prend 1 minute, pendant laquelle la créature est neutralisée et ne peut pas se déplacer. Jusqu'à la fin du sort, une créature peut reprendre sa forme nuageuse, ce qui demande aussi une transformation de 1 minute.\n\nSi une créature est sous forme nuageuse et en vol lorsque l'effet prend fin, elle descend de 18 mètres par round pendant 1 minute jusqu'à atterrir sans dommage. Si elle ne peut pas atterrir au bout d'une minute, la créature tombe sur la distance restante."
+ },
+ "Word of Recall": {
+  "Name": "Rappel",
+  "School": "Invocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 action",
+  "Range": "1,50 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M",
+  "Description": "Vous et jusqu'à cinq créatures consentantes situées à 1,50 mètre ou moins de vous vous téléportez instantanément vers un sanctuaire désigné au préalable. Vous et les créatures qui se téléportent avec vous apparaissez dans l'espace inoccupé le plus proche de l'endroit que vous avez désigné en préparant votre sanctuaire (voir ci-dessous). Si vous lancez ce sort sans avoir préparé de sanctuaire, il n'a aucun effet.\n\nVous devez désigner un sanctuaire en lançant ce sort dans un lieu, comme un temple, consacré ou fortement lié à votre divinité. Si vous tentez de lancer le sort de cette manière dans une zone qui n'est pas consacrée à votre divinité, il n'a aucun effet."
+ },
+ "Arcane Sword": {
+  "Name": "Épée de Mordenkainen",
+  "School": "Évocation",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (une épée miniature en platine dont la poignée et le pommeau sont en cuivre et en zinc, d'une valeur de 250 po)",
+  "Description": "Vous créez un plan de force en forme d'épée qui flotte à portée. Il dure pour toute la durée du sort.\n\nLorsque l'épée apparaît, vous effectuez une attaque de sort au corps à corps contre une cible de votre choix située à 1,50 mètre ou moins de l'épée. En cas de réussite, la cible subit 3d10 dégâts de force. Jusqu'à la fin du sort, vous pouvez utiliser une action bonus à chacun de vos tours pour déplacer l'épée de 6 mètres au maximum vers un endroit que vous pouvez voir et répéter cette attaque contre la même cible ou contre une autre."
+ },
+ "Conjure Celestial": {
+  "Name": "Invocation de céleste",
+  "School": "Invocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "27 mètres",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "V, S",
+  "Description": "Vous convoquez un céleste de puissance 4 ou inférieure, qui apparaît dans un espace inoccupé que vous pouvez voir à portée. Le céleste disparaît lorsqu'il tombe à 0 point de vie ou lorsque le sort prend fin.\n\nLe céleste est amical envers vous et vos compagnons pour la durée du sort. Lancez l'initiative du céleste, qui a ses propres tours. Il obéit à tous les ordres verbaux que vous lui donnez (aucune action requise de votre part), tant qu'ils ne vont pas à l'encontre de son alignement. Si vous ne lui donnez aucun ordre, il se défend contre les créatures hostiles, mais n'effectue aucune autre action. Le MD dispose des statistiques du céleste.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort avec un emplacement de sort de niveau 9, vous convoquez un céleste de puissance 5 ou inférieure."
+ },
+ "Delayed Blast Fireball": {
+  "Name": "Boule de feu à retardement",
+  "School": "Évocation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "45 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (une minuscule boule de guano de chauve-souris et de soufre)",
+  "Description": "Un rayon de lumière jaune jaillit de votre doigt pointé, puis se condense en un point choisi à portée, où il reste sous la forme d'une perle lumineuse pour la durée du sort. Lorsque le sort prend fin, parce que votre concentration est rompue ou parce que vous décidez d'y mettre fin, la perle s'épanouit dans un grondement sourd en une explosion de flammes qui contourne les angles. Chaque créature située dans une sphère de 6 mètres de rayon centrée sur ce point doit effectuer un jet de sauvegarde de Dextérité. Une créature subit des dégâts de feu égaux au total des dégâts accumulés en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nLes dégâts de base du sort sont de 12d6. Si, à la fin de votre tour, la perle n'a pas encore explosé, les dégâts augmentent de 1d6.\n\nSi la perle lumineuse est touchée avant la fin du délai, la créature qui la touche doit effectuer un jet de sauvegarde de Dextérité. En cas d'échec, le sort prend fin immédiatement et la perle s'embrase. En cas de réussite, la créature peut lancer la perle à 12 mètres au maximum. Lorsqu'elle frappe une créature ou un objet solide, le sort prend fin et la perle explose.\n\nLe feu endommage les objets de la zone et embrase les objets inflammables qui ne sont ni portés ni transportés.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 8 ou supérieur, les dégâts de base augmentent de 1d6 par niveau d'emplacement au-delà du niveau 7."
+ },
+ "Divine Word": {
+  "Name": "Parole divine",
+  "School": "Évocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 action bonus",
+  "Range": "9 mètres",
+  "Duration": "Instantanée",
+  "Components": "V",
+  "Description": "Vous prononcez une parole divine, imprégnée du pouvoir qui a façonné le monde à l'aube de la création. Choisissez un nombre quelconque de créatures que vous pouvez voir à portée. Chaque créature qui peut vous entendre doit effectuer un jet de sauvegarde de Charisme. En cas d'échec, une créature subit un effet qui dépend de ses points de vie actuels.\n\n• 50 points de vie ou moins : assourdie pendant 1 minute\n\n• 40 points de vie ou moins : assourdie et aveuglée pendant 10 minutes\n\n• 30 points de vie ou moins : aveuglée, assourdie et étourdie pendant 1 heure\n\n• 20 points de vie ou moins : tuée sur le coup\n\nQuels que soient ses points de vie actuels, un céleste, un élémentaire, une fée ou un fiélon qui échoue à son jet est renvoyé sur son plan d'origine (s'il n'y est pas déjà) et ne peut pas revenir sur votre plan actuel pendant 24 heures, par quelque moyen que ce soit, sauf un sort de souhait."
+ },
+ "Etherealness": {
+  "Name": "Forme éthérée",
+  "School": "Transmutation",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Jusqu'à 8 heures",
+  "Components": "V, S",
+  "Description": "Vous pénétrez dans les régions frontalières du plan éthéré, là où il chevauche votre plan actuel. Vous restez dans l'Éther frontalier pour la durée du sort ou jusqu'à ce que vous utilisiez votre action pour y mettre fin. Pendant ce temps, vous pouvez vous déplacer dans n'importe quelle direction. Si vous montez ou descendez, chaque mètre de déplacement vous coûte un mètre supplémentaire. Vous pouvez voir et entendre le plan d'où vous venez, mais tout y paraît gris, et vous ne pouvez rien voir au-delà de 18 mètres.\n\nLorsque vous êtes dans le plan éthéré, vous ne pouvez affecter et être affecté que par les autres créatures de ce plan. Les créatures qui ne s'y trouvent pas ne peuvent ni vous percevoir ni interagir avec vous, à moins qu'une capacité spéciale ou une magie ne leur en donne le pouvoir.\n\nVous ignorez tous les objets et effets qui ne se trouvent pas dans le plan éthéré, ce qui vous permet de traverser les objets que vous percevez sur le plan d'où vous venez.\n\nLorsque le sort prend fin, vous retournez immédiatement sur le plan d'où vous venez, à l'endroit que vous occupez. Si vous occupez alors le même endroit qu'un objet solide ou une créature, vous êtes immédiatement repoussé vers l'espace inoccupé le plus proche que vous pouvez occuper, et vous subissez 2 dégâts de force par tranche de 30 centimètres de déplacement ainsi subi.\n\nCe sort n'a aucun effet si vous le lancez alors que vous êtes dans le plan éthéré ou sur un plan qui ne le borde pas, comme l'un des plans extérieurs.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 8 ou supérieur, vous pouvez cibler jusqu'à trois créatures consentantes (vous y compris) par niveau d'emplacement au-delà du niveau 7. Les créatures doivent se trouver à 3 mètres ou moins de vous lorsque vous lancez le sort."
+ },
+ "Finger of Death": {
+  "Name": "Doigt de mort",
+  "School": "Nécromancie",
+  "Classes": [
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S",
+  "Description": "Vous envoyez une énergie négative à travers le corps d'une créature que vous pouvez voir à portée, lui causant une douleur cuisante. La cible doit effectuer un jet de sauvegarde de Constitution. Elle subit 7d8+30 dégâts nécrotiques en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nUn humanoïde tué par ce sort se relève au début de votre prochain tour sous la forme d'un zombi placé de façon permanente sous vos ordres, qui suit de son mieux vos ordres verbaux."
+ },
+ "Fire Storm": {
+  "Name": "Tempête de feu",
+  "School": "Évocation",
+  "Classes": [
+   "Clerc",
+   "Druide",
+   "Ensorceleur"
+  ],
+  "CastingTime": "1 action",
+  "Range": "45 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S",
+  "Description": "Une tempête faite de nappes de flammes rugissantes apparaît à un endroit de votre choix à portée. La zone de la tempête se compose de dix cubes de 3 mètres d'arête au maximum, que vous pouvez disposer à votre guise. Chaque cube doit avoir au moins une face adjacente à celle d'un autre cube. Chaque créature dans la zone doit effectuer un jet de sauvegarde de Dextérité. Elle subit 7d10 dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nLe feu endommage les objets de la zone et embrase les objets inflammables qui ne sont ni portés ni transportés. Si vous le souhaitez, la végétation de la zone n'est pas affectée par ce sort."
+ },
  "Animal Shapes": {
   "School": "Transmutation",
   "Classes": [
@@ -3598,16 +3795,6 @@
   "Duration": "Instantanée",
   "Components": "V, S, M (a diamond worth at least 1,000 gp and at least 1 cubic inch of flesh of the creature that is to be cloned, which the spell consumes, and a vessel worth at least 2,000 gp that has a sealable lid and is large enough to hold a Medium creature, such as a huge urn, coffin, mud-filled cyst in the ground, or crystal container filled with salt water)"
  },
- "Conjure Celestial": {
-  "School": "Invocation",
-  "Classes": [
-   "Clerc"
-  ],
-  "CastingTime": "1 minute",
-  "Range": "27 mètres",
-  "Duration": "Concentration, jusqu'à 1 heure",
-  "Components": "V, S"
- },
  "Control Weather": {
   "School": "Transmutation",
   "Classes": [
@@ -3620,17 +3807,6 @@
   "Duration": "Concentration, jusqu'à 8 heures",
   "Components": "V, S, M (burning incense and bits of earth and wood mixed in water)"
  },
- "Delayed Blast Fireball": {
-  "School": "Évocation",
-  "Classes": [
-   "Ensorceleur",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "45 mètres",
-  "Duration": "Concentration, jusqu'à 1 minute",
-  "Components": "V, S, M (a tine ball of bat guano and sulfur)"
- },
  "Demiplane": {
   "School": "Invocation",
   "Classes": [
@@ -3641,16 +3817,6 @@
   "Range": "18 mètres",
   "Duration": "1 heure",
   "Components": "S"
- },
- "Divine Word": {
-  "School": "Évocation",
-  "Classes": [
-   "Clerc"
-  ],
-  "CastingTime": "1 action bonus",
-  "Range": "9 mètres",
-  "Duration": "Instantanée",
-  "Components": "V"
  },
  "Dominate Monster": {
   "School": "Enchantement",
@@ -3677,20 +3843,6 @@
   "Duration": "Concentration, jusqu'à 1 minute",
   "Components": "V, S, M (a pinch of dirt, a piece of rock, and a lump of clay)"
  },
- "Etherealness": {
-  "School": "Transmutation",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Ensorceleur",
-   "Occultiste",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "Personnelle",
-  "Duration": "Jusqu'à 8 heures",
-  "Components": "V, S"
- },
  "Feeblemind": {
   "School": "Enchantement",
   "Classes": [
@@ -3703,30 +3855,6 @@
   "Range": "45 mètres",
   "Duration": "Instantanée",
   "Components": "V, S, M (a handful of clay, crystal, glass, or mineral spheres)"
- },
- "Finger of Death": {
-  "School": "Nécromancie",
-  "Classes": [
-   "Ensorceleur",
-   "Occultiste",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "18 mètres",
-  "Duration": "Instantanée",
-  "Components": "V, S"
- },
- "Fire Storm": {
-  "School": "Évocation",
-  "Classes": [
-   "Clerc",
-   "Druide",
-   "Ensorceleur"
-  ],
-  "CastingTime": "1 action",
-  "Range": "45 mètres",
-  "Duration": "Instantanée",
-  "Components": "V, S"
  },
  "Forcecage": {
   "School": "Évocation",
@@ -3873,17 +4001,6 @@
   "Duration": "24 heures",
   "Components": "V, S, M (a miniature portal carved from ivory, a small piece of polished marble, and a tiny silver spoon, each item worth at least 5 gp)"
  },
- "Arcane Sword": {
-  "School": "Évocation",
-  "Classes": [
-   "Barde",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "18 mètres",
-  "Duration": "Concentration, jusqu'à 1 minute",
-  "Components": "V, S, M (a miniature platinum sword with a grip and pommel of copper and zinc, worth 250 gp)"
- },
  "Plane Shift": {
   "School": "Invocation",
   "Classes": [
@@ -3944,17 +4061,6 @@
   "Range": "18 mètres",
   "Duration": "10 minutes",
   "Components": "V, S"
- },
- "Programmed Illusion": {
-  "School": "Illusion",
-  "Classes": [
-   "Barde",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "36 mètres",
-  "Duration": "Jusqu'à dissipation",
-  "Components": "V, S, M"
  },
  "Project Image": {
   "School": "Illusion",
@@ -4043,18 +4149,6 @@
   "Duration": "Concentration, jusqu'à 1 minute",
   "Components": "V, S"
  },
- "Sunbeam": {
-  "School": "Évocation",
-  "Classes": [
-   "Druide",
-   "Ensorceleur",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "Personnelle (ligne de 18 mètres)",
-  "Duration": "Concentration, jusqu'à 1 minute",
-  "Components": "V, S, M (a magnifying glass)"
- },
  "Sunburst": {
   "School": "Évocation",
   "Classes": [
@@ -4102,16 +4196,6 @@
   "Duration": "Instantanée",
   "Components": "V"
  },
- "Transport via Plants": {
-  "School": "Invocation",
-  "Classes": [
-   "Druide"
-  ],
-  "CastingTime": "1 action",
-  "Range": "3 mètres",
-  "Duration": "1 round",
-  "Components": "V, S"
- },
  "True Polymorph": {
   "School": "Transmutation",
   "Classes": [
@@ -4135,40 +4219,6 @@
   "Duration": "Instantanée",
   "Components": "V, S, M (a sprinkle of holy water and diamonds worth at least 25,000 gp, which the spell consumes)"
  },
- "True Seeing": {
-  "School": "Divination",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Ensorceleur",
-   "Occultiste",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "Contact",
-  "Duration": "1 heure",
-  "Components": "V, S, M (an ointment for the eyes that costs 25 gp, is made from mushroom powder, saffron, and fat, and is consumed by the spell)"
- },
- "Wall of Ice": {
-  "School": "Évocation",
-  "Classes": [
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "36 mètres",
-  "Duration": "Concentration, jusqu'à 10 minutes",
-  "Components": "V, S, M (a small piece of quartz)"
- },
- "Wall of Thorns": {
-  "School": "Invocation",
-  "Classes": [
-   "Druide"
-  ],
-  "CastingTime": "1 action",
-  "Range": "36 mètres",
-  "Duration": "Concentration, jusqu'à 10 minutes",
-  "Components": "V, S, M (a handful of thorns)"
- },
  "Weird": {
   "School": "Illusion",
   "Classes": [
@@ -4179,16 +4229,6 @@
   "Duration": "Concentration, jusqu'à 1 minute",
   "Components": "V, S"
  },
- "Wind Walk": {
-  "School": "Transmutation",
-  "Classes": [
-   "Druide"
-  ],
-  "CastingTime": "1 minute",
-  "Range": "9 mètres",
-  "Duration": "8 heures",
-  "Components": "V, S, M (fire and holy water)"
- },
  "Wish": {
   "School": "Invocation",
   "Classes": [
@@ -4197,16 +4237,6 @@
   ],
   "CastingTime": "1 action",
   "Range": "Personnelle",
-  "Duration": "Instantanée",
-  "Components": "V, S, M"
- },
- "Word of Recall": {
-  "School": "Invocation",
-  "Classes": [
-   "Clerc"
-  ],
-  "CastingTime": "1 action",
-  "Range": "1,50 mètres",
   "Duration": "Instantanée",
   "Components": "V, S, M"
  }
