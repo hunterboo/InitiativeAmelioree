@@ -13653,6 +13653,761 @@
   "Reactions": [],
   "LegendaryActions": []
  },
+ "Young Copper Dragon": {
+  "Type": "Dragon de taille G, chaotique bon",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "escalade 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 7
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 4
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "acide"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Jeune dragon de cuivre",
+  "Traits": [],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une cible. Touché : 15 (2d10 + 4) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes de souffle (recharge 5-6)",
+    "Content": "Le dragon utilise l'une des armes de souffle suivantes.\nSouffle d'acide. Le dragon exhale de l'acide sur une ligne de 12 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 14 ; elle subit 40 (9d8) dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\nSouffle ralentissant. Le dragon exhale un gaz dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 14. En cas d'échec, la créature ne peut pas utiliser de réactions, sa vitesse est réduite de moitié et elle ne peut pas effectuer plus d'une attaque lors de son tour. De plus, elle peut utiliser soit une action, soit une action bonus lors de son tour, mais pas les deux. Ces effets durent 1 minute. La créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Assassin": {
+  "Type": "Humanoïde (toute race) de taille M, tout alignement non bon",
+  "AC": {
+   "Value": 15,
+   "Notes": "(cuir clouté)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "Thieves' cant plus deux langues au choix"
+  ],
+  "Skills": [
+   {
+    "Name": "Acrobaties",
+    "Modifier": 6
+   },
+   {
+    "Name": "Tromperie",
+    "Modifier": 3
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 3
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Int",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "poison"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Assassin",
+  "Traits": [
+   {
+    "Name": "Assassinat",
+    "Content": "Pendant son premier tour, l'assassin a l'avantage aux jets d'attaque contre toute créature qui n'a pas encore joué son tour. Toute attaque réussie de l'assassin contre une créature surprise est un coup critique.",
+    "Usage": ""
+   },
+   {
+    "Name": "Évasion",
+    "Content": "Si l'assassin est soumis à un effet qui lui permet d'effectuer un jet de sauvegarde de Dextérité pour ne subir que la moitié des dégâts, il ne subit aucun dégât en cas de réussite, et seulement la moitié des dégâts en cas d'échec.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque sournoise (1/tour)",
+    "Content": "L'assassin inflige 13 (4d6) dégâts supplémentaires lorsqu'il touche une cible avec une attaque d'arme en ayant l'avantage au jet d'attaque, ou lorsque la cible se trouve à 1,50 m ou moins d'un allié de l'assassin qui n'est pas neutralisé et que l'assassin n'a pas de désavantage au jet d'attaque.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "L'assassin effectue deux attaques d'épée courte.",
+    "Usage": ""
+   },
+   {
+    "Name": "Épée courte",
+    "Content": "Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts perforants, et la cible doit effectuer un jet de sauvegarde de Constitution DD 15 ; elle subit 24 (7d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   },
+   {
+    "Name": "Arbalète légère",
+    "Content": "Attaque d'arme à distance : +6 au toucher, portée 24/96 m, une cible. Touché : 7 (1d8 + 3) dégâts perforants, et la cible doit effectuer un jet de sauvegarde de Constitution DD 15 ; elle subit 24 (7d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Cloaker": {
+  "Type": "Aberration de taille G, chaotique neutre",
+  "AC": {
+   "Value": 14,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "3 m",
+   "vol 12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "profond",
+   "commun des profondeurs"
+  ],
+  "Skills": [
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Manteleur",
+  "Traits": [
+   {
+    "Name": "Transfert de dégâts",
+    "Content": "Tant qu'il est accroché à une créature, le manteleur ne subit que la moitié des dégâts qui lui sont infligés (arrondie à l'inférieur), et cette créature subit l'autre moitié.",
+    "Usage": ""
+   },
+   {
+    "Name": "Apparence trompeuse",
+    "Content": "Tant que le manteleur reste immobile sans exposer sa face inférieure, il est impossible de le distinguer d'une cape de cuir sombre.",
+    "Usage": ""
+   },
+   {
+    "Name": "Sensibilité à la lumière",
+    "Content": "Dans une lumière vive, le manteleur a un désavantage aux jets d'attaque et aux tests de Sagesse (Perception) basés sur la vue.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le manteleur effectue deux attaques : une avec sa morsure et une avec sa queue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une créature. Touché : 10 (2d6 + 3) dégâts perforants et, si la cible est de taille G ou inférieure, le manteleur s'accroche à elle. Si le manteleur a l'avantage contre la cible, il s'accroche à sa tête, et la cible est aveuglée et incapable de respirer tant qu'il reste accroché. Tant qu'il est accroché, le manteleur ne peut effectuer cette attaque que contre la cible, avec l'avantage au jet d'attaque. Le manteleur peut se détacher en dépensant 1,50 m de son déplacement. Une créature, y compris la cible, peut utiliser son action pour détacher le manteleur en réussissant un test de Force DD 16.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +6 au toucher, allonge 3 m, une créature. Touché : 7 (1d8 + 3) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Gémissement",
+    "Content": "Chaque créature située à 18 m ou moins du manteleur, qui peut entendre son gémissement et qui n'est pas une aberration, doit réussir un jet de sauvegarde de Sagesse DD 13, sinon elle est effrayée jusqu'à la fin du prochain tour du manteleur. Si une créature réussit son jet, elle est immunisée contre le gémissement du manteleur pendant 24 heures.",
+    "Usage": ""
+   },
+   {
+    "Name": "Fantasmes (se recharge après un repos court ou long)",
+    "Content": "Le manteleur crée magiquement trois doubles illusoires de lui-même s'il ne se trouve pas dans une lumière vive. Les doubles se déplacent avec lui et imitent ses actions, en changeant de position de sorte qu'il est impossible de savoir quel manteleur est le vrai. Si le manteleur se retrouve dans une zone de lumière vive, les doubles disparaissent.\nChaque fois qu'une créature cible le manteleur avec une attaque ou un sort nuisible alors qu'il reste un double, elle détermine au hasard si elle cible le manteleur ou l'un des doubles. Une créature n'est pas affectée par cet effet magique si elle ne peut pas voir ou si elle dépend d'autres sens que la vue.\nUn double a la CA du manteleur et utilise ses jets de sauvegarde. Si une attaque touche un double, ou si un double échoue à un jet de sauvegarde contre un effet qui inflige des dégâts, le double disparaît.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Frost Giant": {
+  "Type": "Géant de taille TG, neutre mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure en patchwork)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 9
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 3
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Géant du givre",
+  "Traits": [],
+  "Actions": [
+   {
+    "Name": "Filet lesté",
+    "Content": "Attaque d'arme à distance : +5 au toucher, portée 6/18 m, une créature de taille P, M ou G. Touché : la cible est entravée jusqu'à ce qu'elle se libère du filet. Toute créature peut utiliser son action pour effectuer un test de Force DD 17 afin de se libérer ou de libérer une autre créature prise dans le filet ; l'effet prend fin en cas de réussite. Infliger 15 dégâts tranchants au filet (CA 12) le détruit et libère la cible.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le géant effectue deux attaques de hache à deux mains.",
+    "Usage": ""
+   },
+   {
+    "Name": "Hache à deux mains",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 3 m, une cible. Touché : 25 (3d12 + 6) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Rocher",
+    "Content": "Attaque d'arme à distance : +9 au toucher, portée 18/72 m, une cible. Touché : 28 (4d10 + 6) dégâts contondants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Hezrou": {
+  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 16,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu",
+   "foudre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ],
+  "Name": "Hezrou",
+  "Traits": [
+   {
+    "Name": "Résistance à la magie",
+    "Content": "Le hezrou a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Puanteur",
+    "Content": "Toute créature qui commence son tour à 3 m ou moins du hezrou doit réussir un jet de sauvegarde de Constitution DD 14, sinon elle est empoisonnée jusqu'au début de son prochain tour. Si elle réussit son jet, la créature est immunisée contre la puanteur du hezrou pendant 24 heures.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le hezrou effectue trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 15 (2d10 + 4) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Variante : convocation de démon (1/jour)",
+    "Content": "Le démon choisit ce qu'il convoque et tente une convocation magique.\nUn hezrou a 30 % de chances de convoquer 2d6 dretchs ou un hezrou.\nUn démon convoqué apparaît dans un espace inoccupé situé à 18 m ou moins de celui qui l'a convoqué, agit comme son allié et ne peut pas convoquer d'autres démons. Il reste pendant 1 minute, jusqu'à ce que lui-même ou celui qui l'a convoqué meure, ou jusqu'à ce que ce dernier le congédie par une action.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Hydra": {
+  "Type": "Créature monstrueuse de taille TG, sans alignement",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "nage 9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Hydre",
+  "Traits": [
+   {
+    "Name": "Apnée",
+    "Content": "L'hydre peut retenir son souffle pendant 1 heure.",
+    "Usage": ""
+   },
+   {
+    "Name": "Têtes multiples",
+    "Content": "L'hydre a cinq têtes. Tant qu'elle a plus d'une tête, elle a l'avantage aux jets de sauvegarde contre les états aveuglé, charmé, assourdi, effrayé, étourdi et inconscient.\nChaque fois que l'hydre subit 25 dégâts ou plus en un seul tour, l'une de ses têtes meurt. Si toutes ses têtes meurent, l'hydre meurt.\nÀ la fin de son tour, il lui pousse deux têtes pour chaque tête morte depuis son dernier tour, sauf si elle a subi des dégâts de feu depuis son dernier tour. L'hydre récupère 10 points de vie pour chaque tête qui repousse ainsi.",
+    "Usage": ""
+   },
+   {
+    "Name": "Têtes réactives",
+    "Content": "Pour chaque tête au-delà de la première, l'hydre obtient une réaction supplémentaire qui ne peut servir qu'aux attaques d'opportunité.",
+    "Usage": ""
+   },
+   {
+    "Name": "Vigilante",
+    "Content": "Lorsque l'hydre dort, au moins une de ses têtes reste éveillée.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "L'hydre effectue autant d'attaques de morsure qu'elle a de têtes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 10 (1d10 + 5) dégâts perforants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Spirit Naga": {
+  "Type": "Créature monstrueuse de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "commun"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 5
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 5
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "empoisonné"
+  ],
+  "Name": "Naga corrupteur",
+  "Traits": [
+   {
+    "Name": "Reconstitution",
+    "Content": "S'il meurt, le naga revient à la vie au bout de 1d6 jours et récupère tous ses points de vie. Seul un sort de souhait peut empêcher ce trait de fonctionner.",
+    "Usage": ""
+   },
+   {
+    "Name": "Incantation",
+    "Content": "Le naga est un lanceur de sorts de niveau 10. Sa caractéristique d'incantation est l'Intelligence (DD de sauvegarde des sorts 14, +6 au toucher pour les attaques de sort), et il n'a besoin que de composantes verbales pour lancer ses sorts. Il a préparé les sorts de magicien suivants :\n\n• Sorts mineurs (à volonté) : main de mage, illusion mineure, rayon de givre\n• Niveau 1 (4 emplacements) : charme-personne, détection de la magie, sommeil\n• Niveau 2 (3 emplacements) : détection des pensées, immobilisation de personne\n• Niveau 3 (3 emplacements) : éclair, respiration aquatique\n• Niveau 4 (3 emplacements) : flétrissement, porte dimensionnelle\n• Niveau 5 (2 emplacements) : domination de personne",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une créature. Touché : 7 (1d6 + 4) dégâts perforants, et la cible doit effectuer un jet de sauvegarde de Constitution DD 13 ; elle subit 31 (7d8) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Tyrannosaurus Rex": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "15 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Tyrannosaure",
+  "Traits": [],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le tyrannosaure effectue deux attaques : une avec sa morsure et une avec sa queue. Il ne peut pas effectuer les deux attaques contre la même cible.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 33 (4d12 + 7) dégâts perforants. Si la cible est une créature de taille M ou inférieure, elle est agrippée (DD 17 pour s'échapper). Tant que l'empoignade dure, la cible est entravée, et le tyrannosaure ne peut pas mordre une autre cible.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 20 (3d8 + 7) dégâts contondants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Young Bronze Dragon": {
+  "Type": "Dragon de taille G, loyal bon",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perspicacité",
+    "Modifier": 4
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 7
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 3
+   },
+   {
+    "Name": "Con",
+    "Modifier": 7
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Jeune dragon de bronze",
+  "Traits": [
+   {
+    "Name": "Amphibie",
+    "Content": "Le dragon peut respirer à l'air libre et sous l'eau.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 16 (2d10 + 5) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 12 (2d6 + 5) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes de souffle (recharge 5-6)",
+    "Content": "Le dragon utilise l'une des armes de souffle suivantes.\nSouffle de foudre. Le dragon exhale de la foudre sur une ligne de 18 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 15 ; elle subit 55 (10d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\nSouffle répulsif. Le dragon exhale une énergie répulsive dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Force DD 15. En cas d'échec, elle est repoussée à 12 m du dragon.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Young Green Dragon": {
+  "Type": "Dragon de taille G, loyal mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 7
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 4
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ],
+  "Name": "Jeune dragon vert",
+  "Traits": [
+   {
+    "Name": "Amphibie",
+    "Content": "Le dragon peut respirer à l'air libre et sous l'eau.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une cible. Touché : 15 (2d10 + 4) dégâts perforants plus 7 (2d6) dégâts de poison.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Souffle empoisonné (recharge 5-6)",
+    "Content": "Le dragon exhale un gaz toxique dans un cône de 9 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 14 ; elle subit 42 (12d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
  "Aboleth": {
   "Type": "Aberration de taille G, loyal mauvais",
   "AC": {
@@ -14974,54 +15729,6 @@
   "DamageImmunities": [],
   "ConditionImmunities": []
  },
- "Assassin": {
-  "Type": "Humanoïde (toute race) de taille M, tout alignement non bon",
-  "AC": {
-   "Value": 15,
-   "Notes": "(cuir clouté)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [],
-  "Languages": [
-   "Thieves' cant plus deux langues au choix"
-  ],
-  "Skills": [
-   {
-    "Name": "Acrobaties",
-    "Modifier": 6
-   },
-   {
-    "Name": "Tromperie",
-    "Modifier": 3
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 3
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 9
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 6
-   },
-   {
-    "Name": "Int",
-    "Modifier": 4
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "poison"
-  ],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
  "Balor": {
   "Type": "Fiélon (démon) de taille TG, chaotique mauvais",
   "AC": {
@@ -15245,35 +15952,6 @@
    "pétrifié",
    "empoisonné"
   ]
- },
- "Cloaker": {
-  "Type": "Aberration de taille G, chaotique neutre",
-  "AC": {
-   "Value": 14,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "3 m",
-   "vol 12 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "profond",
-   "commun des profondeurs"
-  ],
-  "Skills": [
-   {
-    "Name": "Discrétion",
-    "Modifier": 5
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
  },
  "Cloud Giant": {
   "Type": "Géant de taille TG, neutre bon (50 %) ou neutre mauvais (50 %)",
@@ -15580,50 +16258,6 @@
   ],
   "ConditionImmunities": []
  },
- "Frost Giant": {
-  "Type": "Géant de taille TG, neutre mauvais",
-  "AC": {
-   "Value": 15,
-   "Notes": "(armure en patchwork)"
-  },
-  "Speed": [
-   "12 m"
-  ],
-  "Senses": [],
-  "Languages": [
-   "géant"
-  ],
-  "Skills": [
-   {
-    "Name": "Athlétisme",
-    "Modifier": 9
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 3
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Con",
-    "Modifier": 8
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 3
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 4
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "froid"
-  ],
-  "ConditionImmunities": []
- },
  "Glabrezu": {
   "Type": "Fiélon (démon) de taille G, chaotique mauvais",
   "AC": {
@@ -15774,53 +16408,6 @@
    "effrayé"
   ]
  },
- "Hezrou": {
-  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
-  "AC": {
-   "Value": 16,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "abyssal",
-   "télépathie 36 m"
-  ],
-  "Skills": [],
-  "Saves": [
-   {
-    "Name": "For",
-    "Modifier": 7
-   },
-   {
-    "Name": "Con",
-    "Modifier": 8
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 4
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "froid",
-   "feu",
-   "foudre",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques"
-  ],
-  "DamageImmunities": [
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "empoisonné"
-  ]
- },
  "Horned Devil": {
   "Type": "Fiélon (diable) de taille G, loyal mauvais",
   "AC": {
@@ -15871,32 +16458,6 @@
   "ConditionImmunities": [
    "empoisonné"
   ]
- },
- "Hydra": {
-  "Type": "Créature monstrueuse de taille TG, sans alignement",
-  "AC": {
-   "Value": 15,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m",
-   "nage 9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 6
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
  },
  "Ice Devil": {
   "Type": "Fiélon (diable) de taille G, loyal mauvais",
@@ -16560,51 +17121,6 @@
    "empoisonné"
   ]
  },
- "Spirit Naga": {
-  "Type": "Créature monstrueuse de taille G, chaotique mauvais",
-  "AC": {
-   "Value": 15,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "abyssal",
-   "commun"
-  ],
-  "Skills": [],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 6
-   },
-   {
-    "Name": "Con",
-    "Modifier": 5
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 5
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 6
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "charmé",
-   "empoisonné"
-  ]
- },
  "Stone Golem": {
   "Type": "Créature artificielle de taille G, sans alignement",
   "AC": {
@@ -16773,29 +17289,6 @@
   "DamageImmunities": [],
   "ConditionImmunities": []
  },
- "Tyrannosaurus Rex": {
-  "Type": "Bête de taille TG, sans alignement",
-  "AC": {
-   "Value": 13,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "15 m"
-  ],
-  "Senses": [],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 4
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
  "Vampire": {
   "Type": "Mort-vivant (métamorphe) de taille M, loyal mauvais",
   "AC": {
@@ -16899,122 +17392,6 @@
   ],
   "ConditionImmunities": []
  },
- "Young Bronze Dragon": {
-  "Type": "Dragon de taille G, loyal bon",
-  "AC": {
-   "Value": 18,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "vol 24 m",
-   "nage 12 m"
-  ],
-  "Senses": [
-   "vision aveugle 9 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
-   {
-    "Name": "Perspicacité",
-    "Modifier": 4
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 7
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 3
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 3
-   },
-   {
-    "Name": "Con",
-    "Modifier": 7
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 4
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 6
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "foudre"
-  ],
-  "ConditionImmunities": []
- },
- "Young Copper Dragon": {
-  "Type": "Dragon de taille G, chaotique bon",
-  "AC": {
-   "Value": 17,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "escalade 12 m",
-   "vol 24 m"
-  ],
-  "Senses": [
-   "vision aveugle 9 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
-   {
-    "Name": "Tromperie",
-    "Modifier": 5
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 7
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 4
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 4
-   },
-   {
-    "Name": "Con",
-    "Modifier": 6
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 4
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 5
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "acide"
-  ],
-  "ConditionImmunities": []
- },
  "Young Gold Dragon": {
   "Type": "Dragon de taille G, loyal bon",
   "AC": {
@@ -17076,66 +17453,6 @@
    "feu"
   ],
   "ConditionImmunities": []
- },
- "Young Green Dragon": {
-  "Type": "Dragon de taille G, loyal mauvais",
-  "AC": {
-   "Value": 18,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "vol 24 m",
-   "nage 12 m"
-  ],
-  "Senses": [
-   "vision aveugle 9 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
-   {
-    "Name": "Tromperie",
-    "Modifier": 5
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 7
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 4
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 4
-   },
-   {
-    "Name": "Con",
-    "Modifier": 6
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 4
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 5
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "empoisonné"
-  ]
  },
  "Young Red Dragon": {
   "Type": "Dragon de taille G, chaotique mauvais",

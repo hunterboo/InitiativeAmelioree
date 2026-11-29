@@ -1,0 +1,77 @@
+### Young Copper Dragon => Jeune dragon de cuivre
+[A] Attaques multiples :: Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une cible. Touché : 15 (2d10 + 4) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.
+[A] Armes de souffle (recharge 5-6) :: Le dragon utilise l'une des armes de souffle suivantes.
+Souffle d'acide. Le dragon exhale de l'acide sur une ligne de 12 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 14 ; elle subit 40 (9d8) dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle ralentissant. Le dragon exhale un gaz dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 14. En cas d'échec, la créature ne peut pas utiliser de réactions, sa vitesse est réduite de moitié et elle ne peut pas effectuer plus d'une attaque lors de son tour. De plus, elle peut utiliser soit une action, soit une action bonus lors de son tour, mais pas les deux. Ces effets durent 1 minute. La créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+### Assassin => Assassin
+[T] Assassinat :: Pendant son premier tour, l'assassin a l'avantage aux jets d'attaque contre toute créature qui n'a pas encore joué son tour. Toute attaque réussie de l'assassin contre une créature surprise est un coup critique.
+[T] Évasion :: Si l'assassin est soumis à un effet qui lui permet d'effectuer un jet de sauvegarde de Dextérité pour ne subir que la moitié des dégâts, il ne subit aucun dégât en cas de réussite, et seulement la moitié des dégâts en cas d'échec.
+[T] Attaque sournoise (1/tour) :: L'assassin inflige 13 (4d6) dégâts supplémentaires lorsqu'il touche une cible avec une attaque d'arme en ayant l'avantage au jet d'attaque, ou lorsque la cible se trouve à 1,50 m ou moins d'un allié de l'assassin qui n'est pas neutralisé et que l'assassin n'a pas de désavantage au jet d'attaque.
+[A] Attaques multiples :: L'assassin effectue deux attaques d'épée courte.
+[A] Épée courte :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts perforants, et la cible doit effectuer un jet de sauvegarde de Constitution DD 15 ; elle subit 24 (7d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[A] Arbalète légère :: Attaque d'arme à distance : +6 au toucher, portée 24/96 m, une cible. Touché : 7 (1d8 + 3) dégâts perforants, et la cible doit effectuer un jet de sauvegarde de Constitution DD 15 ; elle subit 24 (7d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Cloaker => Manteleur
+[T] Transfert de dégâts :: Tant qu'il est accroché à une créature, le manteleur ne subit que la moitié des dégâts qui lui sont infligés (arrondie à l'inférieur), et cette créature subit l'autre moitié.
+[T] Apparence trompeuse :: Tant que le manteleur reste immobile sans exposer sa face inférieure, il est impossible de le distinguer d'une cape de cuir sombre.
+[T] Sensibilité à la lumière :: Dans une lumière vive, le manteleur a un désavantage aux jets d'attaque et aux tests de Sagesse (Perception) basés sur la vue.
+[A] Attaques multiples :: Le manteleur effectue deux attaques : une avec sa morsure et une avec sa queue.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une créature. Touché : 10 (2d6 + 3) dégâts perforants et, si la cible est de taille G ou inférieure, le manteleur s'accroche à elle. Si le manteleur a l'avantage contre la cible, il s'accroche à sa tête, et la cible est aveuglée et incapable de respirer tant qu'il reste accroché. Tant qu'il est accroché, le manteleur ne peut effectuer cette attaque que contre la cible, avec l'avantage au jet d'attaque. Le manteleur peut se détacher en dépensant 1,50 m de son déplacement. Une créature, y compris la cible, peut utiliser son action pour détacher le manteleur en réussissant un test de Force DD 16.
+[A] Queue :: Attaque d'arme au corps à corps : +6 au toucher, allonge 3 m, une créature. Touché : 7 (1d8 + 3) dégâts tranchants.
+[A] Gémissement :: Chaque créature située à 18 m ou moins du manteleur, qui peut entendre son gémissement et qui n'est pas une aberration, doit réussir un jet de sauvegarde de Sagesse DD 13, sinon elle est effrayée jusqu'à la fin du prochain tour du manteleur. Si une créature réussit son jet, elle est immunisée contre le gémissement du manteleur pendant 24 heures.
+[A] Fantasmes (se recharge après un repos court ou long) :: Le manteleur crée magiquement trois doubles illusoires de lui-même s'il ne se trouve pas dans une lumière vive. Les doubles se déplacent avec lui et imitent ses actions, en changeant de position de sorte qu'il est impossible de savoir quel manteleur est le vrai. Si le manteleur se retrouve dans une zone de lumière vive, les doubles disparaissent.
+Chaque fois qu'une créature cible le manteleur avec une attaque ou un sort nuisible alors qu'il reste un double, elle détermine au hasard si elle cible le manteleur ou l'un des doubles. Une créature n'est pas affectée par cet effet magique si elle ne peut pas voir ou si elle dépend d'autres sens que la vue.
+Un double a la CA du manteleur et utilise ses jets de sauvegarde. Si une attaque touche un double, ou si un double échoue à un jet de sauvegarde contre un effet qui inflige des dégâts, le double disparaît.
+### Frost Giant => Géant du givre
+[A] Filet lesté :: Attaque d'arme à distance : +5 au toucher, portée 6/18 m, une créature de taille P, M ou G. Touché : la cible est entravée jusqu'à ce qu'elle se libère du filet. Toute créature peut utiliser son action pour effectuer un test de Force DD 17 afin de se libérer ou de libérer une autre créature prise dans le filet ; l'effet prend fin en cas de réussite. Infliger 15 dégâts tranchants au filet (CA 12) le détruit et libère la cible.
+[A] Attaques multiples :: Le géant effectue deux attaques de hache à deux mains.
+[A] Hache à deux mains :: Attaque d'arme au corps à corps : +9 au toucher, allonge 3 m, une cible. Touché : 25 (3d12 + 6) dégâts tranchants.
+[A] Rocher :: Attaque d'arme à distance : +9 au toucher, portée 18/72 m, une cible. Touché : 28 (4d10 + 6) dégâts contondants.
+### Hezrou => Hezrou
+[T] Résistance à la magie :: Le hezrou a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Puanteur :: Toute créature qui commence son tour à 3 m ou moins du hezrou doit réussir un jet de sauvegarde de Constitution DD 14, sinon elle est empoisonnée jusqu'au début de son prochain tour. Si elle réussit son jet, la créature est immunisée contre la puanteur du hezrou pendant 24 heures.
+[A] Attaques multiples :: Le hezrou effectue trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 15 (2d10 + 4) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.
+[A] Variante : convocation de démon (1/jour) :: Le démon choisit ce qu'il convoque et tente une convocation magique.
+Un hezrou a 30 % de chances de convoquer 2d6 dretchs ou un hezrou.
+Un démon convoqué apparaît dans un espace inoccupé situé à 18 m ou moins de celui qui l'a convoqué, agit comme son allié et ne peut pas convoquer d'autres démons. Il reste pendant 1 minute, jusqu'à ce que lui-même ou celui qui l'a convoqué meure, ou jusqu'à ce que ce dernier le congédie par une action.
+### Hydra => Hydre
+[T] Apnée :: L'hydre peut retenir son souffle pendant 1 heure.
+[T] Têtes multiples :: L'hydre a cinq têtes. Tant qu'elle a plus d'une tête, elle a l'avantage aux jets de sauvegarde contre les états aveuglé, charmé, assourdi, effrayé, étourdi et inconscient.
+Chaque fois que l'hydre subit 25 dégâts ou plus en un seul tour, l'une de ses têtes meurt. Si toutes ses têtes meurent, l'hydre meurt.
+À la fin de son tour, il lui pousse deux têtes pour chaque tête morte depuis son dernier tour, sauf si elle a subi des dégâts de feu depuis son dernier tour. L'hydre récupère 10 points de vie pour chaque tête qui repousse ainsi.
+[T] Têtes réactives :: Pour chaque tête au-delà de la première, l'hydre obtient une réaction supplémentaire qui ne peut servir qu'aux attaques d'opportunité.
+[T] Vigilante :: Lorsque l'hydre dort, au moins une de ses têtes reste éveillée.
+[A] Attaques multiples :: L'hydre effectue autant d'attaques de morsure qu'elle a de têtes.
+[A] Morsure :: Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 10 (1d10 + 5) dégâts perforants.
+### Spirit Naga => Naga corrupteur
+[T] Reconstitution :: S'il meurt, le naga revient à la vie au bout de 1d6 jours et récupère tous ses points de vie. Seul un sort de souhait peut empêcher ce trait de fonctionner.
+[T] Incantation :: Le naga est un lanceur de sorts de niveau 10. Sa caractéristique d'incantation est l'Intelligence (DD de sauvegarde des sorts 14, +6 au toucher pour les attaques de sort), et il n'a besoin que de composantes verbales pour lancer ses sorts. Il a préparé les sorts de magicien suivants :
+
+• Sorts mineurs (à volonté) : main de mage, illusion mineure, rayon de givre
+• Niveau 1 (4 emplacements) : charme-personne, détection de la magie, sommeil
+• Niveau 2 (3 emplacements) : détection des pensées, immobilisation de personne
+• Niveau 3 (3 emplacements) : éclair, respiration aquatique
+• Niveau 4 (3 emplacements) : flétrissement, porte dimensionnelle
+• Niveau 5 (2 emplacements) : domination de personne
+[A] Morsure :: Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une créature. Touché : 7 (1d6 + 4) dégâts perforants, et la cible doit effectuer un jet de sauvegarde de Constitution DD 13 ; elle subit 31 (7d8) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Tyrannosaurus Rex => Tyrannosaure
+[A] Attaques multiples :: Le tyrannosaure effectue deux attaques : une avec sa morsure et une avec sa queue. Il ne peut pas effectuer les deux attaques contre la même cible.
+[A] Morsure :: Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 33 (4d12 + 7) dégâts perforants. Si la cible est une créature de taille M ou inférieure, elle est agrippée (DD 17 pour s'échapper). Tant que l'empoignade dure, la cible est entravée, et le tyrannosaure ne peut pas mordre une autre cible.
+[A] Queue :: Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 20 (3d8 + 7) dégâts contondants.
+### Young Bronze Dragon => Jeune dragon de bronze
+[T] Amphibie :: Le dragon peut respirer à l'air libre et sous l'eau.
+[A] Attaques multiples :: Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 16 (2d10 + 5) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 12 (2d6 + 5) dégâts tranchants.
+[A] Armes de souffle (recharge 5-6) :: Le dragon utilise l'une des armes de souffle suivantes.
+Souffle de foudre. Le dragon exhale de la foudre sur une ligne de 18 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 15 ; elle subit 55 (10d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle répulsif. Le dragon exhale une énergie répulsive dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Force DD 15. En cas d'échec, elle est repoussée à 12 m du dragon.
+### Young Green Dragon => Jeune dragon vert
+[T] Amphibie :: Le dragon peut respirer à l'air libre et sous l'eau.
+[A] Attaques multiples :: Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une cible. Touché : 15 (2d10 + 4) dégâts perforants plus 7 (2d6) dégâts de poison.
+[A] Griffes :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.
+[A] Souffle empoisonné (recharge 5-6) :: Le dragon exhale un gaz toxique dans un cône de 9 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 14 ; elle subit 42 (12d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
