@@ -34,9 +34,17 @@ Le voyant indique l'état : gris = arrêté, orange = démarrage, vert = local, 
   navigateur comme deux sites différents. Utilisez toujours la même adresse sur un appareil donné, et
   passez par **Settings > Account > Export / Import** pour transférer vos données.
 
+## Traduction de l'interface
+
+Les libellés de l'interface sont dans **`client/Traduction/Dictionnaire.ts`** : texte anglais à gauche,
+traduction à droite. Pour changer un mot, modifiez la partie droite puis relancez `Installer.bat`.
+Un texte resté en anglais n'a pas encore d'entrée : il suffit d'en ajouter une (le texte anglais doit
+être recopié exactement).
+
 ## Différences avec la version officielle
 
 - Pas de base de données ni de compte Patreon : tout reste dans le navigateur.
 - Le contenu Open5e (monstres tiers chargés depuis internet) est désactivé pour fonctionner hors ligne.
   Les monstres et sorts OGL intégrés restent disponibles.
 - Le serveur écoute sur l'adresse choisie par le lanceur (variable `HOST`).
+- L'interface est traduite en français ; la bannière d'abonnement et le bouton Patreon sont masqués.

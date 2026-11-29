@@ -12,8 +12,10 @@ import { RegisterBindingHandlers } from "./Utility/CustomBindingHandlers";
 import { LegacySynchronousLocalStore } from "./Utility/LegacySynchronousLocalStore";
 import { App } from "./App";
 import { Metrics } from "./Utility/Metrics";
+import { DemarrerTraductionInterface } from "./Traduction/TraduireInterface";
 
 window.onload = async () => {
+  DemarrerTraductionInterface();
   LoadEnvironment();
   RegisterBindingHandlers();
   InitializeSettings();
