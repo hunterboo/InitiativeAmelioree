@@ -1,0 +1,98 @@
+### Stone Golem => Golem de pierre
+[T] Forme immuable :: Le golem est immunisé contre tout sort ou effet qui modifierait sa forme.
+[T] Résistance à la magie :: Le golem a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Armes magiques :: Les attaques d'arme du golem sont magiques.
+[A] Attaques multiples :: Le golem effectue deux attaques de coup.
+[A] Coup :: Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une cible. Touché : 19 (3d8 + 6) dégâts contondants.
+[A] Lenteur (recharge 5-6) :: Le golem cible une ou plusieurs créatures qu'il peut voir à 3 m ou moins de lui. Chaque cible doit effectuer un jet de sauvegarde de Sagesse DD 17 contre cette magie. En cas d'échec, la cible ne peut pas utiliser de réactions, sa vitesse est réduite de moitié et elle ne peut pas effectuer plus d'une attaque lors de son tour. De plus, elle peut utiliser soit une action, soit une action bonus lors de son tour, mais pas les deux. Ces effets durent 1 minute. Une cible peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+### Young Gold Dragon => Jeune dragon d'or
+[T] Amphibie :: Le dragon peut respirer à l'air libre et sous l'eau.
+[A] Attaques multiples :: Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 17 (2d10 + 6) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d6 + 6) dégâts tranchants.
+[A] Armes de souffle (recharge 5-6) :: Le dragon utilise l'une des armes de souffle suivantes.
+Souffle de feu. Le dragon exhale du feu dans un cône de 9 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Dextérité DD 17 ; elle subit 55 (10d10) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle affaiblissant. Le dragon exhale un gaz dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Force DD 17, sinon elle a un désavantage aux jets d'attaque basés sur la Force, aux tests de Force et aux jets de sauvegarde de Force pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+### Young Red Dragon => Jeune dragon rouge
+[A] Attaques multiples :: Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 17 (2d10 + 6) dégâts perforants plus 3 (1d6) dégâts de feu.
+[A] Griffes :: Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d6 + 6) dégâts tranchants.
+[A] Souffle de feu (recharge 5-6) :: Le dragon exhale du feu dans un cône de 9 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Dextérité DD 17 ; elle subit 56 (16d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Behir => Béhir
+[A] Attaques multiples :: Le béhir effectue deux attaques : une avec sa morsure et une de constriction.
+[A] Morsure :: Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 22 (3d10 + 6) dégâts perforants.
+[A] Constriction :: Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une créature de taille G ou inférieure. Touché : 17 (2d10 + 6) dégâts contondants plus 17 (2d10 + 6) dégâts tranchants. La cible est agrippée (DD 16 pour s'échapper) si le béhir n'enserre pas déjà une créature, et elle est entravée jusqu'à la fin de l'empoignade.
+[A] Souffle de foudre (recharge 5-6) :: Le béhir exhale de la foudre sur une ligne de 6 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 16 ; elle subit 66 (12d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[A] Engloutissement :: Le béhir effectue une attaque de morsure contre une cible de taille M ou inférieure qu'il agrippe. Si l'attaque touche, la cible est aussi engloutie et l'empoignade prend fin. Tant qu'elle est engloutie, la cible est aveuglée et entravée, elle bénéficie d'un abri total contre les attaques et autres effets provenant de l'extérieur du béhir, et elle subit 21 (6d6) dégâts d'acide au début de chacun des tours du béhir. Un béhir ne peut avoir qu'une seule créature engloutie à la fois.
+Si le béhir subit 30 dégâts ou plus en un seul tour de la part de la créature engloutie, il doit réussir un jet de sauvegarde de Constitution DD 14 à la fin de ce tour, sinon il régurgite la créature, qui tombe à terre dans un espace situé à 3 m ou moins de lui. Si le béhir meurt, la créature engloutie n'est plus entravée et peut s'échapper du cadavre en dépensant 4,50 m de déplacement ; elle en sort à terre.
+### Chain Devil => Diable enchaîné
+[T] Vision du diable :: Les ténèbres magiques ne gênent pas la vision dans le noir du diable.
+[T] Résistance à la magie :: Le diable a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[A] Attaques multiples :: Le diable effectue deux attaques avec ses chaînes.
+[A] Chaîne :: Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants. La cible est agrippée (DD 14 pour s'échapper) si le diable n'agrippe pas déjà une créature. Tant que l'empoignade dure, la cible est entravée et subit 7 (2d6) dégâts perforants au début de chacun de ses tours.
+[A] Animation des chaînes (se recharge après un repos court ou long) :: Jusqu'à quatre chaînes que le diable peut voir à 18 m ou moins de lui se couvrent magiquement de barbes tranchantes comme des rasoirs et s'animent sous son contrôle, à condition qu'elles ne soient ni portées ni transportées.
+Chaque chaîne animée est un objet qui a une CA de 20, 20 points de vie, la résistance aux dégâts perforants et l'immunité aux dégâts psychiques et de tonnerre. Lorsque le diable utilise Attaques multiples lors de son tour, il peut utiliser chaque chaîne animée pour effectuer une attaque de chaîne supplémentaire. Une chaîne animée peut agripper sa propre créature, mais ne peut pas attaquer tant qu'elle agrippe. Une chaîne animée redevient inanimée si elle tombe à 0 point de vie ou si le diable est neutralisé ou meurt.
+[R] Masque déstabilisant :: Lorsqu'une créature que le diable peut voir commence son tour à 9 m ou moins de lui, le diable peut créer l'illusion qu'il ressemble à l'un des êtres chers disparus ou à l'un des pires ennemis de cette créature. Si la créature peut voir le diable, elle doit réussir un jet de sauvegarde de Sagesse DD 14, sinon elle est effrayée jusqu'à la fin de son tour.
+### Djinni => Djinn
+[T] Mort élémentaire :: Si le djinn meurt, son corps se désintègre en une brise chaude, ne laissant derrière lui que l'équipement qu'il portait ou transportait.
+[T] Incantation innée :: La caractéristique d'incantation innée du djinn est le Charisme (DD de sauvegarde des sorts 17, +9 au toucher pour les attaques de sort). Il peut lancer les sorts suivants de manière innée, sans composantes matérielles :
+
+À volonté : détection du mal et du bien, détection de la magie, vague tonnante
+3/jour chacun : création de nourriture et d'eau (peut créer du vin au lieu de l'eau), don des langues, marche sur le vent
+1/jour chacun : invocation d'élémentaire (élémentaire de l'air uniquement), création, forme gazeuse, invisibilité, image majeure, changement de plan
+[T] Variante : pouvoirs des génies :: Les génies disposent de capacités magiques variées, notamment des sorts. Quelques-uns ont des pouvoirs encore plus grands, qui leur permettent de modifier leur apparence ou la nature de la réalité.
+
+Déguisements.
+Certains génies peuvent se voiler d'illusion pour se faire passer pour d'autres créatures de forme similaire. Ces génies peuvent lancer le sort déguisement de manière innée à volonté, souvent avec une durée plus longue que la normale. Les génies plus puissants peuvent lancer le sort métamorphose suprême une à trois fois par jour, éventuellement avec une durée plus longue que la normale. Ces génies ne peuvent changer que leur propre forme, mais quelques rares génies peuvent aussi utiliser le sort sur d'autres créatures et objets.
+Souhaits.
+Le pouvoir des génies d'exaucer des souhaits est légendaire parmi les mortels. Seuls les génies les plus puissants, comme ceux de la noblesse, en sont capables. Un génie qui possède ce pouvoir peut exaucer un à trois souhaits d'une créature qui n'est pas un génie. Une fois sa limite de souhaits atteinte, le génie ne peut plus en exaucer pendant un certain temps (généralement 1 an), et la loi cosmique veut qu'un même génie ne puisse épuiser sa limite de souhaits au profit d'une créature donnée qu'une seule fois dans l'existence de celle-ci.
+Pour qu'un souhait soit exaucé, une créature située à 18 m ou moins du génie lui énonce l'effet désiré. Le génie peut alors lancer le sort souhait pour le compte de la créature afin de produire cet effet. Selon sa nature, le génie peut tenter de détourner l'intention du souhait en exploitant une formulation maladroite. Ce détournement est généralement conçu au profit du génie.
+[A] Attaques multiples :: Le djinn effectue trois attaques de cimeterre.
+[A] Cimeterre :: Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une cible. Touché : 12 (2d6 + 5) dégâts tranchants plus 3 (1d6) dégâts de foudre ou de tonnerre (au choix du djinn).
+[A] Création de tourbillon :: Un cylindre d'air tourbillonnant de 1,50 m de rayon et 9 m de haut se forme magiquement en un point que le djinn peut voir à 36 m ou moins de lui. Le tourbillon dure tant que le djinn maintient sa concentration (comme pour un sort). Toute créature autre que le djinn qui entre dans le tourbillon doit réussir un jet de sauvegarde de Force DD 18, sinon elle est entravée par celui-ci. Par une action, le djinn peut déplacer le tourbillon de 18 m au maximum, et les créatures entravées par le tourbillon se déplacent avec lui. Le tourbillon disparaît si le djinn le perd de vue.
+Une créature peut utiliser son action pour libérer une créature entravée par le tourbillon, y compris elle-même, en réussissant un test de Force DD 18. En cas de réussite, la créature n'est plus entravée et se déplace vers l'espace le plus proche hors du tourbillon.
+### Efreeti => Éfrit
+[T] Mort élémentaire :: Si l'éfrit meurt, son corps se désintègre dans un éclair de feu et une bouffée de fumée, ne laissant derrière lui que l'équipement qu'il portait ou transportait.
+[T] Incantation innée :: La caractéristique d'incantation innée de l'éfrit est le Charisme (DD de sauvegarde des sorts 15, +7 au toucher pour les attaques de sort). Il peut lancer les sorts suivants de manière innée, sans composantes matérielles :
+
+À volonté : détection de la magie
+3/jour : agrandissement/rapetissement, don des langues
+1/jour chacun : invocation d'élémentaire (élémentaire du feu uniquement), forme gazeuse, invisibilité, image majeure, changement de plan, mur de feu
+[T] Variante : pouvoirs des génies :: Les génies disposent de capacités magiques variées, notamment des sorts. Quelques-uns ont des pouvoirs encore plus grands, qui leur permettent de modifier leur apparence ou la nature de la réalité.
+
+Déguisements.
+Certains génies peuvent se voiler d'illusion pour se faire passer pour d'autres créatures de forme similaire. Ces génies peuvent lancer le sort déguisement de manière innée à volonté, souvent avec une durée plus longue que la normale. Les génies plus puissants peuvent lancer le sort métamorphose suprême une à trois fois par jour, éventuellement avec une durée plus longue que la normale. Ces génies ne peuvent changer que leur propre forme, mais quelques rares génies peuvent aussi utiliser le sort sur d'autres créatures et objets.
+Souhaits.
+Le pouvoir des génies d'exaucer des souhaits est légendaire parmi les mortels. Seuls les génies les plus puissants, comme ceux de la noblesse, en sont capables. Un génie qui possède ce pouvoir peut exaucer un à trois souhaits d'une créature qui n'est pas un génie. Une fois sa limite de souhaits atteinte, le génie ne peut plus en exaucer pendant un certain temps (généralement 1 an), et la loi cosmique veut qu'un même génie ne puisse épuiser sa limite de souhaits au profit d'une créature donnée qu'une seule fois dans l'existence de celle-ci.
+Pour qu'un souhait soit exaucé, une créature située à 18 m ou moins du génie lui énonce l'effet désiré. Le génie peut alors lancer le sort souhait pour le compte de la créature afin de produire cet effet. Selon sa nature, le génie peut tenter de détourner l'intention du souhait en exploitant une formulation maladroite. Ce détournement est généralement conçu au profit du génie.
+[A] Attaques multiples :: L'éfrit effectue deux attaques de cimeterre ou utilise Jet de flammes deux fois.
+[A] Cimeterre :: Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d6 + 6) dégâts tranchants plus 7 (2d6) dégâts de feu.
+[A] Jet de flammes :: Attaque de sort à distance : +7 au toucher, portée 36 m, une cible. Touché : 17 (5d6) dégâts de feu.
+### Gynosphinx => Gynosphinx
+[T] Impénétrable :: Le sphinx est immunisé contre tout effet qui percevrait ses émotions ou lirait ses pensées, ainsi que contre tout sort de divination qu'il refuse. Les tests de Sagesse (Perspicacité) effectués pour deviner les intentions ou la sincérité du sphinx ont un désavantage.
+[T] Armes magiques :: Les attaques d'arme du sphinx sont magiques.
+[T] Incantation :: Le sphinx est un lanceur de sorts de niveau 9. Sa caractéristique d'incantation est l'Intelligence (DD de sauvegarde des sorts 16, +8 au toucher pour les attaques de sort). Il n'a besoin d'aucune composante matérielle pour lancer ses sorts. Le sphinx a préparé les sorts de magicien suivants :
+
+• Sorts mineurs (à volonté) : main de mage, illusion mineure, prestidigitation
+• Niveau 1 (4 emplacements) : détection de la magie, identification, bouclier
+• Niveau 2 (3 emplacements) : ténèbres, localisation d'objet, suggestion
+• Niveau 3 (3 emplacements) : dissipation de la magie, délivrance des malédictions, don des langues
+• Niveau 4 (3 emplacements) : bannissement, invisibilité supérieure
+• Niveau 5 (1 emplacement) : mythes et légendes
+[A] Attaques multiples :: Le sphinx effectue deux attaques de griffes.
+[A] Griffes :: Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts tranchants.
+[L] Attaque de griffes :: Le sphinx effectue une attaque de griffes.
+[L] Téléportation (coûte 2 actions) :: Le sphinx se téléporte magiquement, avec l'équipement qu'il porte ou transporte, de 36 m au maximum vers un espace inoccupé qu'il peut voir.
+[L] Lancer un sort (coûte 3 actions) :: Le sphinx lance un sort de sa liste de sorts préparés, en dépensant normalement un emplacement de sort.
+### Horned Devil => Diable cornu
+[T] Vision du diable :: Les ténèbres magiques ne gênent pas la vision dans le noir du diable.
+[T] Résistance à la magie :: Le diable a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[A] Attaques multiples :: Le diable effectue trois attaques au corps à corps : deux avec sa fourche et une avec sa queue. Il peut utiliser Jet de flammes à la place de n'importe quelle attaque au corps à corps.
+[A] Fourche :: Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 15 (2d8 + 6) dégâts perforants.
+[A] Queue :: Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 10 (1d8 + 6) dégâts perforants. Si la cible est une créature autre qu'un mort-vivant ou une créature artificielle, elle doit réussir un jet de sauvegarde de Constitution DD 17, sinon elle perd 10 (3d6) points de vie au début de chacun de ses tours à cause d'une blessure infernale. Chaque fois que le diable touche la cible blessée avec cette attaque, les dégâts de la blessure augmentent de 10 (3d6). Toute créature peut utiliser une action pour refermer la blessure en réussissant un test de Sagesse (Médecine) DD 12. La blessure se referme aussi si la cible reçoit des soins magiques.
+[A] Jet de flammes :: Attaque de sort à distance : +7 au toucher, portée 45 m, une cible. Touché : 14 (4d6) dégâts de feu. Si la cible est un objet inflammable qui n'est ni porté ni transporté, il prend également feu.
+### Remorhaz => Rémorhaz
+[T] Corps brûlant :: Une créature qui touche le rémorhaz, ou qui le touche avec une attaque au corps à corps en se trouvant à 1,50 m ou moins de lui, subit 10 (3d6) dégâts de feu.
+[A] Morsure :: Attaque d'arme au corps à corps : +11 au toucher, allonge 3 m, une cible. Touché : 40 (6d10 + 7) dégâts perforants plus 10 (3d6) dégâts de feu. Si la cible est une créature, elle est agrippée (DD 17 pour s'échapper). Tant que l'empoignade dure, la cible est entravée, et le rémorhaz ne peut pas mordre une autre cible.
+[A] Engloutissement :: Le rémorhaz effectue une attaque de morsure contre une créature de taille M ou inférieure qu'il agrippe. Si l'attaque touche, cette créature subit les dégâts de la morsure et est engloutie, et l'empoignade prend fin. Tant qu'elle est engloutie, la créature est aveuglée et entravée, elle bénéficie d'un abri total contre les attaques et autres effets provenant de l'extérieur du rémorhaz, et elle subit 21 (6d6) dégâts d'acide au début de chacun des tours du rémorhaz.
+Si le rémorhaz subit 30 dégâts ou plus en un seul tour de la part d'une créature qu'il a engloutie, il doit réussir un jet de sauvegarde de Constitution DD 15 à la fin de ce tour, sinon il régurgite toutes les créatures englouties, qui tombent à terre dans un espace situé à 3 m ou moins de lui. Si le rémorhaz meurt, une créature engloutie n'est plus entravée et peut s'échapper du cadavre en dépensant 4,50 m de déplacement ; elle en sort à terre.

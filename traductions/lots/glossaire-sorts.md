@@ -6,19 +6,24 @@
 | --- | --- |
 | Commune | Communion |
 | Cone of Cold | Cône de froid |
+| Conjure Elemental | Invocation d'élémentaire |
 | Contact Other Plane | Contact avec les plans |
 | Control Weather | Contrôle du climat |
+| Creation | Création |
 | Dispel Evil and Good | Dissipation du mal et du bien |
 | Dominate Person | Domination de personne |
 | Eyebite | Mauvais œil |
 | Flame Strike | Colonne de flamme |
 | Geas | Quête |
 | Heal | Guérison |
+| Legend Lore | Mythes et légendes |
 | Plane Shift | Changement de plan |
 | Power Word Stun | Mot de pouvoir étourdissant |
 | Raise Dead | Rappel à la vie |
 | Ray of Sickness | Rayon empoisonné |
 | Scrying | Scrutation |
 | Telekinesis | Télékinésie |
+| True Polymorph | Métamorphose suprême |
 | True Seeing | Vision suprême |
+| Wind Walk | Marche sur le vent |
 | Wish | Souhait |
