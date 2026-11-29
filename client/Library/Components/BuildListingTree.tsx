@@ -5,13 +5,18 @@ import { Listing } from "../Listing";
 import { RenameResult } from "../RenameResult";
 import { Folder } from "./Folder";
 
+type ListingGroupKey = {
+  label?: string;
+  key: string;
+  ignoreSlashes?: boolean;
+};
+
 export type ListingGroup = {
   label?: string;
-  groupFn: (l: Listing<any>) => {
-    label?: string;
-    key: string;
-    ignoreSlashes?: boolean;
-  };
+  groupFn: (l: Listing<any>) => ListingGroupKey;
+  // Initiative Améliorée : une entrée peut apparaître dans plusieurs dossiers
+  // (un sort disponible pour plusieurs classes, par exemple).
+  groupsFn?: (l: Listing<any>) => ListingGroupKey[];
 };
 
 type FolderModel = {
@@ -41,19 +46,26 @@ export function BuildListingTree<T extends Listable>(
   const foldersByKey: Record<string, FolderModel> = {};
 
   listings.forEach((listing, index, array) => {
-    const group = listingGroup.groupFn(listing);
-    if (group.key == "" || group.key === undefined) {
+    const groups = listingGroup.groupsFn
+      ? listingGroup.groupsFn(listing)
+      : [listingGroup.groupFn(listing)];
+    const folderGroups = groups.filter(
+      group => !(group.key == "" || group.key === undefined)
+    );
+    if (folderGroups.length === 0) {
       const component = buildListingComponent(listing, index, array);
 
       rootListingComponents.push(component);
     } else {
-      const innerFolder = ensureFolder(
-        foldersByKey,
-        group.key,
-        group.label || group.key,
-        group.ignoreSlashes || false
-      );
-      innerFolder.listings.push(listing);
+      folderGroups.forEach(group => {
+        const innerFolder = ensureFolder(
+          foldersByKey,
+          group.key,
+          group.label || group.key,
+          group.ignoreSlashes || false
+        );
+        innerFolder.listings.push(listing);
+      });
     }
   });
 

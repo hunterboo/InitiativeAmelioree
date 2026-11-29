@@ -560,6 +560,7 @@ export const Motifs: [RegExp, string][] = [
   [/^(\d+) XP$/, "$1 XP"],
   [/^Challenge (\d+(?:\/\d+)?)$/, "Puissance $1"],
   [/^Level (\d+)$/, "Niveau $1"],
+  [/^Grouped by (.+)$/, "Regroupé par : $1"],
   [/^other combatants removed from encounter\.$/, "autres combattants retirés de la rencontre."],
   [/^Player View launched\. Encounter ID: (.+)$/, "Vue des joueurs ouverte. Identifiant de la rencontre : $1"]
 ];

@@ -3,8 +3,10 @@
 Les fichiers anglais d'origine (`ogl_creatures.json`, `ogl_spells.json`) ne sont pas modifiés. Au démarrage,
 le serveur remplace chaque fiche par sa version française si elle existe :
 
-- `creatures.fr.json` : profils traduits, indexés par nom anglais (205 monstres de FP 0 à 4).
-- `sorts.fr.json` : sorts traduits, indexés par nom anglais (200 sorts de niveau 0 à 4).
+- `creatures.fr.json` : profils traduits, indexés par nom anglais. Les monstres pas encore traduits
+  ont déjà leurs champs à formules en français (type, CA, vitesses, sens, langues, dégâts).
+- `sorts.fr.json` : sorts traduits, indexés par nom anglais. Les sorts pas encore traduits ont déjà
+  leurs champs courts en français (école, classes, temps d'incantation, portée, durée).
 
 L'identifiant d'une fiche reste celui du nom anglais : les rencontres déjà enregistrées retrouvent leurs
 créatures. La recherche fonctionne avec le nom français comme avec le nom anglais.

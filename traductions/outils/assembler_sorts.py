@@ -56,7 +56,17 @@ for chemin in sorted(glob.glob(BASE + "/traductions/lots/sorts/fr*.txt")):
             erreurs.append(f"{nom} : {e}"); continue
         resultat[nom] = {"Name": fr["Name"], **champs, "Description": fr["Description"]}
 
+# Sorts pas encore traduits : seuls les champs courts passent en français
+partiels = 0
+for nom, en in anglais.items():
+    if nom not in resultat:
+        try:
+            resultat[nom] = traduire_champs(en, None, exiger_materiel=False)
+            partiels += 1
+        except (ValueError, KeyError) as e:
+            erreurs.append(f"{nom} (non traduit) : {e}")
+
 for e in erreurs:
     print("ERREUR :", e)
 json.dump(resultat, open(BASE + "/traductions/sorts.fr.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(f"{len(resultat)} sorts assemblés, {len(erreurs)} erreur(s).")
+print(f"{len(resultat) - partiels} sorts traduits, {partiels} avec seulement les champs courts, {len(erreurs)} erreur(s).")

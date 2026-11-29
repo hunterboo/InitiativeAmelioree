@@ -2751,5 +2751,1343 @@
   "Duration": "Concentration, jusqu'à 1 minute",
   "Components": "V, S, M (un petit morceau de phosphore)",
   "Description": "Vous créez un mur de feu sur une surface solide à portée. Le mur peut mesurer jusqu'à 18 mètres de long, 6 mètres de haut et 30 centimètres d'épaisseur, ou former un cercle de 6 mètres de diamètre au maximum, 6 mètres de haut et 30 centimètres d'épaisseur. Le mur est opaque et dure pour toute la durée du sort.\n\nLorsque le mur apparaît, chaque créature située dans sa zone doit effectuer un jet de sauvegarde de Dextérité. En cas d'échec, une créature subit 5d8 dégâts de feu, ou la moitié de ces dégâts en cas de réussite.\n\nL'une des faces du mur, choisie lorsque vous lancez ce sort, inflige 5d8 dégâts de feu à chaque créature qui termine son tour à 3 mètres ou moins de cette face ou à l'intérieur du mur. Une créature subit les mêmes dégâts lorsqu'elle entre dans le mur pour la première fois lors d'un tour ou y termine son tour. L'autre face du mur n'inflige aucun dégât.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 5 ou supérieur, les dégâts augmentent de 1d8 par niveau d'emplacement au-delà du niveau 4."
+ },
+ "Animal Shapes": {
+  "School": "Transmutation",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "9 mètres",
+  "Duration": "Concentration, jusqu'à 24 heures",
+  "Components": "V, S"
+ },
+ "Animate Objects": {
+  "School": "Transmutation",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S"
+ },
+ "Antilife Shell": {
+  "School": "Abjuration",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle (rayon de 3 mètres)",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "V, S"
+ },
+ "Antimagic Field": {
+  "School": "Abjuration",
+  "Classes": [
+   "Clerc",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle (sphère de 3 mètres de rayon)",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "V, S M (a pinch of powdered iron or iron filings)"
+ },
+ "Antipathy/Sympathy": {
+  "School": "Enchantement",
+  "Classes": [
+   "Druide",
+   "Magicien"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "18 mètres",
+  "Duration": "10 jours",
+  "Components": "V, S, M (either a lump of alum soaked in vinegar for the antipathy effect or a drop of honey for the sympathy effect)"
+ },
+ "Astral Projection": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Clerc",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "3 mètres",
+  "Duration": "Spéciale",
+  "Components": "V, S, M (for each creature you affect with this spell, you must provide one jacinth worth at least 1,000 gp and one ornately carved bar of silver worth at least 100 gp, all of which the spell consumes)"
+ },
+ "Awaken": {
+  "School": "Transmutation",
+  "Classes": [
+   "Barde",
+   "Druide"
+  ],
+  "CastingTime": "8 heures",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (an agate worth at least 1,000 gp, which the spell consumes)"
+ },
+ "Arcane Hand": {
+  "School": "Évocation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (an eggshell and a snakeskin glove)"
+ },
+ "Blade Barrier": {
+  "School": "Évocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 action",
+  "Range": "27 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S"
+ },
+ "Chain Lightning": {
+  "School": "Évocation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "45 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a bit of fur, a piece of amber, glass, or crystal rod, and three silver pins)"
+ },
+ "Circle of Death": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "45 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (the powder of a crushed black pearl worth at least 500 gp)"
+ },
+ "Clone": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a diamond worth at least 1,000 gp and at least 1 cubic inch of flesh of the creature that is to be cloned, which the spell consumes, and a vessel worth at least 2,000 gp that has a sealable lid and is large enough to hold a Medium creature, such as a huge urn, coffin, mud-filled cyst in the ground, or crystal container filled with salt water)"
+ },
+ "Cloudkill": {
+  "School": "Invocation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S"
+ },
+ "Commune": {
+  "School": "Divination",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Personnelle",
+  "Duration": "1 minute",
+  "Components": "V, S, M (incense and a vial of holy or unholy water)"
+ },
+ "Commune with Nature": {
+  "School": "Divination",
+  "Classes": [
+   "Druide",
+   "Rôdeur"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Personnelle",
+  "Duration": "Instantanée",
+  "Components": "V, S"
+ },
+ "Cone of Cold": {
+  "School": "Évocation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle (cône de 18 mètres)",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a small crystal or glass cone)"
+ },
+ "Conjure Celestial": {
+  "School": "Invocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "27 mètres",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "V, S"
+ },
+ "Conjure Elemental": {
+  "School": "Invocation",
+  "Classes": [
+   "Druide",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "27 mètres",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "V, S, M (burning incense for air, soft clay for earth, sulfur and phosphorus for fire, or water and sand for water)"
+ },
+ "Conjure Fey": {
+  "School": "Invocation",
+  "Classes": [
+   "Druide",
+   "Occultiste"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "27 mètres",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "V, S"
+ },
+ "Contact Other Plane": {
+  "School": "Divination",
+  "Classes": [
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Personnelle",
+  "Duration": "1 minute",
+  "Components": "V"
+ },
+ "Contagion": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Contact",
+  "Duration": "7 jours",
+  "Components": "V, S"
+ },
+ "Contingency": {
+  "School": "Évocation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "Personnelle",
+  "Duration": "10 jours",
+  "Components": "V, S, M (a statuette of yourself carved from ivory and decorated with gems worth at least 1,500 gp)"
+ },
+ "Control Weather": {
+  "School": "Transmutation",
+  "Classes": [
+   "Clerc",
+   "Druide",
+   "Magicien"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "Personnelle (rayon de 7,5 kilomètres)",
+  "Duration": "Concentration, jusqu'à 8 heures",
+  "Components": "V, S, M (burning incense and bits of earth and wood mixed in water)"
+ },
+ "Create Undead": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Clerc",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "3 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (one clay pot filled with grave dirt, one clay pot filled with brackish water, and one 150 gp black onyx stone for each corpse.)"
+ },
+ "Creation": {
+  "School": "Illusion",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "9 mètres",
+  "Duration": "Spéciale",
+  "Components": "V, S, M (a tiny piece of matter of the same type of the item you plan to create)"
+ },
+ "Delayed Blast Fireball": {
+  "School": "Évocation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "45 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (a tine ball of bat guano and sulfur)"
+ },
+ "Demiplane": {
+  "School": "Invocation",
+  "Classes": [
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "1 heure",
+  "Components": "S"
+ },
+ "Disintegrate": {
+  "School": "Transmutation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a lodestone and a pinch of dust)"
+ },
+ "Dispel Evil and Good": {
+  "School": "Abjuration",
+  "Classes": [
+   "Clerc",
+   "Paladin"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (holy water or powdered silver and iron)"
+ },
+ "Divine Word": {
+  "School": "Évocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 action bonus",
+  "Range": "9 mètres",
+  "Duration": "Instantanée",
+  "Components": "V"
+ },
+ "Dominate Monster": {
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "V, S"
+ },
+ "Dominate Person": {
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S"
+ },
+ "Instant Summons": {
+  "School": "Invocation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Contact",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M (a sapphire worth 1,000 gp)"
+ },
+ "Dream": {
+  "School": "Illusion",
+  "Classes": [
+   "Barde",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Spéciale",
+  "Duration": "8 heures",
+  "Components": "V, S, M (a handful of sand, a dab of ink, and a writing quill plucked from a sleeping bird)"
+ },
+ "Earthquake": {
+  "School": "Évocation",
+  "Classes": [
+   "Clerc",
+   "Druide",
+   "Ensorceleur"
+  ],
+  "CastingTime": "1 action",
+  "Range": "150 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (a pinch of dirt, a piece of rock, and a lump of clay)"
+ },
+ "Etherealness": {
+  "School": "Transmutation",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Jusqu'à 8 heures",
+  "Components": "V, S"
+ },
+ "Eyebite": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S"
+ },
+ "Feeblemind": {
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Druide",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "45 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a handful of clay, crystal, glass, or mineral spheres)"
+ },
+ "Find the Path": {
+  "School": "Divination",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Personnelle",
+  "Duration": "Concentration, jusqu'à 1 jour",
+  "Components": "V, S, M (a set of divinatory tools - such as bones, ivory sticks, cards, teeth, or carved runes - worth 100 gp and an object from the location you wish to find)"
+ },
+ "Finger of Death": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S"
+ },
+ "Fire Storm": {
+  "School": "Évocation",
+  "Classes": [
+   "Clerc",
+   "Druide",
+   "Ensorceleur"
+  ],
+  "CastingTime": "1 action",
+  "Range": "45 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S"
+ },
+ "Flame Strike": {
+  "School": "Évocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (pinch of sulfur)"
+ },
+ "Flesh to Stone": {
+  "School": "Transmutation",
+  "Classes": [
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (a pinch of lime, water, and earth)"
+ },
+ "Forbiddance": {
+  "School": "Abjuration",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "Contact",
+  "Duration": "1 jour",
+  "Components": "V, S, M (a sprinkling of holy water, rare incense, and powdered ruby worth at least 1,000 gp)"
+ },
+ "Forcecage": {
+  "School": "Évocation",
+  "Classes": [
+   "Barde",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "30 mètres",
+  "Duration": "1 heure",
+  "Components": "V, S, M (ruby dust worth 1,500 gp)"
+ },
+ "Foresight": {
+  "School": "Divination",
+  "Classes": [
+   "Barde",
+   "Druide",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Contact",
+  "Duration": "8 heures",
+  "Components": "V, S, M (a hummingbird feather)"
+ },
+ "Gate": {
+  "School": "Invocation",
+  "Classes": [
+   "Clerc",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (a diamond worth at least 5,000 gp)"
+ },
+ "Geas": {
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide",
+   "Paladin",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "18 mètres",
+  "Duration": "30 jours",
+  "Components": "V"
+ },
+ "Glibness": {
+  "School": "Transmutation",
+  "Classes": [
+   "Barde",
+   "Occultiste"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "1 heure",
+  "Components": "V"
+ },
+ "Globe of Invulnerability": {
+  "School": "Abjuration",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle (rayon de 3 mètres)",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (a glass or crystal bead that shatters when the spell ends)"
+ },
+ "Greater Restoration": {
+  "School": "Abjuration",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (diamond dust worth 100 gp, which the spell consumes)"
+ },
+ "Guards and Wards": {
+  "School": "Abjuration",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "Contact",
+  "Duration": "24 heures",
+  "Components": "V, S, M (burning incense, a small measure of brimstone and oil, a knotted string, a small amount of umber hulk blood, and a small silver rod worth at least 10 gp)"
+ },
+ "Hallow": {
+  "School": "Évocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "24 heures",
+  "Range": "Contact",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M (herbs, oils, and incense worth at least 1,000 gp, which the spell consumes)"
+ },
+ "Harm": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S"
+ },
+ "Heal": {
+  "School": "Évocation",
+  "Classes": [
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S"
+ },
+ "Heroes' Feast": {
+  "School": "Invocation",
+  "Classes": [
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "9 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a gem-encrusted bowl worth at least 1,000 gp, which the spell consumes)"
+ },
+ "Hold Monster": {
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "27 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (a small, straight piece of iron)"
+ },
+ "Holy Aura": {
+  "School": "Abjuration",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (a tiny reliquary worth at least 1,000 gp containing a sacred relic, such as a scrap of cloth from a saint's robe or a piece of parchment from a religious text)"
+ },
+ "Imprisonment": {
+  "School": "Abjuration",
+  "Classes": [
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "9 mètres",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M (a vellum depiction or a carved statuette in the likeness of the target, and a special component that varies according to the version of the spell you choose, worth at least 500 gp per Hit Die of the target)"
+ },
+ "Incendiary Cloud": {
+  "School": "Invocation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "45 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S"
+ },
+ "Insect Plague": {
+  "School": "Invocation",
+  "Classes": [
+   "Clerc",
+   "Druide",
+   "Ensorceleur"
+  ],
+  "CastingTime": "1 action",
+  "Range": "90 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S, M (a few grains of sugar, some kernels of grain, and a smear of fat)"
+ },
+ "Legend Lore": {
+  "School": "Divination",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Magicien"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "Personnelle",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (incense worth at least 250 gp, which the spell consumes, and four ivory strips worth at least 50 gp each)"
+ },
+ "Magic Jar": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Personnelle",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M (a gem, crystal, reliquary, or some other ornamental container worth at least 500 gp)"
+ },
+ "Mass Cure Wounds": {
+  "School": "Évocation",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S"
+ },
+ "Mass Heal": {
+  "School": "Évocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S"
+ },
+ "Mass Suggestion": {
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "24 heures",
+  "Components": "V, M (a snake's tongue and either a bit of honeycomb or a drop of sweet oil)"
+ },
+ "Maze": {
+  "School": "Invocation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S"
+ },
+ "Meteor Swarm": {
+  "School": "Évocation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "1,5 kilomètre",
+  "Duration": "Instantanée",
+  "Components": "V, S"
+ },
+ "Mind Blank": {
+  "School": "Abjuration",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Contact",
+  "Duration": "24 heures",
+  "Components": "V, S"
+ },
+ "Mirage Arcane": {
+  "School": "Illusion",
+  "Classes": [
+   "Barde",
+   "Druide",
+   "Magicien"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "Champ de vision",
+  "Duration": "10 jours",
+  "Components": "V, S"
+ },
+ "Mislead": {
+  "School": "Illusion",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "S"
+ },
+ "Modify Memory": {
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "9 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S"
+ },
+ "Magnificent Mansion": {
+  "School": "Invocation",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "90 mètres",
+  "Duration": "24 heures",
+  "Components": "V, S, M (a miniature portal carved from ivory, a small piece of polished marble, and a tiny silver spoon, each item worth at least 5 gp)"
+ },
+ "Arcane Sword": {
+  "School": "Évocation",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (a miniature platinum sword with a grip and pommel of copper and zinc, worth 250 gp)"
+ },
+ "Move Earth": {
+  "School": "Transmutation",
+  "Classes": [
+   "Druide",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 2 heures",
+  "Components": "V, S, M (an iron blade and a small bag containing a mixture of soils - clay, loam, and sand)"
+ },
+ "Freezing Sphere": {
+  "School": "Évocation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "90 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a small crystal sphere)"
+ },
+ "Irresistible Dance": {
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "9 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V"
+ },
+ "Passwall": {
+  "School": "Transmutation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "9 mètres",
+  "Duration": "1 heure",
+  "Components": "V, S, M (a pinch of sesame seeds)"
+ },
+ "Planar Ally": {
+  "School": "Invocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S"
+ },
+ "Planar Binding": {
+  "School": "Abjuration",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide",
+   "Magicien"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "18 mètres",
+  "Duration": "24 heures",
+  "Components": "V, S, M (a jewel worth at least 1,000 gp, which the spell consumes)"
+ },
+ "Plane Shift": {
+  "School": "Invocation",
+  "Classes": [
+   "Clerc",
+   "Druide",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a forked, metal rod worth at least 250 gp, attuned to a particular plane of existence)"
+ },
+ "Power Word Kill": {
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V"
+ },
+ "Power Word Stun": {
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V"
+ },
+ "Prismatic Spray": {
+  "School": "Évocation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle (cône de 18 mètres)",
+  "Duration": "Instantanée",
+  "Components": "V, S"
+ },
+ "Prismatic Wall": {
+  "School": "Abjuration",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "10 minutes",
+  "Components": "V, S"
+ },
+ "Programmed Illusion": {
+  "School": "Illusion",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M"
+ },
+ "Project Image": {
+  "School": "Illusion",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "750 kilomètres",
+  "Duration": "Concentration, jusqu'à 1 jour",
+  "Components": "V, S, M (a small replica of you made from materials worth at least 5 gp)"
+ },
+ "Raise Dead": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Paladin"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a diamond worth at least 500 gp, which the spell consumes)"
+ },
+ "Telepathic Bond": {
+  "School": "Divination",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "9 mètres",
+  "Duration": "1 heure",
+  "Components": "V, S, M (pieces of eggshell from two different kinds of creatures)"
+ },
+ "Regenerate": {
+  "School": "Transmutation",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Contact",
+  "Duration": "1 heure",
+  "Components": "V, S, M (a prayer wheel and holy water)"
+ },
+ "Reincarnate": {
+  "School": "Transmutation",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (rare oils and unguents worth at least 1,000 gp, which the spell consumes)"
+ },
+ "Resurrection": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Barde",
+   "Clerc"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a diamond worth at least 1,000 gp, which the spell consumes)"
+ },
+ "Reverse Gravity": {
+  "School": "Transmutation",
+  "Classes": [
+   "Druide",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "30 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (a lodestone and iron filings)"
+ },
+ "Scrying": {
+  "School": "Divination",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "Personnelle",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S, M (a focus worth at least 1,000 gp, such as a crystal ball, a silver mirror, or a font filled with holy water)"
+ },
+ "Seeming": {
+  "School": "Illusion",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "9 mètres",
+  "Duration": "8 heures",
+  "Components": "V, S"
+ },
+ "Sequester": {
+  "School": "Transmutation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Contact",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M (a powder composed of diamond, emerald, ruby, and sapphire dust worth at least 5,000 gp, which the spell consumes)"
+ },
+ "Shapechange": {
+  "School": "Transmutation",
+  "Classes": [
+   "Druide",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "V, S, M (a jade circlet worth at least 1,500 gp, which you must place on your head before you cast the spell)"
+ },
+ "Simulacrum": {
+  "School": "Illusion",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "12 heures",
+  "Range": "Contact",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M (snow or ice in quantities sufficient to made a life-size copy of the duplicated creature some hair, fingernail clippings, or other piece of that creature's body placed inside the snow or ice and powdered ruby worth 1,500 gp, sprinkled over the duplicate and consumed by the spell)"
+ },
+ "Storm of Vengeance": {
+  "School": "Invocation",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Champ de vision",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S"
+ },
+ "Sunbeam": {
+  "School": "Évocation",
+  "Classes": [
+   "Druide",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle (ligne de 18 mètres)",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (a magnifying glass)"
+ },
+ "Sunburst": {
+  "School": "Évocation",
+  "Classes": [
+   "Druide",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "45 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (fire and a piece of sunstone)"
+ },
+ "Symbol": {
+  "School": "Abjuration",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "Contact",
+  "Duration": "Jusqu'à dissipation ou déclenchement",
+  "Components": "V, S, M (mercury, phosphorus, and powdered diamond and opal with a total value of at least 1,000 gp, which the spell consumes)"
+ },
+ "Telekinesis": {
+  "School": "Transmutation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S"
+ },
+ "Teleport": {
+  "School": "Invocation",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "3 mètres",
+  "Duration": "Instantanée",
+  "Components": "V"
+ },
+ "Teleportation Circle": {
+  "School": "Invocation",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "3 mètres",
+  "Duration": "1 round",
+  "Components": "V, M (rare chalks and inks infused with precious gems with 50 gp, which the spell consumes)"
+ },
+ "Time Stop": {
+  "School": "Transmutation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Instantanée",
+  "Components": "V"
+ },
+ "Transport via Plants": {
+  "School": "Invocation",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "3 mètres",
+  "Duration": "1 round",
+  "Components": "V, S"
+ },
+ "Tree Stride": {
+  "School": "Invocation",
+  "Classes": [
+   "Druide",
+   "Rôdeur"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S"
+ },
+ "True Polymorph": {
+  "School": "Transmutation",
+  "Classes": [
+   "Barde",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "9 mètres",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "V, S, M (a drop of mercury, a dollop of gum arabic, and a wisp of smoke)"
+ },
+ "True Resurrection": {
+  "School": "Nécromancie",
+  "Classes": [
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (a sprinkle of holy water and diamonds worth at least 25,000 gp, which the spell consumes)"
+ },
+ "True Seeing": {
+  "School": "Divination",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Contact",
+  "Duration": "1 heure",
+  "Components": "V, S, M (an ointment for the eyes that costs 25 gp, is made from mushroom powder, saffron, and fat, and is consumed by the spell)"
+ },
+ "Wall of Force": {
+  "School": "Évocation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S, M (a pinch of powder made by crushing a clear gemstone)"
+ },
+ "Wall of Ice": {
+  "School": "Évocation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S, M (a small piece of quartz)"
+ },
+ "Wall of Stone": {
+  "School": "Évocation",
+  "Classes": [
+   "Druide",
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S, M (a small block of granite)"
+ },
+ "Wall of Thorns": {
+  "School": "Invocation",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S, M (a handful of thorns)"
+ },
+ "Weird": {
+  "School": "Illusion",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "36 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S"
+ },
+ "Wind Walk": {
+  "School": "Transmutation",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "9 mètres",
+  "Duration": "8 heures",
+  "Components": "V, S, M (fire and holy water)"
+ },
+ "Wish": {
+  "School": "Invocation",
+  "Classes": [
+   "Ensorceleur",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Instantanée",
+  "Components": "V, S, M"
+ },
+ "Word of Recall": {
+  "School": "Invocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 action",
+  "Range": "1,50 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M"
  }
 }

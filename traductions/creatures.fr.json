@@ -10844,5 +10844,5074 @@
   ],
   "Reactions": [],
   "LegendaryActions": []
+ },
+ "Aboleth": {
+  "Type": "Aberration de taille G, loyal mauvais",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "3 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "profond",
+   "télépathie 36 m"
+  ],
+  "Skills": [
+   {
+    "Name": "Histoire",
+    "Modifier": 12
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 10
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Int",
+    "Modifier": 8
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Adult Black Dragon": {
+  "Type": "Dragon de taille TG, chaotique mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 11
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 7
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "acide"
+  ],
+  "ConditionImmunities": []
+ },
+ "Adult Blue Dragon": {
+  "Type": "Dragon de taille TG, loyal mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": ""
+  },
+  "Speed": [
+   "12 m",
+   "creusement 9 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 12
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 11
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre"
+  ],
+  "ConditionImmunities": []
+ },
+ "Adult Brass Dragon": {
+  "Type": "Dragon de taille TG, chaotique bon",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Histoire",
+    "Modifier": 7
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 11
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 8
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Adult Bronze Dragon": {
+  "Type": "Dragon de taille TG, loyal bon",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perspicacité",
+    "Modifier": 7
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 12
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 11
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre"
+  ],
+  "ConditionImmunities": []
+ },
+ "Adult Copper Dragon": {
+  "Type": "Dragon de taille TG, chaotique bon",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "escalade 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 8
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 12
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "acide"
+  ],
+  "ConditionImmunities": []
+ },
+ "Adult Gold Dragon": {
+  "Type": "Dragon de taille TG, loyal bon",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perspicacité",
+    "Modifier": 8
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 14
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 13
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 8
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 8
+   },
+   {
+    "Name": "Con",
+    "Modifier": 13
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 8
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 13
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Adult Green Dragon": {
+  "Type": "Dragon de taille TG, loyal mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 8
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 7
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 12
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 8
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Adult Red Dragon": {
+  "Type": "Dragon de taille TG, chaotique mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "escalade 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 13
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 13
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 11
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Adult Silver Dragon": {
+  "Type": "Dragon de taille TG, loyal bon",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 8
+   },
+   {
+    "Name": "Histoire",
+    "Modifier": 8
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 11
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 12
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 10
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid"
+  ],
+  "ConditionImmunities": []
+ },
+ "Adult White Dragon": {
+  "Type": "Dragon de taille TG, chaotique mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 9 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 11
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 11
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid"
+  ],
+  "ConditionImmunities": []
+ },
+ "Air Elemental": {
+  "Type": "Élémentaire de taille G, neutre",
+  "AC": {
+   "Value": 15,
+   "Notes": ""
+  },
+  "Speed": [
+   "vol 27 m (vol stationnaire)"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "aérien"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "foudre",
+   "tonnerre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "épuisement",
+   "agrippé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné",
+   "à terre",
+   "entravé",
+   "inconscient"
+  ]
+ },
+ "Ancient Black Dragon": {
+  "Type": "Dragon de taille Gig, chaotique mauvais",
+  "AC": {
+   "Value": 22,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 16
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 9
+   },
+   {
+    "Name": "Con",
+    "Modifier": 14
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 11
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "acide"
+  ],
+  "ConditionImmunities": []
+ },
+ "Ancient Blue Dragon": {
+  "Type": "Dragon de taille Gig, loyal mauvais",
+  "AC": {
+   "Value": 22,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 17
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 7
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 15
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 10
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 12
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre"
+  ],
+  "ConditionImmunities": []
+ },
+ "Ancient Brass Dragon": {
+  "Type": "Dragon de taille Gig, chaotique bon",
+  "AC": {
+   "Value": 20,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Histoire",
+    "Modifier": 9
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 14
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 10
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 13
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 8
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 10
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Ancient Bronze Dragon": {
+  "Type": "Dragon de taille Gig, loyal bon",
+  "AC": {
+   "Value": 22,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perspicacité",
+    "Modifier": 10
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 17
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 7
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 15
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 10
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 12
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre"
+  ],
+  "ConditionImmunities": []
+ },
+ "Ancient Copper Dragon": {
+  "Type": "Dragon de taille Gig, chaotique bon",
+  "AC": {
+   "Value": 21,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "escalade 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 11
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 17
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 8
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 8
+   },
+   {
+    "Name": "Con",
+    "Modifier": 14
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 10
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 11
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "acide"
+  ],
+  "ConditionImmunities": []
+ },
+ "Ancient Gold Dragon": {
+  "Type": "Dragon de taille Gig, loyal bon",
+  "AC": {
+   "Value": 22,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perspicacité",
+    "Modifier": 10
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 17
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 16
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 9
+   },
+   {
+    "Name": "Con",
+    "Modifier": 16
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 10
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 16
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Ancient Green Dragon": {
+  "Type": "Dragon de taille Gig, loyal mauvais",
+  "AC": {
+   "Value": 21,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 11
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 10
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 17
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 11
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 8
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 8
+   },
+   {
+    "Name": "Con",
+    "Modifier": 14
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 10
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 11
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Ancient Red Dragon": {
+  "Type": "Dragon de taille Gig, chaotique mauvais",
+  "AC": {
+   "Value": 22,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "escalade 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 16
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 7
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 16
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 13
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Ancient Silver Dragon": {
+  "Type": "Dragon de taille Gig, loyal bon",
+  "AC": {
+   "Value": 22,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 11
+   },
+   {
+    "Name": "Histoire",
+    "Modifier": 11
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 16
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 7
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 16
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 13
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid"
+  ],
+  "ConditionImmunities": []
+ },
+ "Ancient White Dragon": {
+  "Type": "Dragon de taille Gig, chaotique mauvais",
+  "AC": {
+   "Value": 20,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 13
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 14
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid"
+  ],
+  "ConditionImmunities": []
+ },
+ "Androsphinx": {
+  "Type": "Créature monstrueuse de taille G, loyal neutre",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 18 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "Sphinx"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 9
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 10
+   },
+   {
+    "Name": "Religion",
+    "Modifier": 15
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 11
+   },
+   {
+    "Name": "Int",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 10
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "psychique",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "effrayé"
+  ]
+ },
+ "Archmage": {
+  "Type": "Humanoïde (toute race) de taille M, tout alignement",
+  "AC": {
+   "Value": 12,
+   "Notes": "(15 avec armure de mage)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "six langues au choix"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 13
+   },
+   {
+    "Name": "Histoire",
+    "Modifier": 13
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Int",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "dégâts des sorts",
+   "contondant, perforant et tranchant d'armes non magiques (grâce à peau de pierre)"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Assassin": {
+  "Type": "Humanoïde (toute race) de taille M, tout alignement non bon",
+  "AC": {
+   "Value": 15,
+   "Notes": "(cuir clouté)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "Thieves' cant plus deux langues au choix"
+  ],
+  "Skills": [
+   {
+    "Name": "Acrobaties",
+    "Modifier": 6
+   },
+   {
+    "Name": "Tromperie",
+    "Modifier": 3
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 3
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Int",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "poison"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Balor": {
+  "Type": "Fiélon (démon) de taille TG, chaotique mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 14
+   },
+   {
+    "Name": "Con",
+    "Modifier": 12
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 12
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "foudre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Barbed Devil": {
+  "Type": "Fiélon (diable) de taille M, loyal mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 8
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 7
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 5
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Behir": {
+  "Type": "Créature monstrueuse de taille TG, neutre mauvais",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "15 m",
+   "escalade 12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 27 m"
+  ],
+  "Languages": [
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 7
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre"
+  ],
+  "ConditionImmunities": []
+ },
+ "Bone Devil": {
+  "Type": "Fiélon (diable) de taille G, loyal mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 7
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Int",
+    "Modifier": 5
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Bulette": {
+  "Type": "Créature monstrueuse de taille G, sans alignement",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m",
+   "perception des vibrations 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Chain Devil": {
+  "Type": "Fiélon (diable) de taille M, loyal mauvais",
+  "AC": {
+   "Value": 16,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 7
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Chimera": {
+  "Type": "Créature monstrueuse de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 14,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "vol 18 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "comprend draconique mais ne peut pas parler"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 8
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Clay Golem": {
+  "Type": "Créature artificielle de taille G, sans alignement",
+  "AC": {
+   "Value": 14,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "comprend les langues de son créateur mais ne peut pas parler"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "acide",
+   "poison",
+   "psychique",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non en adamantium"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné"
+  ]
+ },
+ "Cloaker": {
+  "Type": "Aberration de taille G, chaotique neutre",
+  "AC": {
+   "Value": 14,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "3 m",
+   "vol 12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "profond",
+   "commun des profondeurs"
+  ],
+  "Skills": [
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Cloud Giant": {
+  "Type": "Géant de taille TG, neutre bon (50 %) ou neutre mauvais (50 %)",
+  "AC": {
+   "Value": 14,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "commun",
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Perspicacité",
+    "Modifier": 7
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 7
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Deva": {
+  "Type": "Céleste de taille M, loyal bon",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "vol 27 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "toutes",
+   "télépathie 36 m"
+  ],
+  "Skills": [
+   {
+    "Name": "Perspicacité",
+    "Modifier": 9
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "radiant",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé"
+  ]
+ },
+ "Djinni": {
+  "Type": "Élémentaire de taille G, chaotique bon",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "vol 27 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "aérien"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre",
+   "tonnerre"
+  ],
+  "ConditionImmunities": []
+ },
+ "Dragon Turtle": {
+  "Type": "Dragon de taille Gig, neutre",
+  "AC": {
+   "Value": 20,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "aquatique",
+   "draconique"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 11
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "feu"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Drider": {
+  "Type": "Créature monstrueuse de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "escalade 9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "elfique",
+   "commun des profondeurs"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 5
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Earth Elemental": {
+  "Type": "Élémentaire de taille G, neutre",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "creusement 9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m",
+   "perception des vibrations 18 m"
+  ],
+  "Languages": [
+   "terreux"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [
+   "tonnerre"
+  ],
+  "DamageResistances": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "épuisement",
+   "paralysé",
+   "pétrifié",
+   "empoisonné",
+   "inconscient"
+  ]
+ },
+ "Efreeti": {
+  "Type": "Élémentaire de taille G, loyal mauvais",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 18 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "igné"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Int",
+    "Modifier": 7
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Erinyes": {
+  "Type": "Fiélon (diable) de taille M, loyal mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(harnois)"
+  },
+  "Speed": [
+   "9 m",
+   "vol 18 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Fire Elemental": {
+  "Type": "Élémentaire de taille G, neutre",
+  "AC": {
+   "Value": 13,
+   "Notes": ""
+  },
+  "Speed": [
+   "15 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "igné"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "épuisement",
+   "agrippé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné",
+   "à terre",
+   "entravé",
+   "inconscient"
+  ]
+ },
+ "Fire Giant": {
+  "Type": "Géant de taille TG, loyal mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(harnois)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 11
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 3
+   },
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Flesh Golem": {
+  "Type": "Créature artificielle de taille M, neutre",
+  "AC": {
+   "Value": 9,
+   "Notes": ""
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "comprend les langues de son créateur mais ne peut pas parler"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre",
+   "poison",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non en adamantium"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné"
+  ]
+ },
+ "Frost Giant": {
+  "Type": "Géant de taille TG, neutre mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure en patchwork)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 9
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 3
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid"
+  ],
+  "ConditionImmunities": []
+ },
+ "Giant Ape": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 12,
+   "Notes": ""
+  },
+  "Speed": [
+   "12 m",
+   "escalade 12 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 9
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Giant Crocodile": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 14,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "nage 15 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Giant Shark": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "nage 15 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Glabrezu": {
+  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 9
+   },
+   {
+    "Name": "Con",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu",
+   "foudre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Gladiator": {
+  "Type": "Humanoïde (toute race) de taille M, tout alignement",
+  "AC": {
+   "Value": 16,
+   "Notes": "(cuir clouté, bouclier)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "une langue au choix (généralement le commun)"
+  ],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 10
+   },
+   {
+    "Name": "Intimidation",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 7
+   },
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Gorgon": {
+  "Type": "Créature monstrueuse de taille G, sans alignement",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "pétrifié"
+  ],
+  "ConditionImmunities": []
+ },
+ "Guardian Naga": {
+  "Type": "Créature monstrueuse de taille G, loyal bon",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "céleste",
+   "commun"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 8
+   },
+   {
+    "Name": "Con",
+    "Modifier": 7
+   },
+   {
+    "Name": "Int",
+    "Modifier": 7
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 8
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "empoisonné"
+  ]
+ },
+ "Gynosphinx": {
+  "Type": "Créature monstrueuse de taille G, loyal neutre",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 18 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "Sphinx"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 12
+   },
+   {
+    "Name": "Histoire",
+    "Modifier": 12
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 8
+   },
+   {
+    "Name": "Religion",
+    "Modifier": 8
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "psychique"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "effrayé"
+  ]
+ },
+ "Half-Red Dragon Veteran": {
+  "Type": "Humanoïde (humain) de taille M, tout alignement",
+  "AC": {
+   "Value": 18,
+   "Notes": "(harnois)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision aveugle 3 m",
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 2
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "feu"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Hezrou": {
+  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 16,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu",
+   "foudre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Hill Giant": {
+  "Type": "Géant de taille TG, chaotique mauvais",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 2
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Horned Devil": {
+  "Type": "Fiélon (diable) de taille G, loyal mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "vol 18 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 10
+   },
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Hydra": {
+  "Type": "Créature monstrueuse de taille TG, sans alignement",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "nage 9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Ice Devil": {
+  "Type": "Fiélon (diable) de taille G, loyal mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Invisible Stalker": {
+  "Type": "Élémentaire de taille M, neutre",
+  "AC": {
+   "Value": 14,
+   "Notes": ""
+  },
+  "Speed": [
+   "15 m",
+   "vol 15 m (vol stationnaire)"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "aérien",
+   "comprend le commun mais ne le parle pas"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 8
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 10
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "épuisement",
+   "agrippé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné",
+   "à terre",
+   "entravé",
+   "inconscient"
+  ]
+ },
+ "Iron Golem": {
+  "Type": "Créature artificielle de taille G, sans alignement",
+  "AC": {
+   "Value": 20,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "comprend les langues de son créateur mais ne peut pas parler"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu",
+   "poison",
+   "psychique",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non en adamantium"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné"
+  ]
+ },
+ "Kraken": {
+  "Type": "Créature monstrueuse (titan) de taille Gig, chaotique mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "nage 18 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "comprend abyssal",
+   "céleste",
+   "infernal",
+   "et Primordial mais ne peut pas parler",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 17
+   },
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 14
+   },
+   {
+    "Name": "Int",
+    "Modifier": 13
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 11
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "ConditionImmunities": [
+   "effrayé",
+   "paralysé"
+  ]
+ },
+ "Lich": {
+  "Type": "Mort-vivant de taille M, tout alignement mauvais",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "commun et jusqu'à cinq autres langues"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 18
+   },
+   {
+    "Name": "Histoire",
+    "Modifier": 12
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 9
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Int",
+    "Modifier": 12
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "foudre",
+   "nécrotique"
+  ],
+  "DamageImmunities": [
+   "poison",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "empoisonné"
+  ]
+ },
+ "Mage": {
+  "Type": "Humanoïde (toute race) de taille M, tout alignement",
+  "AC": {
+   "Value": 12,
+   "Notes": "(15 avec armure de mage)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "quatre langues au choix"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 6
+   },
+   {
+    "Name": "Histoire",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Int",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Mammoth": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Marilith": {
+  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 9
+   },
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 8
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 10
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu",
+   "foudre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Medusa": {
+  "Type": "Créature monstrueuse de taille M, loyal mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "commun"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 4
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Mummy Lord": {
+  "Type": "Mort-vivant de taille M, loyal mauvais",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "les langues qu'il connaissait de son vivant"
+  ],
+  "Skills": [
+   {
+    "Name": "Histoire",
+    "Modifier": 5
+   },
+   {
+    "Name": "Religion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Int",
+    "Modifier": 5
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [
+   "contondant"
+  ],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "nécrotique",
+   "poison",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "empoisonné"
+  ]
+ },
+ "Nalfeshnee": {
+  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "vol 9 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 11
+   },
+   {
+    "Name": "Int",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu",
+   "foudre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Night Hag": {
+  "Type": "Fiélon de taille M, neutre mauvais",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "commun",
+   "infernal",
+   "Primordial"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 7
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 6
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": [
+   "charmé"
+  ]
+ },
+ "Oni": {
+  "Type": "Géant de taille G, loyal mauvais",
+  "AC": {
+   "Value": 16,
+   "Notes": "(cotte de mailles)"
+  },
+  "Speed": [
+   "9 m",
+   "vol 9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "commun",
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 5
+   },
+   {
+    "Name": "Tromperie",
+    "Modifier": 8
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 3
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Otyugh": {
+  "Type": "Aberration de taille G, neutre",
+  "AC": {
+   "Value": 14,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "Otyugh"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Pit Fiend": {
+  "Type": "Fiélon (diable) de taille G, loyal mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "vol 18 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 8
+   },
+   {
+    "Name": "Con",
+    "Modifier": 13
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 10
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Planetar": {
+  "Type": "Céleste de taille G, loyal bon",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 36 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "toutes",
+   "télépathie 36 m"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 11
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 12
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 11
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 12
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "radiant",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé"
+  ]
+ },
+ "Purple Worm": {
+  "Type": "Créature monstrueuse de taille Gig, sans alignement",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "15 m",
+   "creusement 9 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "perception des vibrations 18 m"
+  ],
+  "Languages": [],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 11
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Rakshasa": {
+  "Type": "Fiélon de taille M, loyal mauvais",
+  "AC": {
+   "Value": 16,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "commun",
+   "infernal"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 10
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 8
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [
+   "piercing from magic weapons wielded by good creatures"
+  ],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "ConditionImmunities": []
+ },
+ "Remorhaz": {
+  "Type": "Créature monstrueuse de taille TG, sans alignement",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "creusement 6 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m",
+   "perception des vibrations 18 m"
+  ],
+  "Languages": [],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid",
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Roc": {
+  "Type": "Créature monstrueuse de taille Gig, sans alignement",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "vol 36 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 4
+   },
+   {
+    "Name": "Con",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 3
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Roper": {
+  "Type": "Créature monstrueuse de taille G, neutre mauvais",
+  "AC": {
+   "Value": 20,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "3 m",
+   "escalade 3 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Salamander": {
+  "Type": "Élémentaire de taille G, neutre mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "igné"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [
+   "froid"
+  ],
+  "DamageResistances": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Shambling Mound": {
+  "Type": "Plante de taille G, sans alignement",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "nage 6 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m (aveugle au-delà)"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Discrétion",
+    "Modifier": 2
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu"
+  ],
+  "DamageImmunities": [
+   "foudre"
+  ],
+  "ConditionImmunities": [
+   "aveuglé",
+   "assourdi",
+   "épuisement"
+  ]
+ },
+ "Shield Guardian": {
+  "Type": "Créature artificielle de taille G, sans alignement",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision aveugle 3 m",
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "comprend les ordres donnés dans n'importe quelle langue mais ne peut pas parler"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "empoisonné"
+  ]
+ },
+ "Solar": {
+  "Type": "Céleste de taille G, loyal bon",
+  "AC": {
+   "Value": 21,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "15 m",
+   "vol 45 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "toutes",
+   "télépathie 36 m"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 14
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Int",
+    "Modifier": 14
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 14
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 17
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "radiant",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "nécrotique",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "empoisonné"
+  ]
+ },
+ "Spirit Naga": {
+  "Type": "Créature monstrueuse de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "commun"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 5
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 5
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "empoisonné"
+  ]
+ },
+ "Stone Giant": {
+  "Type": "Géant de taille TG, neutre",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 12
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Stone Golem": {
+  "Type": "Créature artificielle de taille G, sans alignement",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "comprend les langues de son créateur mais ne peut pas parler"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison",
+   "psychique",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non en adamantium"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné"
+  ]
+ },
+ "Storm Giant": {
+  "Type": "Géant de taille TG, chaotique bon",
+  "AC": {
+   "Value": 16,
+   "Notes": "(armure d'écailles)"
+  },
+  "Speed": [
+   "15 m",
+   "nage 15 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "commun",
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 8
+   },
+   {
+    "Name": "Athlétisme",
+    "Modifier": 14
+   },
+   {
+    "Name": "Histoire",
+    "Modifier": 8
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 14
+   },
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid"
+  ],
+  "DamageImmunities": [
+   "foudre",
+   "tonnerre"
+  ],
+  "ConditionImmunities": []
+ },
+ "Tarrasque": {
+  "Type": "Créature monstrueuse (titan) de taille Gig, sans alignement",
+  "AC": {
+   "Value": 25,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision aveugle 36 m"
+  ],
+  "Languages": [],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Int",
+    "Modifier": 5
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu",
+   "poison",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "effrayé",
+   "paralysé",
+   "empoisonné"
+  ]
+ },
+ "Treant": {
+  "Type": "Plante de taille TG, chaotique bon",
+  "AC": {
+   "Value": 16,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "commun",
+   "druidique",
+   "elfique",
+   "sylvestre"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [
+   "feu"
+  ],
+  "DamageResistances": [
+   "contondant",
+   "perforant"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Triceratops": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "15 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Troll": {
+  "Type": "Géant de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 2
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Tyrannosaurus Rex": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "15 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Unicorn": {
+  "Type": "Céleste de taille G, loyal bon",
+  "AC": {
+   "Value": 12,
+   "Notes": ""
+  },
+  "Speed": [
+   "15 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "céleste",
+   "elfique",
+   "sylvestre",
+   "télépathie 18 m"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "paralysé",
+   "empoisonné"
+  ]
+ },
+ "Vampire": {
+  "Type": "Mort-vivant (métamorphe) de taille M, loyal mauvais",
+  "AC": {
+   "Value": 16,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "les langues qu'il connaissait de son vivant"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 7
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "nécrotique",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Vampire Spawn": {
+  "Type": "Mort-vivant de taille M, neutre mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "les langues qu'il connaissait de son vivant"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 3
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 3
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "nécrotique",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Vrock": {
+  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 18 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 2
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu",
+   "foudre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Water Elemental": {
+  "Type": "Élémentaire de taille G, neutre",
+  "AC": {
+   "Value": 14,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "nage 27 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "aquatique"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "acide",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "épuisement",
+   "agrippé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné",
+   "à terre",
+   "entravé",
+   "inconscient"
+  ]
+ },
+ "Werebear": {
+  "Type": "Humanoïde (humain, métamorphe) de taille M, neutre bon",
+  "AC": {
+   "Value": 10,
+   "Notes": "(sous forme humanoïde, 11 in bear and hybrid forms)"
+  },
+  "Speed": [
+   "9 m (12 m",
+   "escalade 9 m in bear or hybrid form)"
+  ],
+  "Senses": [],
+  "Languages": [
+   "commun (ne peut pas parler sous forme de bear form)"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 7
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "ConditionImmunities": []
+ },
+ "Wraith": {
+  "Type": "Mort-vivant de taille M, neutre mauvais",
+  "AC": {
+   "Value": 13,
+   "Notes": ""
+  },
+  "Speed": [
+   "0 m",
+   "vol 18 m (vol stationnaire)"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "les langues qu'il connaissait de son vivant"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "acide",
+   "froid",
+   "feu",
+   "foudre",
+   "tonnerre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "nécrotique",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "agrippé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné",
+   "à terre",
+   "entravé"
+  ]
+ },
+ "Wyvern": {
+  "Type": "Dragon de taille G, sans alignement",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Xorn": {
+  "Type": "Élémentaire de taille M, neutre",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "creusement 6 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m",
+   "perception des vibrations 18 m"
+  ],
+  "Languages": [
+   "terreux"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "perforant et tranchant d'armes non magiques qui ne sont pas en adamantium"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": []
+ },
+ "Young Black Dragon": {
+  "Type": "Dragon de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 3
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "acide"
+  ],
+  "ConditionImmunities": []
+ },
+ "Young Blue Dragon": {
+  "Type": "Dragon de taille G, loyal mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 9
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 4
+   },
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 5
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre"
+  ],
+  "ConditionImmunities": []
+ },
+ "Young Brass Dragon": {
+  "Type": "Dragon de taille G, chaotique bon",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 6 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 5
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 3
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 3
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Young Bronze Dragon": {
+  "Type": "Dragon de taille G, loyal bon",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perspicacité",
+    "Modifier": 4
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 7
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 3
+   },
+   {
+    "Name": "Con",
+    "Modifier": 7
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre"
+  ],
+  "ConditionImmunities": []
+ },
+ "Young Copper Dragon": {
+  "Type": "Dragon de taille G, chaotique bon",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "escalade 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 7
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 4
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "acide"
+  ],
+  "ConditionImmunities": []
+ },
+ "Young Gold Dragon": {
+  "Type": "Dragon de taille G, loyal bon",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perspicacité",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 9
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 9
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 5
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Young Green Dragon": {
+  "Type": "Dragon de taille G, loyal mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 7
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 4
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ]
+ },
+ "Young Red Dragon": {
+  "Type": "Dragon de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "escalade 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 8
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 4
+   },
+   {
+    "Name": "Con",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": []
+ },
+ "Young Silver Dragon": {
+  "Type": "Dragon de taille G, loyal bon",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 6
+   },
+   {
+    "Name": "Histoire",
+    "Modifier": 6
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 8
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 4
+   },
+   {
+    "Name": "Con",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid"
+  ],
+  "ConditionImmunities": []
+ },
+ "Young White Dragon": {
+  "Type": "Dragon de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 6 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 3
+   },
+   {
+    "Name": "Con",
+    "Modifier": 7
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 3
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid"
+  ],
+  "ConditionImmunities": []
  }
 }

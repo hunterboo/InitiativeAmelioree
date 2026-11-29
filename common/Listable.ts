@@ -11,6 +11,10 @@ export interface FilterDimensions {
   Level?: string;
   Source?: string;
   Type?: string;
+  // Initiative Améliorée (sorts) : listes séparées par des virgules,
+  // un sort pouvant appartenir à plusieurs classes ou infliger plusieurs types de dégâts
+  Classes?: string;
+  DamageTypes?: string;
 }
 
 export interface ListingMeta {

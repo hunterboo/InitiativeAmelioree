@@ -15,6 +15,7 @@ import { TrackerViewModel } from "../TrackerViewModel";
 import { GetAlphaSortableLevelString } from "../Utility/GetAlphaSortableLevelString";
 import { useVerticalResizerDrop, VerticalResizer } from "../Layout/VerticalResizer";
 import { TypeLivre } from "./Livres";
+import { GroupesDeSorts } from "../Library/GroupesDeSorts";
 
 const titres: Record<TypeLivre, { livre: string; fiche: string; vide: string }> =
   {
@@ -39,24 +40,6 @@ const groupesMonstres: ListingGroup[] = [
       key: GetAlphaSortableLevelString(l.Meta().FilterDimensions.Level),
       ignoreSlashes: true
     })
-  },
-  {
-    label: "Type",
-    groupFn: l => ({ key: l.Meta().FilterDimensions.Type })
-  }
-];
-
-const groupesSorts: ListingGroup[] = [
-  { label: "Folder", groupFn: l => ({ key: l.Meta().Path }) },
-  {
-    label: "Level",
-    groupFn: l => {
-      const niveau = l.Meta().FilterDimensions.Level;
-      return {
-        label: niveau == "0" ? "Sorts mineurs" : "Niveau " + niveau,
-        key: GetAlphaSortableLevelString(niveau)
-      };
-    }
   },
   {
     label: "Type",
@@ -120,7 +103,7 @@ export function LivreDeReference(props: {
               key="sorts"
               listings={tracker.Libraries.Spells.GetAllListings()}
               defaultItem={Spell.Default()}
-              groupes={groupesSorts}
+              groupes={GroupesDeSorts}
               choisir={livres.ChoisirSort}
               choisi={sortChoisi}
               renderPreview={(spell, isLoading) => (

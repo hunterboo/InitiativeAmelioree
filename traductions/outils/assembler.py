@@ -60,7 +60,37 @@ for chemin in sorted(glob.glob(BASE + "/traductions/lots/creatures/fr*.txt")):
                                            "DamageVulnerabilities", "DamageResistances", "DamageImmunities", "ConditionImmunities")}
         resultat[nom].update({"Name": fr["Name"], **{k: fr[k] for k in CAT.values()}})
 
+# Champs à formules trop particuliers pour la traduction automatique
+CORRECTIONS_CHAMPS = {
+ "Archmage": {"AC": {"Value": 12, "Notes": "(15 avec armure de mage)"}, "Languages": ["six langues au choix"],
+              "DamageResistances": ["dégâts des sorts", "contondant, perforant et tranchant d'armes non magiques (grâce à peau de pierre)"]},
+ "Cloud Giant": {"Type": "Géant de taille TG, neutre bon (50 %) ou neutre mauvais (50 %)"},
+ "Frost Giant": {"AC": {"Value": 15, "Notes": "(armure en patchwork)"}},
+ "Invisible Stalker": {"Languages": ["aérien", "comprend le commun mais ne le parle pas"]},
+ "Lich": {"Languages": ["commun et jusqu'à cinq autres langues"]},
+ "Shield Guardian": {"Languages": ["comprend les ordres donnés dans n'importe quelle langue mais ne peut pas parler"]},
+ "Xorn": {"DamageResistances": ["perforant et tranchant d'armes non magiques qui ne sont pas en adamantium"]},
+ "Mage": {"AC": {"Value": 12, "Notes": "(15 avec armure de mage)"}, "Languages": ["quatre langues au choix"]},
+}
+
+# Monstres pas encore traduits : seuls les champs à formules passent en français
+partiels = 0
+CHAMPS = ("Type", "AC", "Speed", "Senses", "Languages", "Skills", "Saves",
+          "DamageVulnerabilities", "DamageResistances", "DamageImmunities", "ConditionImmunities")
+for nom, en in anglais.items():
+    if nom not in resultat:
+        try:
+            s = traduire_structure(en)
+            resultat[nom] = {k: s[k] for k in CHAMPS}
+            partiels += 1
+        except Exception as e:
+            erreurs.append(f"{nom} (non traduit) : {e}")
+
+for nom, champs in CORRECTIONS_CHAMPS.items():
+    if nom in resultat:
+        resultat[nom].update(champs)
+
 for e in erreurs:
     print("ERREUR :", e)
 json.dump(resultat, open(BASE + "/traductions/creatures.fr.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(f"{len(resultat)} fiches assemblées, {len(erreurs)} erreur(s).")
+print(f"{len(resultat) - partiels} fiches traduites, {partiels} avec seulement les champs à formules, {len(erreurs)} erreur(s).")

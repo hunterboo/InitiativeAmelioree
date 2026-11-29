@@ -40,7 +40,9 @@ En bas du menu de gauche, sous un séparateur, deux livres de consultation :
 
 - **Livre des monstres** : la liste des créatures (même filtre et mêmes regroupements que « Ajouter des
   combattants ») ; un clic sur un monstre affiche sa fiche en grand, sans l'ajouter au combat.
-- **Livre des sorts** : même principe pour les sorts.
+- **Livre des sorts** : même principe pour les sorts. Le bouton dossier les regroupe par niveau, école,
+  classe ou type de dégâts ; un sort disponible pour plusieurs classes apparaît dans chacune. Le filtre
+  accepte aussi un type de dégâts (« feu », « acide »…).
 
 Dans une fiche, un clic sur un nom de sort ouvre ce sort dans le Livre des sorts, et un clic sur une
 formule de dés lance les dés. La rencontre continue en arrière-plan : cliquer de nouveau sur le livre

@@ -76,6 +76,23 @@
     .c-prompt {
       margin-bottom: @large-spacer;
     }
+
+    // Fiche de sort resserrée (sinon la fiche s'étire sur toute la hauteur)
+    .spell {
+      flex-grow: 0;
+      align-content: flex-start;
+
+      .spell-details {
+        justify-content: flex-start;
+        column-gap: 3rem;
+        row-gap: @small-spacer;
+      }
+
+      .spell-description,
+      .spell-source {
+        flex-basis: 100%;
+      }
+    }
   }
 
   .c-listing.c-listing--choisi .c-listing-button--wide {

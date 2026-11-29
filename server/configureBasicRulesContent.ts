@@ -2,6 +2,7 @@ import * as express from "express";
 
 import { Spell } from "../common/Spell";
 import { StatBlock } from "../common/StatBlock";
+import { FilterDimensions } from "../common/Listable";
 import * as fs from "fs";
 import * as path from "path";
 import { createId, Library } from "./library";
@@ -57,6 +58,41 @@ const avecNomOriginal =
   };
 import { Req, Res } from "./routes";
 
+// Types de dégâts infligés par un sort, repérés dans sa description
+// (française ou anglaise), pour les regrouper et les filtrer.
+const typesDeDegats: [string, RegExp][] = [
+  ["Acide", /dégâts d'acide|\bacid damage/i],
+  ["Contondant", /dégâts contondants|\bbludgeoning damage/i],
+  ["Feu", /dégâts de feu|\bfire damage/i],
+  ["Force", /dégâts de force|\bforce damage/i],
+  ["Foudre", /dégâts de foudre|\blightning damage/i],
+  ["Froid", /dégâts de froid|\bcold damage/i],
+  ["Nécrotique", /dégâts nécrotiques|\bnecrotic damage/i],
+  ["Perforant", /dégâts perforants|\bpiercing damage/i],
+  ["Poison", /dégâts de poison|\bpoison damage/i],
+  ["Psychique", /dégâts psychiques|\bpsychic damage/i],
+  ["Radiant", /dégâts radiants|\bradiant damage/i],
+  ["Tonnerre", /dégâts de tonnerre|\bthunder damage/i],
+  ["Tranchant", /dégâts tranchants|\bslashing damage/i]
+];
+
+export function TypesDeDegatsDuSort(description: string): string[] {
+  return typesDeDegats
+    .filter(([, motif]) => motif.test(description || ""))
+    .map(([nom]) => nom);
+}
+
+const dimensionsDesSorts = (spell: Spell): FilterDimensions => ({
+  ...Spell.GetFilterDimensions(spell),
+  Classes: (spell.Classes || []).join(","),
+  DamageTypes: TypesDeDegatsDuSort(spell.Description).join(",")
+});
+
+const rechercheDesSorts = (spell: Spell): string =>
+  avecNomOriginal(Spell.GetSearchHint)(spell) +
+  " " +
+  TypesDeDegatsDuSort(spell.Description).join(" ").toLocaleLowerCase();
+
 export function configureBasicRulesContent(app: express.Application) {
   const statBlockLibrary = Library.FromFile<StatBlock>(
     "ogl_creatures.json",
@@ -77,8 +113,8 @@ export function configureBasicRulesContent(app: express.Application) {
   const spellLibrary = Library.FromFile<Spell>(
     "ogl_spells.json",
     "/spells/",
-    avecNomOriginal(Spell.GetSearchHint),
-    Spell.GetFilterDimensions,
+    rechercheDesSorts,
+    dimensionsDesSorts,
     appliquerTraductions("sorts.fr.json")
   );
 
