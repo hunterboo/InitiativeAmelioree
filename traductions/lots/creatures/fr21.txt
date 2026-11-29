@@ -1,0 +1,131 @@
+### Marilith => Marilith
+[T] Résistance à la magie :: La marilith a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Armes magiques :: Les attaques d'arme de la marilith sont magiques.
+[T] Réactive :: La marilith peut effectuer une réaction à chaque tour d'un combat.
+[A] Attaques multiples :: La marilith peut effectuer sept attaques : six avec ses épées longues et une avec sa queue.
+[A] Épée longue :: Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +9 au toucher, allonge 3 m, une créature. Touché : 15 (2d10 + 4) dégâts contondants. Si la cible est de taille M ou inférieure, elle est agrippée (DD 19 pour s'échapper). Tant que l'empoignade dure, la cible est entravée, la marilith peut toucher automatiquement la cible avec sa queue et ne peut pas effectuer d'attaques de queue contre d'autres cibles.
+[A] Téléportation :: La marilith se téléporte magiquement, avec l'équipement qu'elle porte ou transporte, de 36 m au maximum vers un espace inoccupé qu'elle peut voir.
+[A] Variante : convocation de démon (1/jour) :: Le démon choisit ce qu'il convoque et tente une convocation magique.
+Une marilith a 50 % de chances de convoquer 1d6 vrocks, 1d4 hezrous, 1d3 glabrezus, 1d2 nalfeshnies ou une marilith.
+Un démon convoqué apparaît dans un espace inoccupé situé à 18 m ou moins de celui qui l'a convoqué, agit comme son allié et ne peut pas convoquer d'autres démons. Il reste pendant 1 minute, jusqu'à ce que lui-même ou celui qui l'a convoqué meure, ou jusqu'à ce que ce dernier le congédie par une action.
+[R] Parade :: La marilith ajoute 5 à sa CA contre une attaque au corps à corps qui la toucherait. Pour cela, elle doit voir l'attaquant et manier une arme de corps à corps.
+### Planetar => Planétar
+[T] Armes angéliques :: Les attaques d'arme du planétar sont magiques. Lorsque le planétar touche avec une arme, celle-ci inflige 5d8 dégâts radiants supplémentaires (inclus dans l'attaque).
+[T] Conscience divine :: Le planétar sait lorsqu'il entend un mensonge.
+[T] Incantation innée :: La caractéristique d'incantation du planétar est le Charisme (DD de sauvegarde des sorts 20). Le planétar peut lancer les sorts suivants de manière innée, sans composantes matérielles :
+À volonté : détection du mal et du bien, invisibilité (lui-même uniquement)
+3/jour chacun : barrière de lames, dissipation du mal et du bien, colonne de flamme, rappel à la vie
+1/jour chacun : communion, contrôle du climat, fléau d'insectes
+[T] Résistance à la magie :: Le planétar a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[A] Attaques multiples :: Le planétar effectue deux attaques au corps à corps.
+[A] Épée à deux mains :: Attaque d'arme au corps à corps : +12 au toucher, allonge 1,50 m, une cible. Touché : 21 (4d6 + 7) dégâts tranchants plus 22 (5d8) dégâts radiants.
+[A] Toucher guérisseur (4/jour) :: Le planétar touche une autre créature. La cible récupère magiquement 30 (6d8 + 3) points de vie et est libérée de toute malédiction, maladie, poison, cécité ou surdité.
+### Adult Gold Dragon => Dragon d'or adulte
+[T] Amphibie :: Le dragon peut respirer à l'air libre et sous l'eau.
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +14 au toucher, allonge 3 m, une cible. Touché : 19 (2d10 + 8) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +14 au toucher, allonge 1,50 m, une cible. Touché : 15 (2d6 + 8) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +14 au toucher, allonge 4,50 m, une cible. Touché : 17 (2d8 + 8) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 21, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Armes de souffle (recharge 5-6) :: Le dragon utilise l'une des armes de souffle suivantes.
+Souffle de feu. Le dragon exhale du feu dans un cône de 18 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Dextérité DD 21 ; elle subit 66 (12d10) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle affaiblissant. Le dragon exhale un gaz dans un cône de 18 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Force DD 21, sinon elle a un désavantage aux jets d'attaque basés sur la Force, aux tests de Force et aux jets de sauvegarde de Force pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 3 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 22, sinon elle subit 15 (2d6 + 8) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Adult Red Dragon => Dragon rouge adulte
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +14 au toucher, allonge 3 m, une cible. Touché : 19 (2d10 + 8) dégâts perforants plus 7 (2d6) dégâts de feu.
+[A] Griffes :: Attaque d'arme au corps à corps : +14 au toucher, allonge 1,50 m, une cible. Touché : 15 (2d6 + 8) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +14 au toucher, allonge 4,50 m, une cible. Touché : 17 (2d8 + 8) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 19, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Souffle de feu (recharge 5-6) :: Le dragon exhale du feu dans un cône de 18 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Dextérité DD 21 ; elle subit 63 (18d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[A] Actions d'antre :: À l'initiative 20 (en perdant les égalités), le dragon effectue une action d'antre pour provoquer l'un des effets suivants ; il ne peut pas utiliser le même effet deux rounds d'affilée :
+	• Du magma jaillit d'un point du sol que le dragon peut voir à 36 m ou moins de lui, formant un geyser de 6 m de haut et 1,50 m de rayon. Chaque créature dans la zone du geyser doit effectuer un jet de sauvegarde de Dextérité DD 15 ; elle subit 21 (6d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+	• Une secousse ébranle l'antre dans un rayon de 18 m autour du dragon. Chaque créature autre que le dragon qui se trouve au sol dans cette zone doit réussir un jet de sauvegarde de Dextérité DD 15, sinon elle tombe à terre.
+	• Des gaz volcaniques forment un nuage dans une sphère de 6 m de rayon centrée sur un point que le dragon peut voir à 36 m ou moins de lui. La sphère contourne les angles, et sa zone est une zone à visibilité réduite. Elle dure jusqu'à l'initiative 20 du round suivant. Chaque créature qui commence son tour dans le nuage doit réussir un jet de sauvegarde de Constitution DD 13, sinon elle est empoisonnée jusqu'à la fin de son tour. Tant qu'elle est ainsi empoisonnée, la créature est neutralisée.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 3 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 22, sinon elle subit 15 (2d6 + 8) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Androsphinx => Androsphinx
+[T] Impénétrable :: Le sphinx est immunisé contre tout effet qui percevrait ses émotions ou lirait ses pensées, ainsi que contre tout sort de divination qu'il refuse. Les tests de Sagesse (Perspicacité) effectués pour deviner les intentions ou la sincérité du sphinx ont un désavantage.
+[T] Armes magiques :: Les attaques d'arme du sphinx sont magiques.
+[T] Incantation :: Le sphinx est un lanceur de sorts de niveau 12. Sa caractéristique d'incantation est la Sagesse (DD de sauvegarde des sorts 18, +10 au toucher pour les attaques de sort). Il n'a besoin d'aucune composante matérielle pour lancer ses sorts. Le sphinx a préparé les sorts de clerc suivants :
+
+• Sorts mineurs (à volonté) : flamme sacrée, stabilisation, thaumaturgie
+• Niveau 1 (4 emplacements) : injonction, détection du mal et du bien, détection de la magie
+• Niveau 2 (3 emplacements) : restauration partielle, zone de vérité
+• Niveau 3 (3 emplacements) : dissipation de la magie, don des langues
+• Niveau 4 (3 emplacements) : bannissement, liberté de mouvement
+• Niveau 5 (2 emplacements) : colonne de flamme, restauration supérieure
+• Niveau 6 (1 emplacement) : festin des héros
+[A] Attaques multiples :: Le sphinx effectue deux attaques de griffes.
+[A] Griffes :: Attaque d'arme au corps à corps : +12 au toucher, allonge 1,50 m, une cible. Touché : 17 (2d10 + 6) dégâts tranchants.
+[A] Rugissement (3/jour) :: Le sphinx pousse un rugissement magique. Chaque fois qu'il rugit avant d'avoir terminé un repos long, le rugissement est plus fort et son effet différent, comme indiqué ci-dessous. Chaque créature située à 150 m ou moins du sphinx et capable d'entendre le rugissement doit effectuer un jet de sauvegarde.
+
+Premier rugissement. Chaque créature qui échoue à un jet de sauvegarde de Sagesse DD 18 est effrayée pendant 1 minute. Une créature effrayée peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+
+Deuxième rugissement. Chaque créature qui échoue à un jet de sauvegarde de Sagesse DD 18 est assourdie et effrayée pendant 1 minute. Une créature effrayée est paralysée et peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+
+Troisième rugissement. Chaque créature effectue un jet de sauvegarde de Constitution DD 18. En cas d'échec, elle subit 44 (8d10) dégâts de tonnerre et tombe à terre. En cas de réussite, elle subit la moitié de ces dégâts et ne tombe pas à terre.
+[L] Attaque de griffes :: Le sphinx effectue une attaque de griffes.
+[L] Téléportation (coûte 2 actions) :: Le sphinx se téléporte magiquement, avec l'équipement qu'il porte ou transporte, de 36 m au maximum vers un espace inoccupé qu'il peut voir.
+[L] Lancer un sort (coûte 3 actions) :: Le sphinx lance un sort de sa liste de sorts préparés, en dépensant normalement un emplacement de sort.
+### Dragon Turtle => Tortue-dragon
+[T] Amphibie :: La tortue-dragon peut respirer à l'air libre et sous l'eau.
+[A] Attaques multiples :: La tortue-dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes. Elle peut effectuer une attaque de queue à la place de ses deux attaques de griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +13 au toucher, allonge 4,50 m, une cible. Touché : 26 (3d12 + 7) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +13 au toucher, allonge 3 m, une cible. Touché : 16 (2d8 + 7) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +13 au toucher, allonge 4,50 m, une cible. Touché : 26 (3d12 + 7) dégâts contondants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 20, sinon elle est repoussée de 3 m au maximum loin de la tortue-dragon et tombe à terre.
+[A] Souffle de vapeur (recharge 5-6) :: La tortue-dragon exhale de la vapeur brûlante dans un cône de 18 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 18 ; elle subit 52 (15d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Le fait d'être sous l'eau ne confère pas de résistance contre ces dégâts.
+### Balor => Balor
+[T] Agonie :: Lorsque le balor meurt, il explose, et chaque créature située à 9 m ou moins de lui doit effectuer un jet de sauvegarde de Dextérité DD 20 ; elle subit 70 (20d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite. L'explosion embrase les objets inflammables de la zone qui ne sont ni portés ni transportés, et elle détruit les armes du balor.
+[T] Aura de feu :: Au début de chacun des tours du balor, chaque créature située à 1,50 m ou moins de lui subit 10 (3d6) dégâts de feu, et les objets inflammables de l'aura qui ne sont ni portés ni transportés prennent feu. Une créature qui touche le balor, ou qui le touche avec une attaque au corps à corps en se trouvant à 1,50 m ou moins de lui, subit 10 (3d6) dégâts de feu.
+[T] Résistance à la magie :: Le balor a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Armes magiques :: Les attaques d'arme du balor sont magiques.
+[A] Attaques multiples :: Le balor effectue deux attaques : une avec son épée longue et une avec son fouet.
+[A] Épée longue :: Attaque d'arme au corps à corps : +14 au toucher, allonge 3 m, une cible. Touché : 21 (3d8 + 8) dégâts tranchants plus 13 (3d8) dégâts de foudre. Si le balor obtient un coup critique, il lance les dés de dégâts trois fois au lieu de deux.
+[A] Fouet :: Attaque d'arme au corps à corps : +14 au toucher, allonge 9 m, une cible. Touché : 15 (2d6 + 8) dégâts tranchants plus 10 (3d6) dégâts de feu, et la cible doit réussir un jet de sauvegarde de Force DD 20, sinon elle est attirée de 7,50 m au maximum vers le balor.
+[A] Téléportation :: Le balor se téléporte magiquement, avec l'équipement qu'il porte ou transporte, de 36 m au maximum vers un espace inoccupé qu'il peut voir.
+[A] Variante : convocation de démon (1/jour) :: Le démon choisit ce qu'il convoque et tente une convocation magique.
+Un balor a 50 % de chances de convoquer 1d8 vrocks, 1d6 hezrous, 1d4 glabrezus, 1d3 nalfeshnies, 1d2 mariliths ou un goristro.
+Un démon convoqué apparaît dans un espace inoccupé situé à 18 m ou moins de celui qui l'a convoqué, agit comme son allié et ne peut pas convoquer d'autres démons. Il reste pendant 1 minute, jusqu'à ce que lui-même ou celui qui l'a convoqué meure, ou jusqu'à ce que ce dernier le congédie par une action.
+### Ancient Brass Dragon => Dragon d'airain vénérable
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +14 au toucher, allonge 4,50 m, une cible. Touché : 19 (2d10 + 8) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +14 au toucher, allonge 3 m, une cible. Touché : 15 (2d6 + 8) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +14 au toucher, allonge 6 m, une cible. Touché : 17 (2d8 + 8) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 18, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Armes de souffle (recharge 5-6) :: Le dragon utilise l'une des armes de souffle suivantes :
+Souffle de feu. Le dragon exhale du feu sur une ligne de 27 m de long et 3 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 21 ; elle subit 56 (16d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle soporifique. Le dragon exhale un gaz soporifique dans un cône de 27 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 21, sinon elle tombe inconsciente pendant 10 minutes. Cet effet prend fin pour une créature si elle subit des dégâts ou si quelqu'un utilise une action pour la réveiller.
+[A] Changement de forme :: Le dragon se métamorphose magiquement en humanoïde ou en bête dont la puissance ne dépasse pas la sienne, ou reprend sa véritable forme. Il reprend sa véritable forme s'il meurt. L'équipement qu'il porte ou transporte est absorbé ou porté par la nouvelle forme (au choix du dragon).
+Sous une nouvelle forme, le dragon conserve son alignement, ses points de vie, ses dés de vie, sa capacité à parler, ses maîtrises, sa Résistance légendaire, ses actions d'antre et ses valeurs d'Intelligence, de Sagesse et de Charisme, ainsi que cette action. Ses autres statistiques et capacités sont remplacées par celles de la nouvelle forme, à l'exception des aptitudes de classe et des actions légendaires de cette forme.
+[L] Détection :: Le dragon effectue un test de Sagesse (Perception).
+[L] Attaque de queue :: Le dragon effectue une attaque de queue.
+[L] Attaque d'ailes (coûte 2 actions) :: Le dragon bat des ailes. Chaque créature située à 4,50 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 22, sinon elle subit 15 (2d6 + 8) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.
+### Ancient White Dragon => Dragon blanc vénérable
+[T] Marche sur la glace :: Le dragon peut se déplacer sur des surfaces glacées et les escalader sans avoir à effectuer de test de caractéristique. De plus, un terrain difficile composé de glace ou de neige ne lui coûte pas de déplacement supplémentaire.
+[T] Résistance légendaire (3/jour) :: Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.
+[A] Attaques multiples :: Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +14 au toucher, allonge 4,50 m, une cible. Touché : 19 (2d10 + 8) dégâts perforants plus 9 (2d8) dégâts de froid.
+[A] Griffes :: Attaque d'arme au corps à corps : +14 au toucher, allonge 3 m, une cible. Touché : 15 (2d6 + 8) dégâts tranchants.
+[A] Queue :: Attaque d'arme au corps à corps : +14 au toucher, allonge 6 m, une cible. Touché : 17 (2d8 + 8) dégâts contondants.
+[A] Présence terrifiante :: Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 16, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.
+[A] Souffle de froid (recharge 5-6) :: Le dragon exhale un souffle glacial dans un cône de 27 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 22 ; elle subit 72 (16d8) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Pit Fiend => Diantrefosse
+[T] Aura de terreur :: Toute créature hostile au diantrefosse qui commence son tour à 6 m ou moins de lui doit effectuer un jet de sauvegarde de Sagesse DD 21, sauf si le diantrefosse est neutralisé. En cas d'échec, la créature est effrayée jusqu'au début de son prochain tour. Si une créature réussit son jet, elle est immunisée contre l'Aura de terreur du diantrefosse pendant les 24 heures suivantes.
+[T] Résistance à la magie :: Le diantrefosse a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Armes magiques :: Les attaques d'arme du diantrefosse sont magiques.
+[T] Incantation innée :: La caractéristique d'incantation du diantrefosse est le Charisme (DD de sauvegarde des sorts 21). Le diantrefosse peut lancer les sorts suivants de manière innée, sans composantes matérielles :
+À volonté : détection de la magie, boule de feu
+3/jour chacun : immobilisation de monstre, mur de feu
+[A] Attaques multiples :: Le diantrefosse effectue quatre attaques : une avec sa morsure, une avec ses griffes, une avec sa masse d'armes et une avec sa queue.
+[A] Morsure :: Attaque d'arme au corps à corps : +14 au toucher, allonge 1,50 m, une cible. Touché : 22 (4d6 + 8) dégâts perforants. La cible doit réussir un jet de sauvegarde de Constitution DD 21, sinon elle est empoisonnée. Tant qu'elle est ainsi empoisonnée, la cible ne peut pas récupérer de points de vie, et elle subit 21 (6d6) dégâts de poison au début de chacun de ses tours. La cible empoisonnée peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.
+[A] Griffes :: Attaque d'arme au corps à corps : +14 au toucher, allonge 3 m, une cible. Touché : 17 (2d8 + 8) dégâts tranchants.
+[A] Masse d'armes :: Attaque d'arme au corps à corps : +14 au toucher, allonge 3 m, une cible. Touché : 15 (2d6 + 8) dégâts contondants plus 21 (6d6) dégâts de feu.
+[A] Queue :: Attaque d'arme au corps à corps : +14 au toucher, allonge 3 m, une cible. Touché : 24 (3d10 + 8) dégâts contondants.

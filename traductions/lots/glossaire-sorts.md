@@ -4,6 +4,7 @@
 
 | Anglais | Français |
 | --- | --- |
+| Blade Barrier | Barrière de lames |
 | Commune | Communion |
 | Cone of Cold | Cône de froid |
 | Conjure Elemental | Invocation d'élémentaire |
@@ -17,8 +18,11 @@
 | Flame Strike | Colonne de flamme |
 | Geas | Quête |
 | Globe of Invulnerability | Globe d'invulnérabilité |
+| Greater Restoration | Restauration supérieure |
 | Harm | Mise à mal |
 | Heal | Guérison |
+| Heroes' Feast | Festin des héros |
+| Hold Monster | Immobilisation de monstre |
 | Insect Plague | Fléau d'insectes |
 | Legend Lore | Mythes et légendes |
 | Mind Blank | Esprit impénétrable |
