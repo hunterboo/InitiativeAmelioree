@@ -12882,6 +12882,777 @@
   "Reactions": [],
   "LegendaryActions": []
  },
+ "Medusa": {
+  "Type": "Créature monstrueuse de taille M, loyal mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "commun"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 4
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Méduse",
+  "Traits": [
+   {
+    "Name": "Regard pétrifiant",
+    "Content": "Lorsqu'une créature qui peut voir les yeux de la méduse commence son tour à 9 m ou moins d'elle, la méduse peut l'obliger à effectuer un jet de sauvegarde de Constitution DD 14, si elle n'est pas neutralisée et peut voir la créature. Si la créature échoue au jet de 5 ou plus, elle est instantanément pétrifiée. Sinon, une créature qui échoue commence à se changer en pierre et est entravée. La créature entravée doit répéter le jet de sauvegarde à la fin de son prochain tour : elle est pétrifiée en cas d'échec, et l'effet prend fin en cas de réussite. La pétrification dure jusqu'à ce que la créature soit libérée par le sort restauration supérieure ou une autre magie.\nÀ moins d'être surprise, une créature peut détourner les yeux pour éviter le jet de sauvegarde au début de son tour. Dans ce cas, elle ne peut pas voir la méduse jusqu'au début de son prochain tour, où elle peut de nouveau détourner les yeux. Si la créature regarde la méduse entre-temps, elle doit immédiatement effectuer le jet de sauvegarde.\nSi la méduse voit son reflet sur une surface polie située à 9 m ou moins d'elle, dans une zone de lumière vive, elle est, en raison de sa malédiction, affectée par son propre regard.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "La méduse effectue soit trois attaques au corps à corps (une avec sa chevelure de serpents et deux avec son épée courte), soit deux attaques à distance avec son arc long.",
+    "Usage": ""
+   },
+   {
+    "Name": "Chevelure de serpents",
+    "Content": "Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une créature. Touché : 4 (1d4 + 2) dégâts perforants plus 14 (4d6) dégâts de poison.",
+    "Usage": ""
+   },
+   {
+    "Name": "Épée courte",
+    "Content": "Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Arc long",
+    "Content": "Attaque d'arme à distance : +5 au toucher, portée 45/180 m, une cible. Touché : 6 (1d8 + 2) dégâts perforants plus 7 (2d6) dégâts de poison.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Vrock": {
+  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 18 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 2
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu",
+   "foudre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ],
+  "Name": "Vrock",
+  "Traits": [
+   {
+    "Name": "Résistance à la magie",
+    "Content": "Le vrock a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le vrock effectue deux attaques : une avec son bec et une avec ses serres.",
+    "Usage": ""
+   },
+   {
+    "Name": "Bec",
+    "Content": "Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Serres",
+    "Content": "Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 14 (2d10 + 3) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Spores (recharge 6)",
+    "Content": "Un nuage de spores toxiques de 4,50 m de rayon se répand à partir du vrock. Les spores contournent les angles. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 14, sinon elle est empoisonnée. Tant qu'elle est ainsi empoisonnée, la cible subit 5 (1d10) dégâts de poison au début de chacun de ses tours. Une cible peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Vider une fiole d'eau bénite sur la cible met également fin à l'effet.",
+    "Usage": ""
+   },
+   {
+    "Name": "Cri étourdissant (1/jour)",
+    "Content": "Le vrock pousse un cri effroyable. Chaque créature située à 6 m ou moins de lui, qui peut l'entendre et qui n'est pas un démon, doit réussir un jet de sauvegarde de Constitution DD 14, sinon elle est étourdie jusqu'à la fin du prochain tour du vrock.",
+    "Usage": ""
+   },
+   {
+    "Name": "Variante : convocation de démon (1/jour)",
+    "Content": "Le démon choisit ce qu'il convoque et tente une convocation magique.\nUn vrock a 30 % de chances de convoquer 2d4 dretchs ou un vrock.\nUn démon convoqué apparaît dans un espace inoccupé situé à 18 m ou moins de celui qui l'a convoqué, agit comme son allié et ne peut pas convoquer d'autres démons. Il reste pendant 1 minute, jusqu'à ce que lui-même ou celui qui l'a convoqué meure, ou jusqu'à ce que ce dernier le congédie par une action.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Wyvern": {
+  "Type": "Dragon de taille G, sans alignement",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Vouivre",
+  "Traits": [],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "La vouivre effectue deux attaques : une avec sa morsure et une avec son dard. En vol, elle peut utiliser ses griffes à la place de l'une de ces attaques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une créature. Touché : 11 (2d6 + 4) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Dard",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une créature. Touché : 11 (2d6 + 4) dégâts perforants. La cible doit effectuer un jet de sauvegarde de Constitution DD 15 ; elle subit 24 (7d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Young Brass Dragon": {
+  "Type": "Dragon de taille G, chaotique bon",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 6 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 5
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 3
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 3
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Jeune dragon d'airain",
+  "Traits": [],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une cible. Touché : 15 (2d10 + 4) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes de souffle (recharge 5-6)",
+    "Content": "Le dragon utilise l'une des armes de souffle suivantes.\nSouffle de feu. Le dragon exhale du feu sur une ligne de 12 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 14 ; elle subit 42 (12d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\nSouffle soporifique. Le dragon exhale un gaz soporifique dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 14, sinon elle tombe inconsciente pendant 5 minutes. Cet effet prend fin pour une créature si elle subit des dégâts ou si quelqu'un utilise une action pour la réveiller.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Young White Dragon": {
+  "Type": "Dragon de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 6 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 3
+   },
+   {
+    "Name": "Con",
+    "Modifier": 7
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 3
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Jeune dragon blanc",
+  "Traits": [
+   {
+    "Name": "Marche sur la glace",
+    "Content": "Le dragon peut se déplacer sur des surfaces glacées et les escalader sans avoir à effectuer de test de caractéristique. De plus, un terrain difficile composé de glace ou de neige ne lui coûte pas de déplacement supplémentaire.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une cible. Touché : 15 (2d10 + 4) dégâts perforants plus 4 (1d8) dégâts de froid.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Souffle de froid (recharge 5-6)",
+    "Content": "Le dragon exhale un souffle glacial dans un cône de 9 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 15 ; elle subit 45 (10d8) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Giant Ape": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 12,
+   "Notes": ""
+  },
+  "Speed": [
+   "12 m",
+   "escalade 12 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 9
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Singe géant",
+  "Traits": [],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le singe effectue deux attaques de poing.",
+    "Usage": ""
+   },
+   {
+    "Name": "Poing",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 3 m, une cible. Touché : 22 (3d10 + 6) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Rocher",
+    "Content": "Attaque d'arme à distance : +9 au toucher, portée 15/30 m, une cible. Touché : 30 (7d6 + 6) dégâts contondants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Oni": {
+  "Type": "Géant de taille G, loyal mauvais",
+  "AC": {
+   "Value": 16,
+   "Notes": "(cotte de mailles)"
+  },
+  "Speed": [
+   "9 m",
+   "vol 9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "commun",
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 5
+   },
+   {
+    "Name": "Tromperie",
+    "Modifier": 8
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 3
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Oni",
+  "Traits": [
+   {
+    "Name": "Incantation innée",
+    "Content": "La caractéristique d'incantation innée de l'oni est le Charisme (DD de sauvegarde des sorts 13). L'oni peut lancer les sorts suivants de manière innée, sans composantes matérielles :\n\nÀ volonté : ténèbres, invisibilité\n1/jour chacun : charme-personne, cône de froid, forme gazeuse, sommeil",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes magiques",
+    "Content": "Les attaques d'arme de l'oni sont magiques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Régénération",
+    "Content": "L'oni récupère 10 points de vie au début de son tour s'il a au moins 1 point de vie.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "L'oni effectue deux attaques, avec ses griffes ou avec sa coutille.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes (forme d'oni uniquement)",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d8 + 4) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Coutille",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une cible. Touché : 15 (2d10 + 4) dégâts tranchants, ou 9 (1d10 + 4) dégâts tranchants sous forme de taille P ou M.",
+    "Usage": ""
+   },
+   {
+    "Name": "Changement de forme",
+    "Content": "L'oni se métamorphose magiquement en humanoïde de taille P ou M, en géant de taille G, ou reprend sa véritable forme. Ses statistiques sont les mêmes sous chaque forme, à l'exception de sa taille. Le seul équipement transformé est sa coutille, qui rapetisse pour pouvoir être maniée sous forme humanoïde. Si l'oni meurt, il reprend sa véritable forme et sa coutille sa taille normale.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Shield Guardian": {
+  "Type": "Créature artificielle de taille G, sans alignement",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision aveugle 3 m",
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "comprend les ordres donnés dans n'importe quelle langue mais ne peut pas parler"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "empoisonné"
+  ],
+  "Name": "Gardien protecteur",
+  "Traits": [
+   {
+    "Name": "Lié",
+    "Content": "Le gardien protecteur est lié magiquement à une amulette. Tant que le gardien et son amulette se trouvent sur le même plan d'existence, le porteur de l'amulette peut appeler le gardien par télépathie pour qu'il le rejoigne, et le gardien connaît la distance et la direction de l'amulette. Si le gardien se trouve à 18 m ou moins du porteur de l'amulette, la moitié des dégâts que subit le porteur (arrondie au supérieur) est transférée au gardien.",
+    "Usage": ""
+   },
+   {
+    "Name": "Régénération",
+    "Content": "Le gardien protecteur récupère 10 points de vie au début de son tour s'il a au moins 1 point de vie.",
+    "Usage": ""
+   },
+   {
+    "Name": "Stockage de sort",
+    "Content": "Un lanceur de sorts qui porte l'amulette du gardien protecteur peut faire stocker au gardien un sort de niveau 4 ou inférieur. Pour cela, le porteur doit lancer le sort sur le gardien. Le sort n'a aucun effet, mais il est stocké dans le gardien. Lorsque le porteur le lui ordonne, ou qu'une situation prédéfinie par le lanceur de sorts se présente, le gardien lance le sort stocké avec les paramètres fixés par le lanceur d'origine, sans avoir besoin de composantes. Lorsque le sort est lancé ou qu'un nouveau sort est stocké, tout sort stocké précédemment est perdu.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le gardien effectue deux attaques de poing.",
+    "Usage": ""
+   },
+   {
+    "Name": "Poing",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [
+   {
+    "Name": "Bouclier",
+    "Content": "Lorsqu'une créature effectue une attaque contre le porteur de l'amulette du gardien, celui-ci accorde un bonus de +2 à la CA du porteur s'il se trouve à 1,50 m ou moins de lui.",
+    "Usage": ""
+   }
+  ],
+  "LegendaryActions": []
+ },
+ "Stone Giant": {
+  "Type": "Géant de taille TG, neutre",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 12
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Géant des pierres",
+  "Traits": [
+   {
+    "Name": "Camouflage minéral",
+    "Content": "Le géant a l'avantage aux tests de Dextérité (Discrétion) effectués pour se cacher en terrain rocheux.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Lancer",
+    "Content": "Le géant tente de lancer une créature de taille P ou M située à 3 m ou moins de lui. La cible doit réussir un jet de sauvegarde de Dextérité DD 17, sinon elle est projetée jusqu'à 18 m à l'horizontale dans la direction choisie par le géant et retombe à terre, en subissant 1d6 dégâts contondants par tranche de 3 m parcourue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Rocher roulant",
+    "Content": "Le géant fait rouler un rocher sur le sol, sur une ligne de 9 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 17 ; en cas d'échec, elle subit 22 (3d10 + 6) dégâts contondants et tombe à terre.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le géant effectue deux attaques de massue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Massue",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 4,50 m, une cible. Touché : 19 (3d8 + 6) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Rocher",
+    "Content": "Attaque d'arme à distance : +9 au toucher, portée 18/72 m, une cible. Touché : 28 (4d10 + 6) dégâts contondants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 17, sinon elle tombe à terre.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [
+   {
+    "Name": "Attraper les rochers",
+    "Content": "Si un rocher ou un objet similaire est lancé sur le géant, celui-ci peut, en réussissant un jet de sauvegarde de Dextérité DD 10, attraper le projectile et ne subir aucun dégât contondant.",
+    "Usage": ""
+   }
+  ],
+  "LegendaryActions": []
+ },
+ "Young Black Dragon": {
+  "Type": "Dragon de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 9 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 3
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "acide"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Jeune dragon noir",
+  "Traits": [
+   {
+    "Name": "Amphibie",
+    "Content": "Le dragon peut respirer à l'air libre et sous l'eau.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon effectue trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une cible. Touché : 15 (2d10 + 4) dégâts perforants plus 4 (1d8) dégâts d'acide.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Souffle d'acide (recharge 5-6)",
+    "Content": "Le dragon exhale de l'acide sur une ligne de 9 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 14 ; elle subit 49 (11d8) dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
  "Aboleth": {
   "Type": "Aberration de taille G, loyal mauvais",
   "AC": {
@@ -14853,34 +15624,6 @@
   ],
   "ConditionImmunities": []
  },
- "Giant Ape": {
-  "Type": "Bête de taille TG, sans alignement",
-  "AC": {
-   "Value": 12,
-   "Notes": ""
-  },
-  "Speed": [
-   "12 m",
-   "escalade 12 m"
-  ],
-  "Senses": [],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Athlétisme",
-    "Modifier": 9
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 4
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
  "Glabrezu": {
   "Type": "Fiélon (démon) de taille G, chaotique mauvais",
   "AC": {
@@ -15415,45 +16158,6 @@
    "empoisonné"
   ]
  },
- "Medusa": {
-  "Type": "Créature monstrueuse de taille M, loyal mauvais",
-  "AC": {
-   "Value": 15,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "commun"
-  ],
-  "Skills": [
-   {
-    "Name": "Tromperie",
-    "Modifier": 5
-   },
-   {
-    "Name": "Perspicacité",
-    "Modifier": 4
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 4
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 5
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
  "Mummy Lord": {
   "Type": "Mort-vivant de taille M, loyal mauvais",
   "AC": {
@@ -15567,60 +16271,6 @@
   "ConditionImmunities": [
    "empoisonné"
   ]
- },
- "Oni": {
-  "Type": "Géant de taille G, loyal mauvais",
-  "AC": {
-   "Value": 16,
-   "Notes": "(cotte de mailles)"
-  },
-  "Speed": [
-   "9 m",
-   "vol 9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "commun",
-   "géant"
-  ],
-  "Skills": [
-   {
-    "Name": "Arcanes",
-    "Modifier": 5
-   },
-   {
-    "Name": "Tromperie",
-    "Modifier": 8
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 4
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 3
-   },
-   {
-    "Name": "Con",
-    "Modifier": 6
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 4
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 5
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
  },
  "Pit Fiend": {
   "Type": "Fiélon (diable) de taille G, loyal mauvais",
@@ -15855,37 +16505,6 @@
   "DamageImmunities": [],
   "ConditionImmunities": []
  },
- "Shield Guardian": {
-  "Type": "Créature artificielle de taille G, sans alignement",
-  "AC": {
-   "Value": 17,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision aveugle 3 m",
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "comprend les ordres donnés dans n'importe quelle langue mais ne peut pas parler"
-  ],
-  "Skills": [],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "charmé",
-   "épuisement",
-   "effrayé",
-   "paralysé",
-   "empoisonné"
-  ]
- },
  "Solar": {
   "Type": "Céleste de taille G, loyal bon",
   "AC": {
@@ -15985,50 +16604,6 @@
    "charmé",
    "empoisonné"
   ]
- },
- "Stone Giant": {
-  "Type": "Géant de taille TG, neutre",
-  "AC": {
-   "Value": 17,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "géant"
-  ],
-  "Skills": [
-   {
-    "Name": "Athlétisme",
-    "Modifier": 12
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 4
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 5
-   },
-   {
-    "Name": "Con",
-    "Modifier": 8
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 4
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
  },
  "Stone Golem": {
   "Type": "Créature artificielle de taille G, sans alignement",
@@ -16270,134 +16845,6 @@
   "DamageImmunities": [],
   "ConditionImmunities": []
  },
- "Vrock": {
-  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
-  "AC": {
-   "Value": 15,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "vol 18 m"
-  ],
-  "Senses": [
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "abyssal",
-   "télépathie 36 m"
-  ],
-  "Skills": [],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 5
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 4
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 2
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "froid",
-   "feu",
-   "foudre",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques"
-  ],
-  "DamageImmunities": [
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "empoisonné"
-  ]
- },
- "Wyvern": {
-  "Type": "Dragon de taille G, sans alignement",
-  "AC": {
-   "Value": 13,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "6 m",
-   "vol 24 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 4
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
- "Young Black Dragon": {
-  "Type": "Dragon de taille G, chaotique mauvais",
-  "AC": {
-   "Value": 18,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "vol 24 m",
-   "nage 12 m"
-  ],
-  "Senses": [
-   "vision aveugle 9 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 6
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 5
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 5
-   },
-   {
-    "Name": "Con",
-    "Modifier": 6
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 3
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 5
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "acide"
-  ],
-  "ConditionImmunities": []
- },
  "Young Blue Dragon": {
   "Type": "Dragon de taille G, loyal mauvais",
   "AC": {
@@ -16449,64 +16896,6 @@
   "DamageResistances": [],
   "DamageImmunities": [
    "foudre"
-  ],
-  "ConditionImmunities": []
- },
- "Young Brass Dragon": {
-  "Type": "Dragon de taille G, chaotique bon",
-  "AC": {
-   "Value": 17,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "creusement 6 m",
-   "vol 24 m"
-  ],
-  "Senses": [
-   "vision aveugle 9 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 6
-   },
-   {
-    "Name": "Persuasion",
-    "Modifier": 5
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 3
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 3
-   },
-   {
-    "Name": "Con",
-    "Modifier": 6
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 3
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 5
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "feu"
   ],
   "ConditionImmunities": []
  },
@@ -16854,61 +17243,6 @@
    {
     "Name": "Cha",
     "Modifier": 8
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "froid"
-  ],
-  "ConditionImmunities": []
- },
- "Young White Dragon": {
-  "Type": "Dragon de taille G, chaotique mauvais",
-  "AC": {
-   "Value": 17,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "creusement 6 m",
-   "vol 24 m",
-   "nage 12 m"
-  ],
-  "Senses": [
-   "vision aveugle 9 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 6
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 3
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 3
-   },
-   {
-    "Name": "Con",
-    "Modifier": 7
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 3
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 4
    }
   ],
   "DamageVulnerabilities": [],
