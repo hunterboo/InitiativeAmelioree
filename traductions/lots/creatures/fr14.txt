@@ -1,0 +1,74 @@
+### Vampire Spawn => Rejeton vampirique
+[T] Régénération :: Le vampire récupère 10 points de vie au début de son tour s'il a au moins 1 point de vie et ne se trouve ni à la lumière du soleil ni dans une eau courante. S'il subit des dégâts radiants ou des dégâts infligés par de l'eau bénite, ce trait ne fonctionne pas au début de son prochain tour.
+[T] Pattes d'araignée :: Le vampire peut escalader des surfaces difficiles, y compris la tête en bas au plafond, sans avoir à effectuer de test de caractéristique.
+[T] Faiblesses du vampire :: Le vampire a les défauts suivants :
+Interdiction. Le vampire ne peut pas entrer dans une demeure sans y avoir été invité par l'un de ses occupants.
+Vulnérabilité à l'eau courante. Le vampire subit 20 dégâts d'acide lorsqu'il termine son tour dans une eau courante.
+Pieu dans le cœur. Le vampire est détruit si une arme perforante en bois lui est plantée dans le cœur alors qu'il est neutralisé dans son lieu de repos.
+Hypersensibilité au soleil. Le vampire subit 20 dégâts radiants lorsqu'il commence son tour à la lumière du soleil. Tant qu'il est à la lumière du soleil, il a un désavantage aux jets d'attaque et aux tests de caractéristique.
+[A] Attaques multiples :: Le vampire effectue deux attaques, dont une seule peut être une attaque de morsure.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une créature consentante, ou une créature agrippée par le vampire, neutralisée ou entravée. Touché : 6 (1d6 + 3) dégâts perforants plus 7 (2d6) dégâts nécrotiques. Le maximum de points de vie de la cible est réduit d'un montant égal aux dégâts nécrotiques subis, et le vampire récupère un nombre de points de vie égal à ce montant. La réduction dure jusqu'à ce que la cible termine un repos long. La cible meurt si cet effet réduit son maximum de points de vie à 0.
+[A] Griffes :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une créature. Touché : 8 (2d4 + 3) dégâts tranchants. Au lieu d'infliger des dégâts, le vampire peut agripper la cible (DD 13 pour s'échapper).
+### Water Elemental => Élémentaire de l'eau
+[T] Forme d'eau :: L'élémentaire peut entrer dans l'espace d'une créature hostile et s'y arrêter. Il peut traverser un espace large d'à peine 2,5 cm sans se faufiler.
+[T] Gel :: Si l'élémentaire subit des dégâts de froid, il gèle partiellement ; sa vitesse est réduite de 6 m jusqu'à la fin de son prochain tour.
+[A] Attaques multiples :: L'élémentaire effectue deux attaques de coup.
+[A] Coup :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts contondants.
+[A] Submersion (recharge 4-6) :: Chaque créature dans l'espace de l'élémentaire doit effectuer un jet de sauvegarde de Force DD 15. En cas d'échec, la cible subit 13 (2d8 + 4) dégâts contondants. Si elle est de taille G ou inférieure, elle est également agrippée (DD 14 pour s'échapper). Tant que l'empoignade dure, la cible est entravée et ne peut pas respirer, à moins de pouvoir respirer sous l'eau. En cas de réussite, la cible est repoussée hors de l'espace de l'élémentaire.
+L'élémentaire peut agripper une créature de taille G ou jusqu'à deux créatures de taille M ou inférieure à la fois. Au début de chacun des tours de l'élémentaire, chaque cible qu'il agrippe subit 13 (2d8 + 4) dégâts contondants. Une créature située à 1,50 m ou moins de l'élémentaire peut en extraire une créature ou un objet en utilisant une action pour effectuer un test de Force DD 14 et en le réussissant.
+### Werebear => Ours-garou
+[T] Métamorphe :: L'ours-garou peut utiliser son action pour se métamorphoser en hybride ours-humanoïde de taille G ou en ours de taille G, ou pour reprendre sa véritable forme, qui est humanoïde. Ses statistiques, à l'exception de sa taille et de sa CA, sont les mêmes sous chaque forme. L'équipement qu'il porte ou transporte n'est pas transformé. Il reprend sa véritable forme s'il meurt.
+[T] Odorat aiguisé :: L'ours-garou a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[A] Attaques multiples :: Sous forme d'ours, l'ours-garou effectue deux attaques de griffes. Sous forme humanoïde, il effectue deux attaques de hache à deux mains. Sous forme hybride, il peut attaquer comme un ours ou comme un humanoïde.
+[A] Morsure (forme d'ours ou hybride uniquement) :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 15 (2d10 + 4) dégâts perforants. Si la cible est un humanoïde, elle doit réussir un jet de sauvegarde de Constitution DD 14, sinon elle est atteinte de la malédiction de la lycanthropie de l'ours-garou.
+[A] Griffes (forme d'ours ou hybride uniquement) :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts tranchants.
+[A] Hache à deux mains (forme humanoïde ou hybride uniquement) :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 10 (1d12 + 4) dégâts tranchants.
+### Wraith => Âme-en-peine
+[T] Mouvement intangible :: L'âme-en-peine peut traverser d'autres créatures et des objets comme s'il s'agissait d'un terrain difficile. Elle subit 5 (1d10) dégâts de force si elle termine son tour à l'intérieur d'un objet.
+[T] Sensibilité au soleil :: À la lumière du soleil, l'âme-en-peine a un désavantage aux jets d'attaque, ainsi qu'aux tests de Sagesse (Perception) basés sur la vue.
+[A] Absorption de vie :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une créature. Touché : 21 (4d8 + 3) dégâts nécrotiques. La cible doit réussir un jet de sauvegarde de Constitution DD 14, sinon son maximum de points de vie est réduit d'un montant égal aux dégâts subis. Cette réduction dure jusqu'à ce que la cible termine un repos long. La cible meurt si cet effet réduit son maximum de points de vie à 0.
+[A] Création de spectre :: L'âme-en-peine cible un humanoïde situé à 3 m ou moins d'elle, mort depuis au plus 1 minute et de mort violente. L'esprit de la cible se relève sous la forme d'un spectre dans l'espace de son cadavre ou dans l'espace inoccupé le plus proche. Le spectre est sous le contrôle de l'âme-en-peine, qui ne peut pas contrôler plus de sept spectres à la fois.
+### Xorn => Xorn
+[T] Glissement de terrain :: Le xorn peut creuser à travers la terre et la pierre non magiques et non travaillées. Ce faisant, il ne perturbe pas la matière qu'il traverse.
+[T] Camouflage minéral :: Le xorn a l'avantage aux tests de Dextérité (Discrétion) effectués pour se cacher en terrain rocheux.
+[T] Flair des trésors :: Le xorn peut localiser précisément à l'odeur les métaux et pierres précieux, comme des pièces et des gemmes, à 18 m ou moins de lui.
+[A] Attaques multiples :: Le xorn effectue trois attaques de griffes et une attaque de morsure.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 13 (3d6 + 3) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts tranchants.
+### Chimera => Chimère
+[A] Attaques multiples :: La chimère effectue trois attaques : une avec sa morsure, une avec ses cornes et une avec ses griffes. Lorsque son souffle de feu est disponible, elle peut l'utiliser à la place de sa morsure ou de ses cornes.
+[A] Morsure :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts perforants.
+[A] Cornes :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 10 (1d12 + 4) dégâts contondants.
+[A] Griffes :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.
+[A] Souffle de feu (recharge 5-6) :: La tête de dragon exhale du feu dans un cône de 4,50 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Dextérité DD 15 ; elle subit 31 (7d8) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Drider => Drider
+[T] Ascendance féerique :: Le drider a l'avantage aux jets de sauvegarde contre l'état charmé, et la magie ne peut pas l'endormir.
+[T] Incantation innée :: La caractéristique d'incantation innée du drider est la Sagesse (DD de sauvegarde des sorts 13). Le drider peut lancer les sorts suivants de manière innée, sans composantes matérielles :
+À volonté : lumières dansantes
+1/jour chacun : ténèbres, lueurs féeriques
+[T] Pattes d'araignée :: Le drider peut escalader des surfaces difficiles, y compris la tête en bas au plafond, sans avoir à effectuer de test de caractéristique.
+[T] Sensibilité au soleil :: À la lumière du soleil, le drider a un désavantage aux jets d'attaque, ainsi qu'aux tests de Sagesse (Perception) basés sur la vue.
+[T] Marche dans les toiles :: Le drider ignore les restrictions de déplacement dues aux toiles d'araignée.
+[A] Attaques multiples :: Le drider effectue trois attaques, avec son épée longue ou avec son arc long. Il peut remplacer l'une de ces attaques par une attaque de morsure.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une créature. Touché : 2 (1d4) dégâts perforants plus 9 (2d8) dégâts de poison.
+[A] Épée longue :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d8 + 3) dégâts tranchants, ou 8 (1d10 + 3) dégâts tranchants si elle est maniée à deux mains.
+[A] Arc long :: Attaque d'arme à distance : +6 au toucher, portée 45/180 m, une cible. Touché : 7 (1d8 + 3) dégâts perforants plus 4 (1d8) dégâts de poison.
+### Invisible Stalker => Traqueur invisible
+[T] Invisibilité :: Le traqueur est invisible.
+[T] Pisteur infaillible :: Le traqueur se voit confier une proie par celui qui l'a convoqué. Il connaît la direction et la distance de sa proie tant qu'ils se trouvent tous deux sur le même plan d'existence. Il connaît aussi l'emplacement de celui qui l'a convoqué.
+[A] Attaques multiples :: Le traqueur effectue deux attaques de coup.
+[A] Coup :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts contondants.
+### Mage => Mage
+[T] Incantation :: Le mage est un lanceur de sorts de niveau 9. Sa caractéristique d'incantation est l'Intelligence (DD de sauvegarde des sorts 14, +6 au toucher pour les attaques de sort). Il a préparé les sorts de magicien suivants :
+
+• Sorts mineurs (à volonté) : trait de feu, lumière, main de mage, prestidigitation
+• Niveau 1 (4 emplacements) : détection de la magie, armure de mage, projectile magique, bouclier
+• Niveau 2 (3 emplacements) : foulée brumeuse, suggestion
+• Niveau 3 (3 emplacements) : contresort, boule de feu, vol
+• Niveau 4 (3 emplacements) : invisibilité supérieure, tempête de grêle
+• Niveau 5 (1 emplacement) : cône de froid
+[A] Dague :: Attaque d'arme au corps à corps ou à distance : +5 au toucher, allonge 1,50 m ou portée 6/18 m, une cible. Touché : 4 (1d4 + 2) dégâts perforants.
+### Mammoth => Mammouth
+[T] Charge piétinante :: Si le mammouth se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque de défenses pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 18, sinon elle tombe à terre. Si la cible est à terre, le mammouth peut effectuer contre elle une attaque de piétinement par une action bonus.
+[A] Défenses :: Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 25 (4d8 + 7) dégâts perforants.
+[A] Piétinement :: Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une créature à terre. Touché : 29 (4d10 + 7) dégâts contondants.
