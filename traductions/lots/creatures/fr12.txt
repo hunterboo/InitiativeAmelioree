@@ -1,0 +1,60 @@
+### Air Elemental => Élémentaire de l'air
+[T] Forme d'air :: L'élémentaire peut entrer dans l'espace d'une créature hostile et s'y arrêter. Il peut traverser un espace large d'à peine 2,5 cm sans se faufiler.
+[A] Attaques multiples :: L'élémentaire effectue deux attaques de coup.
+[A] Coup :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 14 (2d8 + 5) dégâts contondants.
+[A] Tourbillon (recharge 4-6) :: Chaque créature dans l'espace de l'élémentaire doit effectuer un jet de sauvegarde de Force DD 13. En cas d'échec, la cible subit 15 (3d8 + 2) dégâts contondants, est projetée à 6 m de l'élémentaire dans une direction aléatoire et tombe à terre. Si une cible projetée heurte un objet, comme un mur ou le sol, elle subit 3 (1d6) dégâts contondants par tranche de 3 m parcourue. Si la cible est projetée sur une autre créature, celle-ci doit réussir un jet de sauvegarde de Dextérité DD 13 ou subir les mêmes dégâts et tomber à terre.
+En cas de réussite, la cible subit la moitié des dégâts contondants, n'est pas projetée et ne tombe pas à terre.
+### Barbed Devil => Diable barbelé
+[T] Peau barbelée :: Au début de chacun de ses tours, le diable barbelé inflige 5 (1d10) dégâts perforants à toute créature qui l'agrippe.
+[T] Vision du diable :: Les ténèbres magiques ne gênent pas la vision dans le noir du diable.
+[T] Résistance à la magie :: Le diable a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[A] Attaques multiples :: Le diable effectue trois attaques au corps à corps : une avec sa queue et deux avec ses griffes. Il peut aussi utiliser Jet de flammes deux fois.
+[A] Griffe :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts perforants.
+[A] Queue :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts perforants.
+[A] Jet de flammes :: Attaque de sort à distance : +5 au toucher, portée 45 m, une cible. Touché : 10 (3d6) dégâts de feu. Si la cible est un objet inflammable qui n'est ni porté ni transporté, il prend également feu.
+### Bulette => Bulette
+[T] Bond sans élan :: La bulette peut faire un saut en longueur de 9 m et un saut en hauteur de 4,50 m, avec ou sans élan.
+[A] Morsure :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 30 (4d12 + 4) dégâts perforants.
+[A] Bond mortel :: Si la bulette saute d'au moins 4,50 m dans le cadre de son déplacement, elle peut ensuite utiliser cette action pour retomber sur ses pattes dans un espace contenant une ou plusieurs autres créatures. Chacune de ces créatures doit réussir un jet de sauvegarde de Force ou de Dextérité DD 16 (au choix de la cible) ou tomber à terre et subir 14 (3d6 + 4) dégâts contondants plus 14 (3d6 + 4) dégâts tranchants. En cas de réussite, la créature ne subit que la moitié des dégâts, ne tombe pas à terre et est repoussée de 1,50 m hors de l'espace de la bulette, dans un espace inoccupé de son choix. S'il n'y a aucun espace inoccupé à portée, la créature tombe à terre dans l'espace de la bulette.
+### Earth Elemental => Élémentaire de la terre
+[T] Glissement de terrain :: L'élémentaire peut creuser à travers la terre et la pierre non magiques et non travaillées. Ce faisant, il ne perturbe pas la matière qu'il traverse.
+[T] Monstre de siège :: L'élémentaire inflige des dégâts doublés aux objets et aux structures.
+[A] Attaques multiples :: L'élémentaire effectue deux attaques de coup.
+[A] Coup :: Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 14 (2d8 + 5) dégâts contondants.
+### Fire Elemental => Élémentaire du feu
+[T] Forme de feu :: L'élémentaire peut traverser un espace large d'à peine 2,5 cm sans se faufiler. Une créature qui touche l'élémentaire, ou qui le touche avec une attaque au corps à corps en se trouvant à 1,50 m ou moins de lui, subit 5 (1d10) dégâts de feu. De plus, l'élémentaire peut entrer dans l'espace d'une créature hostile et s'y arrêter. La première fois qu'il entre dans l'espace d'une créature lors d'un tour, celle-ci subit 5 (1d10) dégâts de feu et prend feu ; jusqu'à ce que quelqu'un utilise une action pour éteindre le feu, la créature subit 5 (1d10) dégâts de feu au début de chacun de ses tours.
+[T] Illumination :: L'élémentaire émet une lumière vive dans un rayon de 9 m et une lumière faible sur 9 m supplémentaires.
+[T] Vulnérabilité à l'eau :: Pour chaque tranche de 1,50 m que l'élémentaire parcourt dans l'eau, ou pour chaque litre d'eau qu'on lui jette, il subit 1 dégât de froid.
+[A] Attaques multiples :: L'élémentaire effectue deux attaques de contact.
+[A] Contact :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts de feu. Si la cible est une créature ou un objet inflammable, elle prend feu. Jusqu'à ce qu'une créature utilise une action pour éteindre le feu, la cible subit 5 (1d10) dégâts de feu au début de chacun de ses tours.
+### Flesh Golem => Golem de chair
+[T] Folie furieuse :: Chaque fois que le golem commence son tour avec 40 points de vie ou moins, lancez un d6. Sur un 6, le golem entre en folie furieuse. À chacun de ses tours, tant qu'il est en folie furieuse, il attaque la créature la plus proche qu'il peut voir. Si aucune créature n'est assez proche pour qu'il s'en approche et l'attaque, le golem attaque un objet, de préférence plus petit que lui. Une fois en folie furieuse, le golem le reste jusqu'à ce qu'il soit détruit ou qu'il récupère tous ses points de vie.
+Le créateur du golem, s'il se trouve à 18 m ou moins du golem en folie furieuse, peut tenter de le calmer en lui parlant avec fermeté et persuasion. Le golem doit pouvoir entendre son créateur, qui doit utiliser une action pour effectuer un test de Charisme (Persuasion) DD 15. En cas de réussite, le golem cesse d'être en folie furieuse. S'il subit des dégâts alors qu'il est toujours à 40 points de vie ou moins, le golem peut de nouveau entrer en folie furieuse.
+[T] Aversion pour le feu :: Si le golem subit des dégâts de feu, il a un désavantage aux jets d'attaque et aux tests de caractéristique jusqu'à la fin de son prochain tour.
+[T] Forme immuable :: Le golem est immunisé contre tout sort ou effet qui modifierait sa forme.
+[T] Absorption de la foudre :: Chaque fois que le golem est soumis à des dégâts de foudre, il ne subit aucun dégât et récupère à la place un nombre de points de vie égal aux dégâts de foudre infligés.
+[T] Résistance à la magie :: Le golem a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Armes magiques :: Les attaques d'arme du golem sont magiques.
+[A] Attaques multiples :: Le golem effectue deux attaques de coup.
+[A] Coup :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts contondants.
+### Giant Crocodile => Crocodile géant
+[T] Apnée :: Le crocodile peut retenir son souffle pendant 30 minutes.
+[A] Attaques multiples :: Le crocodile effectue deux attaques : une avec sa morsure et une avec sa queue.
+[A] Morsure :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 21 (3d10 + 5) dégâts perforants, et la cible est agrippée (DD 16 pour s'échapper). Tant que l'empoignade dure, la cible est entravée et le crocodile ne peut pas mordre une autre cible.
+[A] Queue :: Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible qui n'est pas agrippée par le crocodile. Touché : 14 (2d8 + 5) dégâts contondants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 16, sinon elle tombe à terre.
+### Giant Shark => Requin géant
+[T] Frénésie sanguinaire :: Le requin a l'avantage aux jets d'attaque au corps à corps contre toute créature qui n'a pas tous ses points de vie.
+[T] Respiration aquatique :: Le requin ne peut respirer que sous l'eau.
+[A] Morsure :: Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une cible. Touché : 22 (3d10 + 6) dégâts perforants.
+### Gladiator => Gladiateur
+[T] Courageux :: Le gladiateur a l'avantage aux jets de sauvegarde contre l'état effrayé.
+[T] Brute :: Une arme de corps à corps inflige un dé de dégâts supplémentaire lorsque le gladiateur touche avec elle (inclus dans l'attaque).
+[A] Attaques multiples :: Le gladiateur effectue trois attaques au corps à corps ou deux attaques à distance.
+[A] Lance :: Attaque d'arme au corps à corps ou à distance : +7 au toucher, allonge 1,50 m ou portée 6/18 m, une cible. Touché : 11 (2d6 + 4) dégâts perforants, ou 13 (2d8 + 4) dégâts perforants si elle est utilisée à deux mains pour une attaque au corps à corps.
+[A] Coup de bouclier :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une créature. Touché : 9 (2d4 + 4) dégâts contondants. Si la cible est une créature de taille M ou inférieure, elle doit réussir un jet de sauvegarde de Force DD 15, sinon elle tombe à terre.
+[R] Parade :: Le gladiateur ajoute 3 à sa CA contre une attaque au corps à corps qui le toucherait. Pour cela, il doit voir l'attaquant et manier une arme de corps à corps.
+### Gorgon => Gorgone
+[T] Charge piétinante :: Si la gorgone se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque de cornes pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 16, sinon elle tombe à terre. Si la cible est à terre, la gorgone peut effectuer contre elle une attaque de sabots par une action bonus.
+[A] Cornes :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 18 (2d12 + 5) dégâts perforants.
+[A] Sabots :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 16 (2d10 + 5) dégâts contondants.
+[A] Souffle pétrifiant (recharge 5-6) :: La gorgone exhale un gaz pétrifiant dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 13. En cas d'échec, la cible commence à se changer en pierre et est entravée. La cible entravée doit répéter le jet de sauvegarde à la fin de son prochain tour. En cas de réussite, l'effet prend fin. En cas d'échec, la cible est pétrifiée jusqu'à ce qu'elle soit libérée par le sort restauration supérieure ou une autre magie.

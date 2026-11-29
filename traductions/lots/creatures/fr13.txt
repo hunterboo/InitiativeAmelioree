@@ -1,0 +1,99 @@
+### Half-Red Dragon Veteran => Vétéran demi-dragon rouge
+[A] Attaques multiples :: Le vétéran effectue deux attaques d'épée longue. S'il a dégainé une épée courte, il peut aussi effectuer une attaque d'épée courte.
+[A] Épée longue :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d8 + 3) dégâts tranchants, ou 8 (1d10 + 3) dégâts tranchants si elle est maniée à deux mains.
+[A] Épée courte :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts perforants.
+[A] Arbalète lourde :: Attaque d'arme à distance : +3 au toucher, portée 30/120 m, une cible. Touché : 6 (1d10 + 1) dégâts perforants.
+[A] Souffle de feu (recharge 5-6) :: Le vétéran exhale du feu dans un cône de 4,50 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Dextérité DD 15 ; elle subit 24 (7d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Hill Giant => Géant des collines
+[A] Écrasement :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une créature de taille M ou inférieure. Touché : 26 (6d6 + 5) dégâts contondants ; le géant tombe à terre dans l'espace de la cible, et la cible est agrippée (DD 15 pour s'échapper). Tant que l'empoignade dure, la cible est à terre. L'empoignade prend fin si le géant se relève.
+[A] Attaques multiples :: Le géant effectue deux attaques de massue.
+[A] Massue :: Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 18 (3d8 + 5) dégâts contondants.
+[A] Rocher :: Attaque d'arme à distance : +8 au toucher, portée 18/72 m, une cible. Touché : 21 (3d10 + 5) dégâts contondants.
+### Night Hag => Guenaude nocturne
+[T] Incantation innée :: La caractéristique d'incantation innée de la guenaude est le Charisme (DD de sauvegarde des sorts 14, +6 au toucher pour les attaques de sort). Elle peut lancer les sorts suivants de manière innée, sans composantes matérielles :
+
+À volonté : détection de la magie, projectile magique
+2/jour chacun : changement de plan (elle-même uniquement), rayon affaiblissant, sommeil
+[T] Résistance à la magie :: La guenaude a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Objets de la guenaude nocturne :: Une guenaude nocturne transporte deux objets magiques très rares qu'elle doit fabriquer elle-même. Si l'un d'eux est perdu, elle fera tout son possible pour le récupérer, car en créer un nouveau demande du temps et des efforts.
+Pierre de cœur : cette gemme noire et brillante permet à la guenaude nocturne de devenir éthérée tant qu'elle la possède. Le contact d'une pierre de cœur guérit aussi toute maladie. Fabriquer une pierre de cœur prend 30 jours.
+Sac à âmes : lorsqu'un humanoïde mauvais meurt des suites de la Hantise cauchemardesque d'une guenaude nocturne, celle-ci capture son âme dans ce sac noir fait de chair cousue. Un sac à âmes ne peut contenir qu'une âme mauvaise à la fois, et seule la guenaude qui l'a fabriqué peut y capturer une âme. Fabriquer un sac à âmes prend 7 jours et nécessite le sacrifice d'un humanoïde (dont la chair sert à confectionner le sac).
+[T] Cercle de guenaudes :: Lorsque des guenaudes doivent travailler ensemble, elles forment des cercles, malgré leur nature égoïste. Un cercle se compose de guenaudes de n'importe quel type, toutes égales au sein du groupe. Chacune continue cependant de convoiter davantage de pouvoir personnel.
+Un cercle compte trois guenaudes, afin que toute dispute entre deux d'entre elles puisse être tranchée par la troisième. Si plus de trois guenaudes se réunissent, comme lorsque deux cercles entrent en conflit, le résultat est généralement le chaos.
+[T] Incantation partagée (cercle uniquement) :: Tant que les trois membres d'un cercle de guenaudes se trouvent à 9 m ou moins les unes des autres, chacune peut lancer les sorts suivants de la liste du magicien, mais elles doivent se partager les emplacements de sorts :
+
+• Niveau 1 (4 emplacements) : identification, rayon empoisonné
+• Niveau 2 (3 emplacements) : immobilisation de personne, localisation d'objet
+• Niveau 3 (3 emplacements) : malédiction, contresort, éclair
+• Niveau 4 (3 emplacements) : assassin imaginaire, métamorphose
+• Niveau 5 (2 emplacements) : contact avec les plans, scrutation
+• Niveau 6 (1 emplacement) : mauvais œil
+
+Pour lancer ces sorts, chaque guenaude est une lanceuse de sorts de niveau 12 dont la caractéristique d'incantation est l'Intelligence. Le DD de sauvegarde des sorts est égal à 12 + le modificateur d'Intelligence de la guenaude, et le bonus d'attaque des sorts à 4 + son modificateur d'Intelligence.
+[T] Œil de guenaude (cercle uniquement) :: Un cercle de guenaudes peut fabriquer un objet magique appelé œil de guenaude, fait d'un véritable œil verni et souvent monté sur un pendentif ou un autre objet portable. L'œil est généralement confié à un serviteur, qui le garde et le transporte. Une guenaude du cercle peut utiliser une action pour voir ce que voit l'œil, s'il se trouve sur le même plan d'existence. Un œil de guenaude a une CA de 10, 1 point de vie et la vision dans le noir dans un rayon de 18 m. S'il est détruit, chaque membre du cercle subit 3d10 dégâts psychiques et est aveuglé pendant 24 heures.
+Un cercle ne peut avoir qu'un seul œil de guenaude à la fois, et en créer un nouveau exige que les trois membres accomplissent un rituel. Le rituel dure 1 heure, et les guenaudes ne peuvent pas l'accomplir si elles sont aveuglées. Si, pendant le rituel, elles effectuent une autre action que celle du rituel, elles doivent recommencer.
+[A] Griffes (forme de guenaude uniquement) :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts tranchants.
+[A] Changement de forme :: La guenaude se métamorphose magiquement en humanoïde de sexe féminin de taille P ou M, ou reprend sa véritable forme. Ses statistiques sont les mêmes sous chaque forme. L'équipement qu'elle porte ou transporte n'est pas transformé. Elle reprend sa véritable forme si elle meurt.
+[A] Forme éthérée :: La guenaude passe magiquement du plan matériel au plan éthéré, ou inversement. Pour cela, elle doit avoir une pierre de cœur en sa possession.
+[A] Hantise cauchemardesque (1/jour) :: Depuis le plan éthéré, la guenaude touche magiquement un humanoïde endormi sur le plan matériel. Un sort de protection contre le mal et le bien lancé sur la cible empêche ce contact, tout comme un cercle magique. Tant que le contact dure, la cible a des visions effroyables. Si ces visions durent au moins 1 heure, la cible ne tire aucun bénéfice de son repos, et son maximum de points de vie est réduit de 5 (1d10). Si cet effet réduit le maximum de points de vie de la cible à 0, la cible meurt et, si elle était mauvaise, son âme est piégée dans le sac à âmes de la guenaude. La réduction du maximum de points de vie dure jusqu'à ce qu'elle soit annulée par le sort restauration supérieure ou une magie similaire.
+### Otyugh => Otyugh
+[T] Télépathie limitée :: L'otyugh peut transmettre magiquement des messages et des images simples à toute créature située à 36 m ou moins de lui et capable de comprendre une langue. Cette forme de télépathie ne permet pas à la créature qui reçoit le message de répondre par télépathie.
+[A] Attaques multiples :: L'otyugh effectue trois attaques : une avec sa morsure et deux avec ses tentacules.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 12 (2d8 + 3) dégâts perforants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Constitution DD 15 contre la maladie, sinon elle est empoisonnée jusqu'à ce que la maladie soit guérie. Toutes les 24 heures, la cible doit répéter le jet de sauvegarde ; en cas d'échec, son maximum de points de vie est réduit de 5 (1d10). En cas de réussite, la maladie est guérie. La cible meurt si la maladie réduit son maximum de points de vie à 0. Cette réduction dure jusqu'à la guérison de la maladie.
+[A] Tentacule :: Attaque d'arme au corps à corps : +6 au toucher, allonge 3 m, une cible. Touché : 7 (1d8 + 3) dégâts contondants plus 4 (1d8) dégâts perforants. Si la cible est de taille M ou inférieure, elle est agrippée (DD 13 pour s'échapper) et entravée jusqu'à la fin de l'empoignade. L'otyugh a deux tentacules, et chacun peut agripper une cible.
+[A] Frappe des tentacules :: L'otyugh projette les créatures qu'il agrippe les unes contre les autres ou contre une surface solide. Chaque créature doit réussir un jet de sauvegarde de Constitution DD 14 ou subir 10 (2d6 + 3) dégâts contondants et être étourdie jusqu'à la fin du prochain tour de l'otyugh. En cas de réussite, la cible subit la moitié des dégâts contondants et n'est pas étourdie.
+### Roper => Enlaceur
+[T] Apparence trompeuse :: Tant que l'enlaceur reste immobile, il est impossible de le distinguer d'une formation rocheuse ordinaire, comme une stalagmite.
+[T] Filaments agrippants :: L'enlaceur peut avoir jusqu'à six filaments à la fois. Chaque filament peut être attaqué (CA 20 ; 10 points de vie ; immunité aux dégâts de poison et psychiques). Détruire un filament n'inflige aucun dégât à l'enlaceur, qui peut en faire sortir un nouveau lors de son prochain tour. Un filament peut aussi être brisé si une créature utilise une action et réussit un test de Force DD 15 contre lui.
+[T] Pattes d'araignée :: L'enlaceur peut escalader des surfaces difficiles, y compris la tête en bas au plafond, sans avoir à effectuer de test de caractéristique.
+[A] Attaques multiples :: L'enlaceur effectue quatre attaques avec ses filaments, utilise Rembobinage, puis effectue une attaque de morsure.
+[A] Morsure :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 22 (4d8 + 4) dégâts perforants.
+[A] Filament :: Attaque d'arme au corps à corps : +7 au toucher, allonge 15 m, une créature. Touché : la cible est agrippée (DD 15 pour s'échapper). Tant que l'empoignade dure, la cible est entravée et a un désavantage aux tests de Force et aux jets de sauvegarde de Force, et l'enlaceur ne peut pas utiliser le même filament sur une autre cible.
+[A] Rembobinage :: L'enlaceur attire chaque créature qu'il agrippe de 7,50 m au maximum en ligne droite vers lui.
+### Salamander => Salamandre
+[T] Corps brûlant :: Une créature qui touche la salamandre, ou qui la touche avec une attaque au corps à corps en se trouvant à 1,50 m ou moins d'elle, subit 7 (2d6) dégâts de feu.
+[T] Armes brûlantes :: Toute arme de corps à corps en métal maniée par la salamandre inflige 3 (1d6) dégâts de feu supplémentaires lorsqu'elle touche (inclus dans l'attaque).
+[A] Attaques multiples :: La salamandre effectue deux attaques : une avec sa lance et une avec sa queue.
+[A] Lance :: Attaque d'arme au corps à corps ou à distance : +7 au toucher, allonge 1,50 m ou portée 6/18 m, une cible. Touché : 11 (2d6 + 4) dégâts perforants, ou 13 (2d8 + 4) dégâts perforants si elle est utilisée à deux mains pour une attaque au corps à corps, plus 3 (1d6) dégâts de feu.
+[A] Queue :: Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants plus 7 (2d6) dégâts de feu, et la cible est agrippée (DD 14 pour s'échapper). Tant que l'empoignade dure, la cible est entravée, la salamandre peut toucher automatiquement la cible avec sa queue et ne peut pas effectuer d'attaques de queue contre d'autres cibles.
+### Shambling Mound => Tertre errant
+[T] Absorption de la foudre :: Chaque fois que le tertre errant est soumis à des dégâts de foudre, il ne subit aucun dégât et récupère un nombre de points de vie égal aux dégâts de foudre infligés.
+[A] Attaques multiples :: Le tertre errant effectue deux attaques de coup. Si les deux attaques touchent une cible de taille M ou inférieure, la cible est agrippée (DD 14 pour s'échapper), et le tertre utilise Engloutissement contre elle.
+[A] Coup :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts contondants.
+[A] Engloutissement :: Le tertre errant engloutit une créature de taille M ou inférieure qu'il agrippe. La cible engloutie est aveuglée, entravée et incapable de respirer, et elle doit réussir un jet de sauvegarde de Constitution DD 14 au début de chacun des tours du tertre, sinon elle subit 13 (2d8 + 4) dégâts contondants. Si le tertre se déplace, la cible engloutie se déplace avec lui. Le tertre ne peut engloutir qu'une seule créature à la fois.
+### Triceratops => Tricératops
+[T] Charge piétinante :: Si le tricératops se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque de cornes pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 13, sinon elle tombe à terre. Si la cible est à terre, le tricératops peut effectuer contre elle une attaque de piétinement par une action bonus.
+[A] Cornes :: Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une cible. Touché : 24 (4d8 + 6) dégâts perforants.
+[A] Piétinement :: Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une créature à terre. Touché : 22 (3d10 + 6) dégâts contondants.
+### Troll => Troll
+[T] Odorat aiguisé :: Le troll a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[T] Régénération :: Le troll récupère 10 points de vie au début de son tour. S'il subit des dégâts d'acide ou de feu, ce trait ne fonctionne pas au début de son prochain tour. Le troll ne meurt que s'il commence son tour avec 0 point de vie et ne se régénère pas.
+[T] Variante : membres répugnants :: Chaque fois que le troll subit au moins 15 dégâts tranchants en une fois, lancez un d20 pour déterminer ce qui lui arrive en plus :
+1-10 : rien d'autre ne se produit.
+11-14 : une jambe du troll est tranchée, s'il lui en reste.
+15-18 : un bras du troll est tranché, s'il lui en reste.
+19-20 : le troll est décapité, mais il ne meurt que s'il ne peut pas se régénérer. S'il meurt, la tête tranchée meurt aussi.
+Si le troll termine un repos court ou long sans avoir rattaché un membre ou sa tête, la partie repousse. La partie tranchée meurt alors. Jusque-là, une partie tranchée agit lors de l'initiative du troll et dispose de sa propre action et de son propre déplacement. Une partie tranchée a une CA de 13, 10 points de vie et le trait Régénération du troll.
+Une jambe tranchée ne peut pas attaquer et a une vitesse de 1,50 m.
+Un bras tranché a une vitesse de 1,50 m et peut effectuer une attaque de griffes lors de son tour, avec un désavantage au jet d'attaque, sauf si le troll peut voir le bras et sa cible. Chaque fois que le troll perd un bras, il perd une attaque de griffes.
+Si sa tête est tranchée, le troll perd son attaque de morsure et son corps est aveuglé, sauf si la tête peut le voir. La tête tranchée a une vitesse de 0 m et le trait Odorat aiguisé du troll. Elle peut effectuer une attaque de morsure, mais uniquement contre une cible dans son espace.
+La vitesse du troll est réduite de moitié s'il lui manque une jambe. S'il perd ses deux jambes, il tombe à terre. S'il a ses deux bras, il peut ramper. Avec un seul bras, il peut encore ramper, mais sa vitesse est réduite de moitié. Sans bras ni jambes, sa vitesse est de 0 et il ne peut bénéficier d'aucun bonus de vitesse.
+[A] Attaques multiples :: Le troll effectue trois attaques : une avec sa morsure et deux avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d6 + 4) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.
+### Unicorn => Licorne
+[T] Charge :: Si la licorne se déplace d'au moins 6 m en ligne droite vers une cible puis la touche avec une attaque de corne pendant le même tour, la cible subit 9 (2d8) dégâts perforants supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 15, sinon elle tombe à terre.
+[T] Incantation innée :: La caractéristique d'incantation innée de la licorne est le Charisme (DD de sauvegarde des sorts 14). La licorne peut lancer les sorts suivants de manière innée, sans composantes :
+
+À volonté : détection du mal et du bien, druidisme, passage sans trace
+1/jour chacun : apaisement des émotions, dissipation du mal et du bien, enchevêtrement
+[T] Résistance à la magie :: La licorne a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Armes magiques :: Les attaques d'arme de la licorne sont magiques.
+[A] Attaques multiples :: La licorne effectue deux attaques : une avec ses sabots et une avec sa corne.
+[A] Sabots :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants.
+[A] Corne :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d8 + 4) dégâts perforants.
+[A] Toucher guérisseur (3/jour) :: La licorne touche une autre créature avec sa corne. La cible récupère magiquement 11 (2d8 + 2) points de vie. De plus, le contact guérit toutes les maladies et neutralise tous les poisons qui affligent la cible.
+[A] Téléportation (1/jour) :: La licorne se téléporte magiquement, avec jusqu'à trois créatures consentantes qu'elle peut voir à 1,50 m ou moins d'elle et tout l'équipement qu'elles portent ou transportent, vers un lieu qu'elle connaît bien, situé à 1,5 km au maximum.
+[L] Sabots :: La licorne effectue une attaque avec ses sabots.
+[L] Bouclier chatoyant (coûte 2 actions) :: La licorne crée un champ magique chatoyant autour d'elle-même ou d'une autre créature qu'elle peut voir à 18 m ou moins d'elle. La cible bénéficie d'un bonus de +2 à la CA jusqu'à la fin du prochain tour de la licorne.
+[L] Autoguérison (coûte 3 actions) :: La licorne récupère magiquement 11 (2d8 + 2) points de vie.

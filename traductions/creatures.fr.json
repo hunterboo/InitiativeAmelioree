@@ -10845,6 +10845,1366 @@
   "Reactions": [],
   "LegendaryActions": []
  },
+ "Air Elemental": {
+  "Type": "Élémentaire de taille G, neutre",
+  "AC": {
+   "Value": 15,
+   "Notes": ""
+  },
+  "Speed": [
+   "vol 27 m (vol stationnaire)"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "aérien"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "foudre",
+   "tonnerre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "épuisement",
+   "agrippé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné",
+   "à terre",
+   "entravé",
+   "inconscient"
+  ],
+  "Name": "Élémentaire de l'air",
+  "Traits": [
+   {
+    "Name": "Forme d'air",
+    "Content": "L'élémentaire peut entrer dans l'espace d'une créature hostile et s'y arrêter. Il peut traverser un espace large d'à peine 2,5 cm sans se faufiler.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "L'élémentaire effectue deux attaques de coup.",
+    "Usage": ""
+   },
+   {
+    "Name": "Coup",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 14 (2d8 + 5) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Tourbillon (recharge 4-6)",
+    "Content": "Chaque créature dans l'espace de l'élémentaire doit effectuer un jet de sauvegarde de Force DD 13. En cas d'échec, la cible subit 15 (3d8 + 2) dégâts contondants, est projetée à 6 m de l'élémentaire dans une direction aléatoire et tombe à terre. Si une cible projetée heurte un objet, comme un mur ou le sol, elle subit 3 (1d6) dégâts contondants par tranche de 3 m parcourue. Si la cible est projetée sur une autre créature, celle-ci doit réussir un jet de sauvegarde de Dextérité DD 13 ou subir les mêmes dégâts et tomber à terre.\nEn cas de réussite, la cible subit la moitié des dégâts contondants, n'est pas projetée et ne tombe pas à terre.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Barbed Devil": {
+  "Type": "Fiélon (diable) de taille M, loyal mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 8
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 6
+   },
+   {
+    "Name": "Con",
+    "Modifier": 7
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 5
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 5
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ],
+  "Name": "Diable barbelé",
+  "Traits": [
+   {
+    "Name": "Peau barbelée",
+    "Content": "Au début de chacun de ses tours, le diable barbelé inflige 5 (1d10) dégâts perforants à toute créature qui l'agrippe.",
+    "Usage": ""
+   },
+   {
+    "Name": "Vision du diable",
+    "Content": "Les ténèbres magiques ne gênent pas la vision dans le noir du diable.",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance à la magie",
+    "Content": "Le diable a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le diable effectue trois attaques au corps à corps : une avec sa queue et deux avec ses griffes. Il peut aussi utiliser Jet de flammes deux fois.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffe",
+    "Content": "Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Jet de flammes",
+    "Content": "Attaque de sort à distance : +5 au toucher, portée 45 m, une cible. Touché : 10 (3d6) dégâts de feu. Si la cible est un objet inflammable qui n'est ni porté ni transporté, il prend également feu.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Bulette": {
+  "Type": "Créature monstrueuse de taille G, sans alignement",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m",
+   "perception des vibrations 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Bulette",
+  "Traits": [
+   {
+    "Name": "Bond sans élan",
+    "Content": "La bulette peut faire un saut en longueur de 9 m et un saut en hauteur de 4,50 m, avec ou sans élan.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 30 (4d12 + 4) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Bond mortel",
+    "Content": "Si la bulette saute d'au moins 4,50 m dans le cadre de son déplacement, elle peut ensuite utiliser cette action pour retomber sur ses pattes dans un espace contenant une ou plusieurs autres créatures. Chacune de ces créatures doit réussir un jet de sauvegarde de Force ou de Dextérité DD 16 (au choix de la cible) ou tomber à terre et subir 14 (3d6 + 4) dégâts contondants plus 14 (3d6 + 4) dégâts tranchants. En cas de réussite, la créature ne subit que la moitié des dégâts, ne tombe pas à terre et est repoussée de 1,50 m hors de l'espace de la bulette, dans un espace inoccupé de son choix. S'il n'y a aucun espace inoccupé à portée, la créature tombe à terre dans l'espace de la bulette.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Earth Elemental": {
+  "Type": "Élémentaire de taille G, neutre",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "creusement 9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m",
+   "perception des vibrations 18 m"
+  ],
+  "Languages": [
+   "terreux"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [
+   "tonnerre"
+  ],
+  "DamageResistances": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "épuisement",
+   "paralysé",
+   "pétrifié",
+   "empoisonné",
+   "inconscient"
+  ],
+  "Name": "Élémentaire de la terre",
+  "Traits": [
+   {
+    "Name": "Glissement de terrain",
+    "Content": "L'élémentaire peut creuser à travers la terre et la pierre non magiques et non travaillées. Ce faisant, il ne perturbe pas la matière qu'il traverse.",
+    "Usage": ""
+   },
+   {
+    "Name": "Monstre de siège",
+    "Content": "L'élémentaire inflige des dégâts doublés aux objets et aux structures.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "L'élémentaire effectue deux attaques de coup.",
+    "Usage": ""
+   },
+   {
+    "Name": "Coup",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 14 (2d8 + 5) dégâts contondants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Fire Elemental": {
+  "Type": "Élémentaire de taille G, neutre",
+  "AC": {
+   "Value": 13,
+   "Notes": ""
+  },
+  "Speed": [
+   "15 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "igné"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "épuisement",
+   "agrippé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné",
+   "à terre",
+   "entravé",
+   "inconscient"
+  ],
+  "Name": "Élémentaire du feu",
+  "Traits": [
+   {
+    "Name": "Forme de feu",
+    "Content": "L'élémentaire peut traverser un espace large d'à peine 2,5 cm sans se faufiler. Une créature qui touche l'élémentaire, ou qui le touche avec une attaque au corps à corps en se trouvant à 1,50 m ou moins de lui, subit 5 (1d10) dégâts de feu. De plus, l'élémentaire peut entrer dans l'espace d'une créature hostile et s'y arrêter. La première fois qu'il entre dans l'espace d'une créature lors d'un tour, celle-ci subit 5 (1d10) dégâts de feu et prend feu ; jusqu'à ce que quelqu'un utilise une action pour éteindre le feu, la créature subit 5 (1d10) dégâts de feu au début de chacun de ses tours.",
+    "Usage": ""
+   },
+   {
+    "Name": "Illumination",
+    "Content": "L'élémentaire émet une lumière vive dans un rayon de 9 m et une lumière faible sur 9 m supplémentaires.",
+    "Usage": ""
+   },
+   {
+    "Name": "Vulnérabilité à l'eau",
+    "Content": "Pour chaque tranche de 1,50 m que l'élémentaire parcourt dans l'eau, ou pour chaque litre d'eau qu'on lui jette, il subit 1 dégât de froid.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "L'élémentaire effectue deux attaques de contact.",
+    "Usage": ""
+   },
+   {
+    "Name": "Contact",
+    "Content": "Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts de feu. Si la cible est une créature ou un objet inflammable, elle prend feu. Jusqu'à ce qu'une créature utilise une action pour éteindre le feu, la cible subit 5 (1d10) dégâts de feu au début de chacun de ses tours.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Flesh Golem": {
+  "Type": "Créature artificielle de taille M, neutre",
+  "AC": {
+   "Value": 9,
+   "Notes": ""
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "comprend les langues de son créateur mais ne peut pas parler"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "foudre",
+   "poison",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non en adamantium"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "épuisement",
+   "effrayé",
+   "paralysé",
+   "pétrifié",
+   "empoisonné"
+  ],
+  "Name": "Golem de chair",
+  "Traits": [
+   {
+    "Name": "Folie furieuse",
+    "Content": "Chaque fois que le golem commence son tour avec 40 points de vie ou moins, lancez un d6. Sur un 6, le golem entre en folie furieuse. À chacun de ses tours, tant qu'il est en folie furieuse, il attaque la créature la plus proche qu'il peut voir. Si aucune créature n'est assez proche pour qu'il s'en approche et l'attaque, le golem attaque un objet, de préférence plus petit que lui. Une fois en folie furieuse, le golem le reste jusqu'à ce qu'il soit détruit ou qu'il récupère tous ses points de vie.\nLe créateur du golem, s'il se trouve à 18 m ou moins du golem en folie furieuse, peut tenter de le calmer en lui parlant avec fermeté et persuasion. Le golem doit pouvoir entendre son créateur, qui doit utiliser une action pour effectuer un test de Charisme (Persuasion) DD 15. En cas de réussite, le golem cesse d'être en folie furieuse. S'il subit des dégâts alors qu'il est toujours à 40 points de vie ou moins, le golem peut de nouveau entrer en folie furieuse.",
+    "Usage": ""
+   },
+   {
+    "Name": "Aversion pour le feu",
+    "Content": "Si le golem subit des dégâts de feu, il a un désavantage aux jets d'attaque et aux tests de caractéristique jusqu'à la fin de son prochain tour.",
+    "Usage": ""
+   },
+   {
+    "Name": "Forme immuable",
+    "Content": "Le golem est immunisé contre tout sort ou effet qui modifierait sa forme.",
+    "Usage": ""
+   },
+   {
+    "Name": "Absorption de la foudre",
+    "Content": "Chaque fois que le golem est soumis à des dégâts de foudre, il ne subit aucun dégât et récupère à la place un nombre de points de vie égal aux dégâts de foudre infligés.",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance à la magie",
+    "Content": "Le golem a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes magiques",
+    "Content": "Les attaques d'arme du golem sont magiques.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le golem effectue deux attaques de coup.",
+    "Usage": ""
+   },
+   {
+    "Name": "Coup",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts contondants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Giant Crocodile": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 14,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m",
+   "nage 15 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Crocodile géant",
+  "Traits": [
+   {
+    "Name": "Apnée",
+    "Content": "Le crocodile peut retenir son souffle pendant 30 minutes.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le crocodile effectue deux attaques : une avec sa morsure et une avec sa queue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 21 (3d10 + 5) dégâts perforants, et la cible est agrippée (DD 16 pour s'échapper). Tant que l'empoignade dure, la cible est entravée et le crocodile ne peut pas mordre une autre cible.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible qui n'est pas agrippée par le crocodile. Touché : 14 (2d8 + 5) dégâts contondants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 16, sinon elle tombe à terre.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Giant Shark": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "nage 15 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 3
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Requin géant",
+  "Traits": [
+   {
+    "Name": "Frénésie sanguinaire",
+    "Content": "Le requin a l'avantage aux jets d'attaque au corps à corps contre toute créature qui n'a pas tous ses points de vie.",
+    "Usage": ""
+   },
+   {
+    "Name": "Respiration aquatique",
+    "Content": "Le requin ne peut respirer que sous l'eau.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une cible. Touché : 22 (3d10 + 6) dégâts perforants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Gladiator": {
+  "Type": "Humanoïde (toute race) de taille M, tout alignement",
+  "AC": {
+   "Value": 16,
+   "Notes": "(cuir clouté, bouclier)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "une langue au choix (généralement le commun)"
+  ],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 10
+   },
+   {
+    "Name": "Intimidation",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 7
+   },
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Gladiateur",
+  "Traits": [
+   {
+    "Name": "Courageux",
+    "Content": "Le gladiateur a l'avantage aux jets de sauvegarde contre l'état effrayé.",
+    "Usage": ""
+   },
+   {
+    "Name": "Brute",
+    "Content": "Une arme de corps à corps inflige un dé de dégâts supplémentaire lorsque le gladiateur touche avec elle (inclus dans l'attaque).",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le gladiateur effectue trois attaques au corps à corps ou deux attaques à distance.",
+    "Usage": ""
+   },
+   {
+    "Name": "Lance",
+    "Content": "Attaque d'arme au corps à corps ou à distance : +7 au toucher, allonge 1,50 m ou portée 6/18 m, une cible. Touché : 11 (2d6 + 4) dégâts perforants, ou 13 (2d8 + 4) dégâts perforants si elle est utilisée à deux mains pour une attaque au corps à corps.",
+    "Usage": ""
+   },
+   {
+    "Name": "Coup de bouclier",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une créature. Touché : 9 (2d4 + 4) dégâts contondants. Si la cible est une créature de taille M ou inférieure, elle doit réussir un jet de sauvegarde de Force DD 15, sinon elle tombe à terre.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [
+   {
+    "Name": "Parade",
+    "Content": "Le gladiateur ajoute 3 à sa CA contre une attaque au corps à corps qui le toucherait. Pour cela, il doit voir l'attaquant et manier une arme de corps à corps.",
+    "Usage": ""
+   }
+  ],
+  "LegendaryActions": []
+ },
+ "Gorgon": {
+  "Type": "Créature monstrueuse de taille G, sans alignement",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "pétrifié"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Gorgone",
+  "Traits": [
+   {
+    "Name": "Charge piétinante",
+    "Content": "Si la gorgone se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque de cornes pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 16, sinon elle tombe à terre. Si la cible est à terre, la gorgone peut effectuer contre elle une attaque de sabots par une action bonus.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Cornes",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 18 (2d12 + 5) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Sabots",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 16 (2d10 + 5) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Souffle pétrifiant (recharge 5-6)",
+    "Content": "La gorgone exhale un gaz pétrifiant dans un cône de 9 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 13. En cas d'échec, la cible commence à se changer en pierre et est entravée. La cible entravée doit répéter le jet de sauvegarde à la fin de son prochain tour. En cas de réussite, l'effet prend fin. En cas d'échec, la cible est pétrifiée jusqu'à ce qu'elle soit libérée par le sort restauration supérieure ou une autre magie.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Half-Red Dragon Veteran": {
+  "Type": "Humanoïde (humain) de taille M, tout alignement",
+  "AC": {
+   "Value": 18,
+   "Notes": "(harnois)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision aveugle 3 m",
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Athlétisme",
+    "Modifier": 5
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 2
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 4
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "feu"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Vétéran demi-dragon rouge",
+  "Traits": [],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le vétéran effectue deux attaques d'épée longue. S'il a dégainé une épée courte, il peut aussi effectuer une attaque d'épée courte.",
+    "Usage": ""
+   },
+   {
+    "Name": "Épée longue",
+    "Content": "Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d8 + 3) dégâts tranchants, ou 8 (1d10 + 3) dégâts tranchants si elle est maniée à deux mains.",
+    "Usage": ""
+   },
+   {
+    "Name": "Épée courte",
+    "Content": "Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Arbalète lourde",
+    "Content": "Attaque d'arme à distance : +3 au toucher, portée 30/120 m, une cible. Touché : 6 (1d10 + 1) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Souffle de feu (recharge 5-6)",
+    "Content": "Le vétéran exhale du feu dans un cône de 4,50 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Dextérité DD 15 ; elle subit 24 (7d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Hill Giant": {
+  "Type": "Géant de taille TG, chaotique mauvais",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 2
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Géant des collines",
+  "Traits": [],
+  "Actions": [
+   {
+    "Name": "Écrasement",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une créature de taille M ou inférieure. Touché : 26 (6d6 + 5) dégâts contondants ; le géant tombe à terre dans l'espace de la cible, et la cible est agrippée (DD 15 pour s'échapper). Tant que l'empoignade dure, la cible est à terre. L'empoignade prend fin si le géant se relève.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le géant effectue deux attaques de massue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Massue",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 18 (3d8 + 5) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Rocher",
+    "Content": "Attaque d'arme à distance : +8 au toucher, portée 18/72 m, une cible. Touché : 21 (3d10 + 5) dégâts contondants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Night Hag": {
+  "Type": "Fiélon de taille M, neutre mauvais",
+  "AC": {
+   "Value": 17,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "commun",
+   "infernal",
+   "Primordial"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 7
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 6
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": [
+   "charmé"
+  ],
+  "Name": "Guenaude nocturne",
+  "Traits": [
+   {
+    "Name": "Incantation innée",
+    "Content": "La caractéristique d'incantation innée de la guenaude est le Charisme (DD de sauvegarde des sorts 14, +6 au toucher pour les attaques de sort). Elle peut lancer les sorts suivants de manière innée, sans composantes matérielles :\n\nÀ volonté : détection de la magie, projectile magique\n2/jour chacun : changement de plan (elle-même uniquement), rayon affaiblissant, sommeil",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance à la magie",
+    "Content": "La guenaude a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Objets de la guenaude nocturne",
+    "Content": "Une guenaude nocturne transporte deux objets magiques très rares qu'elle doit fabriquer elle-même. Si l'un d'eux est perdu, elle fera tout son possible pour le récupérer, car en créer un nouveau demande du temps et des efforts.\nPierre de cœur : cette gemme noire et brillante permet à la guenaude nocturne de devenir éthérée tant qu'elle la possède. Le contact d'une pierre de cœur guérit aussi toute maladie. Fabriquer une pierre de cœur prend 30 jours.\nSac à âmes : lorsqu'un humanoïde mauvais meurt des suites de la Hantise cauchemardesque d'une guenaude nocturne, celle-ci capture son âme dans ce sac noir fait de chair cousue. Un sac à âmes ne peut contenir qu'une âme mauvaise à la fois, et seule la guenaude qui l'a fabriqué peut y capturer une âme. Fabriquer un sac à âmes prend 7 jours et nécessite le sacrifice d'un humanoïde (dont la chair sert à confectionner le sac).",
+    "Usage": ""
+   },
+   {
+    "Name": "Cercle de guenaudes",
+    "Content": "Lorsque des guenaudes doivent travailler ensemble, elles forment des cercles, malgré leur nature égoïste. Un cercle se compose de guenaudes de n'importe quel type, toutes égales au sein du groupe. Chacune continue cependant de convoiter davantage de pouvoir personnel.\nUn cercle compte trois guenaudes, afin que toute dispute entre deux d'entre elles puisse être tranchée par la troisième. Si plus de trois guenaudes se réunissent, comme lorsque deux cercles entrent en conflit, le résultat est généralement le chaos.",
+    "Usage": ""
+   },
+   {
+    "Name": "Incantation partagée (cercle uniquement)",
+    "Content": "Tant que les trois membres d'un cercle de guenaudes se trouvent à 9 m ou moins les unes des autres, chacune peut lancer les sorts suivants de la liste du magicien, mais elles doivent se partager les emplacements de sorts :\n\n• Niveau 1 (4 emplacements) : identification, rayon empoisonné\n• Niveau 2 (3 emplacements) : immobilisation de personne, localisation d'objet\n• Niveau 3 (3 emplacements) : malédiction, contresort, éclair\n• Niveau 4 (3 emplacements) : assassin imaginaire, métamorphose\n• Niveau 5 (2 emplacements) : contact avec les plans, scrutation\n• Niveau 6 (1 emplacement) : mauvais œil\n\nPour lancer ces sorts, chaque guenaude est une lanceuse de sorts de niveau 12 dont la caractéristique d'incantation est l'Intelligence. Le DD de sauvegarde des sorts est égal à 12 + le modificateur d'Intelligence de la guenaude, et le bonus d'attaque des sorts à 4 + son modificateur d'Intelligence.",
+    "Usage": ""
+   },
+   {
+    "Name": "Œil de guenaude (cercle uniquement)",
+    "Content": "Un cercle de guenaudes peut fabriquer un objet magique appelé œil de guenaude, fait d'un véritable œil verni et souvent monté sur un pendentif ou un autre objet portable. L'œil est généralement confié à un serviteur, qui le garde et le transporte. Une guenaude du cercle peut utiliser une action pour voir ce que voit l'œil, s'il se trouve sur le même plan d'existence. Un œil de guenaude a une CA de 10, 1 point de vie et la vision dans le noir dans un rayon de 18 m. S'il est détruit, chaque membre du cercle subit 3d10 dégâts psychiques et est aveuglé pendant 24 heures.\nUn cercle ne peut avoir qu'un seul œil de guenaude à la fois, et en créer un nouveau exige que les trois membres accomplissent un rituel. Le rituel dure 1 heure, et les guenaudes ne peuvent pas l'accomplir si elles sont aveuglées. Si, pendant le rituel, elles effectuent une autre action que celle du rituel, elles doivent recommencer.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Griffes (forme de guenaude uniquement)",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Changement de forme",
+    "Content": "La guenaude se métamorphose magiquement en humanoïde de sexe féminin de taille P ou M, ou reprend sa véritable forme. Ses statistiques sont les mêmes sous chaque forme. L'équipement qu'elle porte ou transporte n'est pas transformé. Elle reprend sa véritable forme si elle meurt.",
+    "Usage": ""
+   },
+   {
+    "Name": "Forme éthérée",
+    "Content": "La guenaude passe magiquement du plan matériel au plan éthéré, ou inversement. Pour cela, elle doit avoir une pierre de cœur en sa possession.",
+    "Usage": ""
+   },
+   {
+    "Name": "Hantise cauchemardesque (1/jour)",
+    "Content": "Depuis le plan éthéré, la guenaude touche magiquement un humanoïde endormi sur le plan matériel. Un sort de protection contre le mal et le bien lancé sur la cible empêche ce contact, tout comme un cercle magique. Tant que le contact dure, la cible a des visions effroyables. Si ces visions durent au moins 1 heure, la cible ne tire aucun bénéfice de son repos, et son maximum de points de vie est réduit de 5 (1d10). Si cet effet réduit le maximum de points de vie de la cible à 0, la cible meurt et, si elle était mauvaise, son âme est piégée dans le sac à âmes de la guenaude. La réduction du maximum de points de vie dure jusqu'à ce qu'elle soit annulée par le sort restauration supérieure ou une magie similaire.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Otyugh": {
+  "Type": "Aberration de taille G, neutre",
+  "AC": {
+   "Value": 14,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "Otyugh"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Otyugh",
+  "Traits": [
+   {
+    "Name": "Télépathie limitée",
+    "Content": "L'otyugh peut transmettre magiquement des messages et des images simples à toute créature située à 36 m ou moins de lui et capable de comprendre une langue. Cette forme de télépathie ne permet pas à la créature qui reçoit le message de répondre par télépathie.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "L'otyugh effectue trois attaques : une avec sa morsure et deux avec ses tentacules.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 12 (2d8 + 3) dégâts perforants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Constitution DD 15 contre la maladie, sinon elle est empoisonnée jusqu'à ce que la maladie soit guérie. Toutes les 24 heures, la cible doit répéter le jet de sauvegarde ; en cas d'échec, son maximum de points de vie est réduit de 5 (1d10). En cas de réussite, la maladie est guérie. La cible meurt si la maladie réduit son maximum de points de vie à 0. Cette réduction dure jusqu'à la guérison de la maladie.",
+    "Usage": ""
+   },
+   {
+    "Name": "Tentacule",
+    "Content": "Attaque d'arme au corps à corps : +6 au toucher, allonge 3 m, une cible. Touché : 7 (1d8 + 3) dégâts contondants plus 4 (1d8) dégâts perforants. Si la cible est de taille M ou inférieure, elle est agrippée (DD 13 pour s'échapper) et entravée jusqu'à la fin de l'empoignade. L'otyugh a deux tentacules, et chacun peut agripper une cible.",
+    "Usage": ""
+   },
+   {
+    "Name": "Frappe des tentacules",
+    "Content": "L'otyugh projette les créatures qu'il agrippe les unes contre les autres ou contre une surface solide. Chaque créature doit réussir un jet de sauvegarde de Constitution DD 14 ou subir 10 (2d6 + 3) dégâts contondants et être étourdie jusqu'à la fin du prochain tour de l'otyugh. En cas de réussite, la cible subit la moitié des dégâts contondants et n'est pas étourdie.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Roper": {
+  "Type": "Créature monstrueuse de taille G, neutre mauvais",
+  "AC": {
+   "Value": 20,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "3 m",
+   "escalade 3 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 6
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Enlaceur",
+  "Traits": [
+   {
+    "Name": "Apparence trompeuse",
+    "Content": "Tant que l'enlaceur reste immobile, il est impossible de le distinguer d'une formation rocheuse ordinaire, comme une stalagmite.",
+    "Usage": ""
+   },
+   {
+    "Name": "Filaments agrippants",
+    "Content": "L'enlaceur peut avoir jusqu'à six filaments à la fois. Chaque filament peut être attaqué (CA 20 ; 10 points de vie ; immunité aux dégâts de poison et psychiques). Détruire un filament n'inflige aucun dégât à l'enlaceur, qui peut en faire sortir un nouveau lors de son prochain tour. Un filament peut aussi être brisé si une créature utilise une action et réussit un test de Force DD 15 contre lui.",
+    "Usage": ""
+   },
+   {
+    "Name": "Pattes d'araignée",
+    "Content": "L'enlaceur peut escalader des surfaces difficiles, y compris la tête en bas au plafond, sans avoir à effectuer de test de caractéristique.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "L'enlaceur effectue quatre attaques avec ses filaments, utilise Rembobinage, puis effectue une attaque de morsure.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 22 (4d8 + 4) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Filament",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 15 m, une créature. Touché : la cible est agrippée (DD 15 pour s'échapper). Tant que l'empoignade dure, la cible est entravée et a un désavantage aux tests de Force et aux jets de sauvegarde de Force, et l'enlaceur ne peut pas utiliser le même filament sur une autre cible.",
+    "Usage": ""
+   },
+   {
+    "Name": "Rembobinage",
+    "Content": "L'enlaceur attire chaque créature qu'il agrippe de 7,50 m au maximum en ligne droite vers lui.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Salamander": {
+  "Type": "Élémentaire de taille G, neutre mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "igné"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [
+   "froid"
+  ],
+  "DamageResistances": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Salamandre",
+  "Traits": [
+   {
+    "Name": "Corps brûlant",
+    "Content": "Une créature qui touche la salamandre, ou qui la touche avec une attaque au corps à corps en se trouvant à 1,50 m ou moins d'elle, subit 7 (2d6) dégâts de feu.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes brûlantes",
+    "Content": "Toute arme de corps à corps en métal maniée par la salamandre inflige 3 (1d6) dégâts de feu supplémentaires lorsqu'elle touche (inclus dans l'attaque).",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "La salamandre effectue deux attaques : une avec sa lance et une avec sa queue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Lance",
+    "Content": "Attaque d'arme au corps à corps ou à distance : +7 au toucher, allonge 1,50 m ou portée 6/18 m, une cible. Touché : 11 (2d6 + 4) dégâts perforants, ou 13 (2d8 + 4) dégâts perforants si elle est utilisée à deux mains pour une attaque au corps à corps, plus 3 (1d6) dégâts de feu.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 3 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants plus 7 (2d6) dégâts de feu, et la cible est agrippée (DD 14 pour s'échapper). Tant que l'empoignade dure, la cible est entravée, la salamandre peut toucher automatiquement la cible avec sa queue et ne peut pas effectuer d'attaques de queue contre d'autres cibles.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Shambling Mound": {
+  "Type": "Plante de taille G, sans alignement",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "nage 6 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m (aveugle au-delà)"
+  ],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Discrétion",
+    "Modifier": 2
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu"
+  ],
+  "DamageImmunities": [
+   "foudre"
+  ],
+  "ConditionImmunities": [
+   "aveuglé",
+   "assourdi",
+   "épuisement"
+  ],
+  "Name": "Tertre errant",
+  "Traits": [
+   {
+    "Name": "Absorption de la foudre",
+    "Content": "Chaque fois que le tertre errant est soumis à des dégâts de foudre, il ne subit aucun dégât et récupère un nombre de points de vie égal aux dégâts de foudre infligés.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le tertre errant effectue deux attaques de coup. Si les deux attaques touchent une cible de taille M ou inférieure, la cible est agrippée (DD 14 pour s'échapper), et le tertre utilise Engloutissement contre elle.",
+    "Usage": ""
+   },
+   {
+    "Name": "Coup",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Engloutissement",
+    "Content": "Le tertre errant engloutit une créature de taille M ou inférieure qu'il agrippe. La cible engloutie est aveuglée, entravée et incapable de respirer, et elle doit réussir un jet de sauvegarde de Constitution DD 14 au début de chacun des tours du tertre, sinon elle subit 13 (2d8 + 4) dégâts contondants. Si le tertre se déplace, la cible engloutie se déplace avec lui. Le tertre ne peut engloutir qu'une seule créature à la fois.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Triceratops": {
+  "Type": "Bête de taille TG, sans alignement",
+  "AC": {
+   "Value": 13,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "15 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Tricératops",
+  "Traits": [
+   {
+    "Name": "Charge piétinante",
+    "Content": "Si le tricératops se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque de cornes pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 13, sinon elle tombe à terre. Si la cible est à terre, le tricératops peut effectuer contre elle une attaque de piétinement par une action bonus.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Cornes",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une cible. Touché : 24 (4d8 + 6) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Piétinement",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une créature à terre. Touché : 22 (3d10 + 6) dégâts contondants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Troll": {
+  "Type": "Géant de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 2
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Troll",
+  "Traits": [
+   {
+    "Name": "Odorat aiguisé",
+    "Content": "Le troll a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.",
+    "Usage": ""
+   },
+   {
+    "Name": "Régénération",
+    "Content": "Le troll récupère 10 points de vie au début de son tour. S'il subit des dégâts d'acide ou de feu, ce trait ne fonctionne pas au début de son prochain tour. Le troll ne meurt que s'il commence son tour avec 0 point de vie et ne se régénère pas.",
+    "Usage": ""
+   },
+   {
+    "Name": "Variante : membres répugnants",
+    "Content": "Chaque fois que le troll subit au moins 15 dégâts tranchants en une fois, lancez un d20 pour déterminer ce qui lui arrive en plus :\n1-10 : rien d'autre ne se produit.\n11-14 : une jambe du troll est tranchée, s'il lui en reste.\n15-18 : un bras du troll est tranché, s'il lui en reste.\n19-20 : le troll est décapité, mais il ne meurt que s'il ne peut pas se régénérer. S'il meurt, la tête tranchée meurt aussi.\nSi le troll termine un repos court ou long sans avoir rattaché un membre ou sa tête, la partie repousse. La partie tranchée meurt alors. Jusque-là, une partie tranchée agit lors de l'initiative du troll et dispose de sa propre action et de son propre déplacement. Une partie tranchée a une CA de 13, 10 points de vie et le trait Régénération du troll.\nUne jambe tranchée ne peut pas attaquer et a une vitesse de 1,50 m.\nUn bras tranché a une vitesse de 1,50 m et peut effectuer une attaque de griffes lors de son tour, avec un désavantage au jet d'attaque, sauf si le troll peut voir le bras et sa cible. Chaque fois que le troll perd un bras, il perd une attaque de griffes.\nSi sa tête est tranchée, le troll perd son attaque de morsure et son corps est aveuglé, sauf si la tête peut le voir. La tête tranchée a une vitesse de 0 m et le trait Odorat aiguisé du troll. Elle peut effectuer une attaque de morsure, mais uniquement contre une cible dans son espace.\nLa vitesse du troll est réduite de moitié s'il lui manque une jambe. S'il perd ses deux jambes, il tombe à terre. S'il a ses deux bras, il peut ramper. Avec un seul bras, il peut encore ramper, mais sa vitesse est réduite de moitié. Sans bras ni jambes, sa vitesse est de 0 et il ne peut bénéficier d'aucun bonus de vitesse.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le troll effectue trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d6 + 4) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Unicorn": {
+  "Type": "Céleste de taille G, loyal bon",
+  "AC": {
+   "Value": 12,
+   "Notes": ""
+  },
+  "Speed": [
+   "15 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "céleste",
+   "elfique",
+   "sylvestre",
+   "télépathie 18 m"
+  ],
+  "Skills": [],
+  "Saves": [],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "charmé",
+   "paralysé",
+   "empoisonné"
+  ],
+  "Name": "Licorne",
+  "Traits": [
+   {
+    "Name": "Charge",
+    "Content": "Si la licorne se déplace d'au moins 6 m en ligne droite vers une cible puis la touche avec une attaque de corne pendant le même tour, la cible subit 9 (2d8) dégâts perforants supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 15, sinon elle tombe à terre.",
+    "Usage": ""
+   },
+   {
+    "Name": "Incantation innée",
+    "Content": "La caractéristique d'incantation innée de la licorne est le Charisme (DD de sauvegarde des sorts 14). La licorne peut lancer les sorts suivants de manière innée, sans composantes :\n\nÀ volonté : détection du mal et du bien, druidisme, passage sans trace\n1/jour chacun : apaisement des émotions, dissipation du mal et du bien, enchevêtrement",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance à la magie",
+    "Content": "La licorne a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes magiques",
+    "Content": "Les attaques d'arme de la licorne sont magiques.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "La licorne effectue deux attaques : une avec ses sabots et une avec sa corne.",
+    "Usage": ""
+   },
+   {
+    "Name": "Sabots",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Corne",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d8 + 4) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Toucher guérisseur (3/jour)",
+    "Content": "La licorne touche une autre créature avec sa corne. La cible récupère magiquement 11 (2d8 + 2) points de vie. De plus, le contact guérit toutes les maladies et neutralise tous les poisons qui affligent la cible.",
+    "Usage": ""
+   },
+   {
+    "Name": "Téléportation (1/jour)",
+    "Content": "La licorne se téléporte magiquement, avec jusqu'à trois créatures consentantes qu'elle peut voir à 1,50 m ou moins d'elle et tout l'équipement qu'elles portent ou transportent, vers un lieu qu'elle connaît bien, situé à 1,5 km au maximum.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": [
+   {
+    "Name": "Sabots",
+    "Content": "La licorne effectue une attaque avec ses sabots.",
+    "Usage": ""
+   },
+   {
+    "Name": "Bouclier chatoyant (coûte 2 actions)",
+    "Content": "La licorne crée un champ magique chatoyant autour d'elle-même ou d'une autre créature qu'elle peut voir à 18 m ou moins d'elle. La cible bénéficie d'un bonus de +2 à la CA jusqu'à la fin du prochain tour de la licorne.",
+    "Usage": ""
+   },
+   {
+    "Name": "Autoguérison (coûte 3 actions)",
+    "Content": "La licorne récupère magiquement 11 (2d8 + 2) points de vie.",
+    "Usage": ""
+   }
+  ]
+ },
  "Aboleth": {
   "Type": "Aberration de taille G, loyal mauvais",
   "AC": {
@@ -11476,45 +12836,6 @@
    "froid"
   ],
   "ConditionImmunities": []
- },
- "Air Elemental": {
-  "Type": "Élémentaire de taille G, neutre",
-  "AC": {
-   "Value": 15,
-   "Notes": ""
-  },
-  "Speed": [
-   "vol 27 m (vol stationnaire)"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "aérien"
-  ],
-  "Skills": [],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "foudre",
-   "tonnerre",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques"
-  ],
-  "DamageImmunities": [
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "épuisement",
-   "agrippé",
-   "paralysé",
-   "pétrifié",
-   "empoisonné",
-   "à terre",
-   "entravé",
-   "inconscient"
-  ]
  },
  "Ancient Black Dragon": {
   "Type": "Dragon de taille Gig, chaotique mauvais",
@@ -12305,69 +13626,6 @@
    "empoisonné"
   ]
  },
- "Barbed Devil": {
-  "Type": "Fiélon (diable) de taille M, loyal mauvais",
-  "AC": {
-   "Value": 15,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "infernal",
-   "télépathie 36 m"
-  ],
-  "Skills": [
-   {
-    "Name": "Tromperie",
-    "Modifier": 5
-   },
-   {
-    "Name": "Perspicacité",
-    "Modifier": 5
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 8
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "For",
-    "Modifier": 6
-   },
-   {
-    "Name": "Con",
-    "Modifier": 7
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 5
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 5
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "froid",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques et non argentées"
-  ],
-  "DamageImmunities": [
-   "feu",
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "empoisonné"
-  ]
- },
  "Behir": {
   "Type": "Créature monstrueuse de taille TG, neutre mauvais",
   "AC": {
@@ -12457,33 +13715,6 @@
   "ConditionImmunities": [
    "empoisonné"
   ]
- },
- "Bulette": {
-  "Type": "Créature monstrueuse de taille G, sans alignement",
-  "AC": {
-   "Value": 17,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "creusement 12 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m",
-   "perception des vibrations 18 m"
-  ],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 6
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
  },
  "Chain Devil": {
   "Type": "Fiélon (diable) de taille M, loyal mauvais",
@@ -12829,44 +14060,6 @@
   "DamageImmunities": [],
   "ConditionImmunities": []
  },
- "Earth Elemental": {
-  "Type": "Élémentaire de taille G, neutre",
-  "AC": {
-   "Value": 17,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m",
-   "creusement 9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m",
-   "perception des vibrations 18 m"
-  ],
-  "Languages": [
-   "terreux"
-  ],
-  "Skills": [],
-  "Saves": [],
-  "DamageVulnerabilities": [
-   "tonnerre"
-  ],
-  "DamageResistances": [
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques"
-  ],
-  "DamageImmunities": [
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "épuisement",
-   "paralysé",
-   "pétrifié",
-   "empoisonné",
-   "inconscient"
-  ]
- },
  "Efreeti": {
   "Type": "Élémentaire de taille G, loyal mauvais",
   "AC": {
@@ -12956,44 +14149,6 @@
    "empoisonné"
   ]
  },
- "Fire Elemental": {
-  "Type": "Élémentaire de taille G, neutre",
-  "AC": {
-   "Value": 13,
-   "Notes": ""
-  },
-  "Speed": [
-   "15 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "igné"
-  ],
-  "Skills": [],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques"
-  ],
-  "DamageImmunities": [
-   "feu",
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "épuisement",
-   "agrippé",
-   "paralysé",
-   "pétrifié",
-   "empoisonné",
-   "à terre",
-   "entravé",
-   "inconscient"
-  ]
- },
  "Fire Giant": {
   "Type": "Géant de taille TG, loyal mauvais",
   "AC": {
@@ -13037,41 +14192,6 @@
    "feu"
   ],
   "ConditionImmunities": []
- },
- "Flesh Golem": {
-  "Type": "Créature artificielle de taille M, neutre",
-  "AC": {
-   "Value": 9,
-   "Notes": ""
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "comprend les langues de son créateur mais ne peut pas parler"
-  ],
-  "Skills": [],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "foudre",
-   "poison",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques et non en adamantium"
-  ],
-  "ConditionImmunities": [
-   "charmé",
-   "épuisement",
-   "effrayé",
-   "paralysé",
-   "pétrifié",
-   "empoisonné"
-  ]
  },
  "Frost Giant": {
   "Type": "Géant de taille TG, neutre mauvais",
@@ -13145,55 +14265,6 @@
   "DamageImmunities": [],
   "ConditionImmunities": []
  },
- "Giant Crocodile": {
-  "Type": "Bête de taille TG, sans alignement",
-  "AC": {
-   "Value": 14,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m",
-   "nage 15 m"
-  ],
-  "Senses": [],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Discrétion",
-    "Modifier": 5
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
- "Giant Shark": {
-  "Type": "Bête de taille TG, sans alignement",
-  "AC": {
-   "Value": 13,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "nage 15 m"
-  ],
-  "Senses": [
-   "vision aveugle 18 m"
-  ],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 3
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
  "Glabrezu": {
   "Type": "Fiélon (démon) de taille G, chaotique mauvais",
   "AC": {
@@ -13244,75 +14315,6 @@
   "ConditionImmunities": [
    "empoisonné"
   ]
- },
- "Gladiator": {
-  "Type": "Humanoïde (toute race) de taille M, tout alignement",
-  "AC": {
-   "Value": 16,
-   "Notes": "(cuir clouté, bouclier)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [],
-  "Languages": [
-   "une langue au choix (généralement le commun)"
-  ],
-  "Skills": [
-   {
-    "Name": "Athlétisme",
-    "Modifier": 10
-   },
-   {
-    "Name": "Intimidation",
-    "Modifier": 5
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "For",
-    "Modifier": 7
-   },
-   {
-    "Name": "Dex",
-    "Modifier": 5
-   },
-   {
-    "Name": "Con",
-    "Modifier": 6
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
- "Gorgon": {
-  "Type": "Créature monstrueuse de taille G, sans alignement",
-  "AC": {
-   "Value": 19,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 4
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "pétrifié"
-  ],
-  "ConditionImmunities": []
  },
  "Guardian Naga": {
   "Type": "Créature monstrueuse de taille G, loyal bon",
@@ -13413,50 +14415,6 @@
    "effrayé"
   ]
  },
- "Half-Red Dragon Veteran": {
-  "Type": "Humanoïde (humain) de taille M, tout alignement",
-  "AC": {
-   "Value": 18,
-   "Notes": "(harnois)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision aveugle 3 m",
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
-   {
-    "Name": "Athlétisme",
-    "Modifier": 5
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 2
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "For",
-    "Modifier": 5
-   },
-   {
-    "Name": "Con",
-    "Modifier": 4
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "feu"
-  ],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
  "Hezrou": {
   "Type": "Fiélon (démon) de taille G, chaotique mauvais",
   "AC": {
@@ -13503,31 +14461,6 @@
   "ConditionImmunities": [
    "empoisonné"
   ]
- },
- "Hill Giant": {
-  "Type": "Géant de taille TG, chaotique mauvais",
-  "AC": {
-   "Value": 13,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m"
-  ],
-  "Senses": [],
-  "Languages": [
-   "géant"
-  ],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 2
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
  },
  "Horned Devil": {
   "Type": "Fiélon (diable) de taille G, loyal mauvais",
@@ -14123,56 +15056,6 @@
    "empoisonné"
   ]
  },
- "Night Hag": {
-  "Type": "Fiélon de taille M, neutre mauvais",
-  "AC": {
-   "Value": 17,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "abyssal",
-   "commun",
-   "infernal",
-   "Primordial"
-  ],
-  "Skills": [
-   {
-    "Name": "Tromperie",
-    "Modifier": 7
-   },
-   {
-    "Name": "Perspicacité",
-    "Modifier": 6
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 6
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 6
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "froid",
-   "feu",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques et non argentées"
-  ],
-  "DamageImmunities": [],
-  "ConditionImmunities": [
-   "charmé"
-  ]
- },
  "Oni": {
   "Type": "Géant de taille G, loyal mauvais",
   "AC": {
@@ -14220,33 +15103,6 @@
    {
     "Name": "Cha",
     "Modifier": 5
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
- "Otyugh": {
-  "Type": "Aberration de taille G, neutre",
-  "AC": {
-   "Value": 14,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "Otyugh"
-  ],
-  "Skills": [],
-  "Saves": [
-   {
-    "Name": "Con",
-    "Modifier": 7
    }
   ],
   "DamageVulnerabilities": [],
@@ -14486,101 +15342,6 @@
   "DamageResistances": [],
   "DamageImmunities": [],
   "ConditionImmunities": []
- },
- "Roper": {
-  "Type": "Créature monstrueuse de taille G, neutre mauvais",
-  "AC": {
-   "Value": 20,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "3 m",
-   "escalade 3 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 6
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 5
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
- "Salamander": {
-  "Type": "Élémentaire de taille G, neutre mauvais",
-  "AC": {
-   "Value": 15,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "igné"
-  ],
-  "Skills": [],
-  "Saves": [],
-  "DamageVulnerabilities": [
-   "froid"
-  ],
-  "DamageResistances": [
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques"
-  ],
-  "DamageImmunities": [
-   "feu"
-  ],
-  "ConditionImmunities": []
- },
- "Shambling Mound": {
-  "Type": "Plante de taille G, sans alignement",
-  "AC": {
-   "Value": 15,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "6 m",
-   "nage 6 m"
-  ],
-  "Senses": [
-   "vision aveugle 18 m (aveugle au-delà)"
-  ],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Discrétion",
-    "Modifier": 2
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "froid",
-   "feu"
-  ],
-  "DamageImmunities": [
-   "foudre"
-  ],
-  "ConditionImmunities": [
-   "aveuglé",
-   "assourdi",
-   "épuisement"
-  ]
  },
  "Shield Guardian": {
   "Type": "Créature artificielle de taille G, sans alignement",
@@ -14925,51 +15686,6 @@
   "DamageImmunities": [],
   "ConditionImmunities": []
  },
- "Triceratops": {
-  "Type": "Bête de taille TG, sans alignement",
-  "AC": {
-   "Value": 13,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "15 m"
-  ],
-  "Senses": [],
-  "Languages": [],
-  "Skills": [],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
- "Troll": {
-  "Type": "Géant de taille G, chaotique mauvais",
-  "AC": {
-   "Value": 15,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "géant"
-  ],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 2
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
  "Tyrannosaurus Rex": {
   "Type": "Bête de taille TG, sans alignement",
   "AC": {
@@ -14992,37 +15708,6 @@
   "DamageResistances": [],
   "DamageImmunities": [],
   "ConditionImmunities": []
- },
- "Unicorn": {
-  "Type": "Céleste de taille G, loyal bon",
-  "AC": {
-   "Value": 12,
-   "Notes": ""
-  },
-  "Speed": [
-   "15 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "céleste",
-   "elfique",
-   "sylvestre",
-   "télépathie 18 m"
-  ],
-  "Skills": [],
-  "Saves": [],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "charmé",
-   "paralysé",
-   "empoisonné"
-  ]
  },
  "Vampire": {
   "Type": "Mort-vivant (métamorphe) de taille M, loyal mauvais",
