@@ -62,5 +62,5 @@ Un texte resté en anglais n'a pas encore d'entrée : il suffit d'en ajouter une
   Les monstres et sorts OGL intégrés restent disponibles.
 - Le serveur écoute sur l'adresse choisie par le lanceur (variable `HOST`).
 - L'interface est traduite en français ; la bannière d'abonnement et le bouton Patreon sont masqués.
-- Monstres de FP 0 à 4 et sorts de niveau 0 à 4 traduits en français (voir `traductions/LISEZ-MOI.md`).
+- Les 317 monstres et 319 sorts des règles de base traduits en français (voir `traductions/LISEZ-MOI.md`).
 - Livre des monstres et Livre des sorts (consultation).

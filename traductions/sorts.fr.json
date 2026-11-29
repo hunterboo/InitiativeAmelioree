@@ -4145,6 +4145,7 @@
   "Description": "Vous et jusqu'à huit créatures consentantes à portée projetez vos corps astraux dans le plan astral (le sort échoue et l'incantation est perdue si vous êtes déjà sur ce plan). Le corps matériel que vous laissez derrière vous est inconscient et en état d'animation suspendue : il n'a besoin ni de nourriture ni d'air et ne vieillit pas.\n\nVotre corps astral ressemble en presque tout à votre forme mortelle et reprend vos statistiques de jeu et vos possessions. La principale différence est l'ajout d'un cordon argenté qui part d'entre vos omoplates et traîne derrière vous, devenant invisible au-delà de 30 centimètres. Ce cordon vous rattache à votre corps matériel. Tant qu'il reste intact, vous pouvez retrouver le chemin du retour. Si le cordon est tranché (ce qui ne peut arriver que lorsqu'un effet l'indique expressément), votre âme et votre corps sont séparés, ce qui vous tue instantanément.\n\nVotre forme astrale peut voyager librement dans le plan astral et franchir les portails qui y mènent vers n'importe quel autre plan. Si vous entrez dans un nouveau plan ou retournez sur celui où vous vous trouviez en lançant ce sort, votre corps et vos possessions sont transportés le long du cordon d'argent, ce qui vous permet de réintégrer votre corps en entrant dans le nouveau plan. Votre forme astrale est une incarnation distincte. Les dégâts et autres effets qui s'appliquent à elle n'ont aucun effet sur votre corps physique et ne persistent pas lorsque vous le réintégrez.\n\nLe sort prend fin pour vous et vos compagnons lorsque vous utilisez votre action pour y mettre fin. À la fin du sort, la créature affectée réintègre son corps physique et se réveille.\n\nLe sort peut aussi prendre fin prématurément pour vous ou l'un de vos compagnons. Une dissipation de la magie réussie contre un corps astral ou physique met fin au sort pour cette créature. Si le corps d'origine d'une créature ou sa forme astrale tombe à 0 point de vie, le sort prend fin pour cette créature. Si le sort prend fin alors que le cordon d'argent est intact, celui-ci ramène la forme astrale de la créature vers son corps, mettant fin à son état d'animation suspendue.\n\nSi vous êtes ramené prématurément dans votre corps, vos compagnons restent sous forme astrale et doivent trouver eux-mêmes le chemin de leur corps, généralement en tombant à 0 point de vie."
  },
  "Foresight": {
+  "Name": "Prémonition",
   "School": "Divination",
   "Classes": [
    "Barde",
@@ -4155,9 +4156,11 @@
   "CastingTime": "1 minute",
   "Range": "Contact",
   "Duration": "8 heures",
-  "Components": "V, S, M (a hummingbird feather)"
+  "Components": "V, S, M (une plume de colibri)",
+  "Description": "Vous touchez une créature consentante et lui conférez une capacité limitée à voir dans un futur immédiat. Pour la durée du sort, la cible ne peut pas être surprise et a un avantage aux jets d'attaque, aux tests de caractéristique et aux jets de sauvegarde. De plus, les autres créatures ont un désavantage aux jets d'attaque contre la cible pour la durée du sort.\n\nCe sort prend fin immédiatement si vous le lancez de nouveau avant la fin de sa durée."
  },
  "Gate": {
+  "Name": "Portail",
   "School": "Invocation",
   "Classes": [
    "Clerc",
@@ -4167,9 +4170,11 @@
   "CastingTime": "1 action",
   "Range": "18 mètres",
   "Duration": "Concentration, jusqu'à 1 minute",
-  "Components": "V, S, M (a diamond worth at least 5,000 gp)"
+  "Components": "V, S, M (un diamant d'une valeur minimale de 5 000 po)",
+  "Description": "Vous invoquez un portail qui relie un espace inoccupé que vous pouvez voir à portée à un lieu précis d'un autre plan d'existence. Le portail est une ouverture circulaire de 1,50 à 6 mètres de diamètre, au choix. Vous pouvez l'orienter dans la direction de votre choix. Le portail dure pour toute la durée du sort.\n\nLe portail a un avant et un arrière sur chaque plan où il apparaît. On ne peut le franchir qu'en passant par l'avant. Tout ce qui le fait est instantanément transporté sur l'autre plan, et apparaît dans l'espace inoccupé le plus proche du portail.\n\nLes divinités et autres souverains planaires peuvent empêcher les portails créés par ce sort de s'ouvrir en leur présence ou n'importe où dans leurs domaines.\n\nLorsque vous lancez ce sort, vous pouvez prononcer le nom d'une créature précise (un pseudonyme, un titre ou un surnom ne fonctionne pas). Si cette créature se trouve sur un autre plan que le vôtre, le portail s'ouvre à proximité immédiate de la créature nommée et l'attire à travers lui jusqu'à l'espace inoccupé le plus proche de votre côté du portail. Vous n'obtenez aucun pouvoir particulier sur la créature, qui est libre d'agir comme le MD le juge approprié. Elle peut partir, vous attaquer ou vous aider."
  },
  "Imprisonment": {
+  "Name": "Emprisonnement",
   "School": "Abjuration",
   "Classes": [
    "Occultiste",
@@ -4178,9 +4183,11 @@
   "CastingTime": "1 minute",
   "Range": "9 mètres",
   "Duration": "Jusqu'à dissipation",
-  "Components": "V, S, M (a vellum depiction or a carved statuette in the likeness of the target, and a special component that varies according to the version of the spell you choose, worth at least 500 gp per Hit Die of the target)"
+  "Components": "V, S, M (une représentation sur vélin ou une statuette sculptée à l'image de la cible, et une composante spéciale qui varie selon la version du sort choisie, d'une valeur minimale de 500 po par dé de vie de la cible)",
+  "Description": "Vous créez une entrave magique pour retenir une créature que vous pouvez voir à portée. La cible doit réussir un jet de sauvegarde de Sagesse, sinon elle est liée par le sort ; si elle réussit, elle est immunisée contre ce sort si vous le lancez de nouveau. Tant qu'elle est affectée par ce sort, la créature n'a besoin ni de respirer, ni de manger, ni de boire, et elle ne vieillit pas. Les sorts de divination ne peuvent ni localiser ni percevoir la cible.\n\nLorsque vous lancez le sort, vous choisissez l'une des formes d'emprisonnement suivantes.\n\nEnfouissement : la cible est enterrée loin sous terre dans une sphère de force magique juste assez grande pour la contenir. Rien ne peut traverser la sphère, et aucune créature ne peut s'y téléporter ou utiliser un voyage planaire pour y entrer ou en sortir.\n\nLa composante spéciale de cette version du sort est un petit orbe de mithral.\n\nEnchaînement : de lourdes chaînes, fermement ancrées dans le sol, maintiennent la cible en place. La cible est entravée jusqu'à la fin du sort, et elle ne peut ni se déplacer ni être déplacée par quelque moyen que ce soit jusque-là.\n\nLa composante spéciale de cette version du sort est une fine chaîne de métal précieux.\n\nPrison isolée : le sort transporte la cible dans un minuscule demi-plan protégé contre la téléportation et les voyages planaires. Le demi-plan peut être un labyrinthe, une cage, une tour ou toute autre structure ou zone fermée similaire de votre choix.\n\nLa composante spéciale de cette version du sort est une représentation miniature de la prison, faite de jade.\n\nConfinement minimus : la cible rétrécit jusqu'à une taille de 2,5 centimètres et est emprisonnée dans une pierre précieuse ou un objet similaire. La lumière traverse normalement la pierre (ce qui permet à la cible de voir à l'extérieur et aux autres créatures de voir à l'intérieur), mais rien d'autre ne peut la traverser, même par téléportation ou voyage planaire. La pierre ne peut être ni taillée ni brisée tant que le sort fait effet.\n\nLa composante spéciale de cette version du sort est une grosse pierre précieuse transparente, comme un corindon, un diamant ou un rubis.\n\nSommeil : la cible s'endort et ne peut pas être réveillée.\n\nLa composante spéciale de cette version du sort se compose d'herbes soporifiques rares.\n\nFin du sort : pendant l'incantation du sort, quelle qu'en soit la version, vous pouvez définir une condition qui mettra fin au sort et libérera la cible. La condition peut être aussi précise ou élaborée que vous le souhaitez, mais le MD doit convenir qu'elle est raisonnable et qu'elle a une chance de se réaliser. Les conditions peuvent reposer sur le nom, l'identité ou la divinité d'une créature, mais elles doivent sinon reposer sur des actes ou des qualités observables, et non sur des éléments intangibles comme le niveau, la classe ou les points de vie.\n\nUn sort de dissipation de la magie ne peut mettre fin au sort que s'il est lancé comme un sort de niveau 9, en ciblant la prison ou la composante spéciale utilisée pour la créer.\n\nUne même composante spéciale ne peut servir qu'à créer une seule prison à la fois. Si vous lancez de nouveau le sort avec la même composante, la cible de la première incantation est immédiatement libérée."
  },
  "Mass Heal": {
+  "Name": "Guérison de groupe",
   "School": "Évocation",
   "Classes": [
    "Clerc"
@@ -4188,9 +4195,11 @@
   "CastingTime": "1 action",
   "Range": "18 mètres",
   "Duration": "Instantanée",
-  "Components": "V, S"
+  "Components": "V, S",
+  "Description": "Un flot d'énergie curative s'écoule de vous vers les créatures blessées qui vous entourent. Vous rendez jusqu'à 700 points de vie, répartis comme vous le souhaitez entre un nombre quelconque de créatures que vous pouvez voir à portée. Les créatures soignées par ce sort sont aussi guéries de toutes les maladies et de tout effet qui les rend aveuglées ou assourdies. Ce sort n'a aucun effet sur les morts-vivants et les créatures artificielles."
  },
  "Meteor Swarm": {
+  "Name": "Nuée de météores",
   "School": "Évocation",
   "Classes": [
    "Ensorceleur",
@@ -4199,9 +4208,11 @@
   "CastingTime": "1 action",
   "Range": "1,5 kilomètre",
   "Duration": "Instantanée",
-  "Components": "V, S"
+  "Components": "V, S",
+  "Description": "Des orbes de feu flamboyants s'abattent au sol en quatre points différents que vous pouvez voir à portée. Chaque créature située dans une sphère de 12 mètres de rayon centrée sur chacun des points choisis doit effectuer un jet de sauvegarde de Dextérité. La sphère contourne les angles. Une créature subit 20d6 dégâts de feu et 20d6 dégâts contondants en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Une créature située dans la zone de plusieurs explosions n'est affectée qu'une seule fois.\n\nLe sort endommage les objets de la zone et embrase les objets inflammables qui ne sont ni portés ni transportés."
  },
  "Power Word Kill": {
+  "Name": "Mot de pouvoir mortel",
   "School": "Enchantement",
   "Classes": [
    "Barde",
@@ -4212,9 +4223,11 @@
   "CastingTime": "1 action",
   "Range": "18 mètres",
   "Duration": "Instantanée",
-  "Components": "V"
+  "Components": "V",
+  "Description": "Vous prononcez un mot de pouvoir capable de contraindre une créature que vous pouvez voir à portée à mourir instantanément. Si la créature choisie a 100 points de vie ou moins, elle meurt. Sinon, le sort n'a aucun effet."
  },
  "Prismatic Wall": {
+  "Name": "Mur prismatique",
   "School": "Abjuration",
   "Classes": [
    "Magicien"
@@ -4222,9 +4235,11 @@
   "CastingTime": "1 action",
   "Range": "18 mètres",
   "Duration": "10 minutes",
-  "Components": "V, S"
+  "Components": "V, S",
+  "Description": "Un plan de lumière chatoyant et multicolore forme un mur vertical opaque, de 27 mètres de long, 9 mètres de haut et 2,5 centimètres d'épaisseur au maximum, centré sur un point que vous pouvez voir à portée. Vous pouvez aussi donner au mur la forme d'une sphère de 9 mètres de diamètre au maximum, centrée sur un point de votre choix à portée.\n\nLe mur reste en place pour la durée du sort. Si vous placez le mur de manière à ce qu'il traverse un espace occupé par une créature, le sort échoue, et votre action et l'emplacement de sort sont perdus. Le mur émet une lumière vive jusqu'à 30 mètres et une lumière faible sur 30 mètres supplémentaires. Vous et les créatures que vous désignez en lançant le sort pouvez traverser le mur et rester à proximité sans dommage. Si une autre créature qui peut voir le mur s'en approche à 6 mètres ou moins, ou y commence son tour, elle doit réussir un jet de sauvegarde de Constitution, sinon elle est aveuglée pendant 1 minute.\n\nLe mur se compose de sept couches, chacune d'une couleur différente. Lorsqu'une créature tente de passer le bras à travers le mur ou de le traverser, elle le fait couche après couche, à travers toutes les couches du mur. En traversant chaque couche ou en y passant le bras, la créature doit effectuer un jet de sauvegarde de Dextérité, sinon elle est affectée par les propriétés de cette couche décrites ci-dessous.\n\nLe mur peut être détruit, lui aussi couche après couche, dans l'ordre du rouge au violet, par des moyens propres à chaque couche. Une fois détruite, une couche le reste pour la durée du sort. Un sceptre d'annulation détruit un mur prismatique, mais un champ antimagie n'a aucun effet sur lui.\n\nRouge : la créature subit 10d6 dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Tant que cette couche est en place, les attaques à distance non magiques ne peuvent pas traverser le mur. La couche peut être détruite en lui infligeant au moins 25 dégâts de froid.\n\nOrange : la créature subit 10d6 dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Tant que cette couche est en place, les attaques à distance magiques ne peuvent pas traverser le mur. La couche est détruite par un vent fort.\n\nJaune : la créature subit 10d6 dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Cette couche peut être détruite en lui infligeant au moins 60 dégâts de force.\n\nVert : la créature subit 10d6 dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Un sort de passe-muraille, ou un autre sort de niveau égal ou supérieur capable d'ouvrir un passage dans une surface solide, détruit cette couche.\n\nBleu : la créature subit 10d6 dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Cette couche peut être détruite en lui infligeant au moins 25 dégâts de feu.\n\nIndigo : en cas d'échec, la créature est entravée. Elle doit ensuite effectuer un jet de sauvegarde de Constitution à la fin de chacun de ses tours. Si elle réussit trois jets, le sort prend fin. Si elle en rate trois, elle est définitivement changée en pierre et soumise à l'état pétrifié. Les réussites et les échecs n'ont pas besoin d'être consécutifs : notez les deux jusqu'à ce que la créature en accumule trois du même type. Tant que cette couche est en place, on ne peut pas lancer de sorts à travers le mur. La couche est détruite par la lumière vive d'un sort de lumière du jour ou d'un sort similaire de niveau égal ou supérieur.\n\nViolet : en cas d'échec, la créature est aveuglée. Elle doit ensuite effectuer un jet de sauvegarde de Sagesse au début de votre prochain tour. Une réussite met fin à la cécité. En cas d'échec, la créature est transportée sur un autre plan choisi par le MD et n'est plus aveuglée. (En général, une créature qui se trouve sur un plan qui n'est pas son plan d'origine y est renvoyée, tandis que les autres créatures sont projetées dans le plan astral ou le plan éthéré.) Cette couche est détruite par un sort de dissipation de la magie ou un sort similaire de niveau égal ou supérieur capable de mettre fin aux sorts et aux effets magiques."
  },
  "Shapechange": {
+  "Name": "Changement de forme",
   "School": "Transmutation",
   "Classes": [
    "Druide",
@@ -4233,9 +4248,11 @@
   "CastingTime": "1 action",
   "Range": "Personnelle",
   "Duration": "Concentration, jusqu'à 1 heure",
-  "Components": "V, S, M (a jade circlet worth at least 1,500 gp, which you must place on your head before you cast the spell)"
+  "Components": "V, S, M (un diadème de jade d'une valeur minimale de 1 500 po, que vous devez placer sur votre tête avant de lancer le sort)",
+  "Description": "Vous prenez la forme d'une autre créature pour la durée du sort. La nouvelle forme peut être n'importe quelle créature dont la puissance est inférieure ou égale à votre niveau. Ce ne peut être ni une créature artificielle ni un mort-vivant, et vous devez avoir vu au moins une fois une créature de cette espèce. Vous vous transformez en un spécimen moyen de cette créature, sans niveau de classe ni trait Incantation.\n\nVos statistiques de jeu sont remplacées par celles de la créature choisie, mais vous conservez votre alignement et vos valeurs d'Intelligence, de Sagesse et de Charisme. Vous conservez aussi toutes vos maîtrises de compétences et de jets de sauvegarde, en plus de celles de la créature. Si la créature a la même maîtrise que vous et que le bonus indiqué dans ses statistiques est supérieur au vôtre, utilisez le bonus de la créature à la place du vôtre. Vous ne pouvez utiliser aucune action légendaire ni action d'antre de la nouvelle forme.\n\nVous prenez les points de vie et les dés de vie de la nouvelle forme. Lorsque vous reprenez votre forme normale, vous retrouvez le nombre de points de vie que vous aviez avant votre transformation. Si vous reprenez votre forme normale parce que vous êtes tombé à 0 point de vie, l'excédent de dégâts est reporté sur votre forme normale. Tant que cet excédent ne fait pas tomber votre forme normale à 0 point de vie, vous ne perdez pas connaissance.\n\nVous conservez le bénéfice des aptitudes de votre classe, de votre race ou d'une autre origine, et vous pouvez les utiliser à condition que votre nouvelle forme en soit physiquement capable. Vous ne pouvez pas utiliser vos sens particuliers (par exemple, la vision dans le noir), sauf si votre nouvelle forme les possède aussi. Vous ne pouvez parler que si la créature est normalement capable de parler.\n\nLorsque vous vous transformez, vous choisissez si votre équipement tombe au sol, se fond dans la nouvelle forme ou est porté par elle. L'équipement porté fonctionne normalement. Le MD détermine s'il est possible pour la nouvelle forme de porter une pièce d'équipement, selon la forme et la taille de la créature. Votre équipement ne change ni de forme ni de taille pour s'adapter à la nouvelle forme, et tout équipement que celle-ci ne peut pas porter doit tomber au sol ou se fondre dans votre nouvelle forme. L'équipement fondu n'a aucun effet dans cet état.\n\nPendant la durée du sort, vous pouvez utiliser votre action pour prendre une autre forme, en suivant les mêmes restrictions et règles que pour la forme d'origine, à une exception près : si votre nouvelle forme a plus de points de vie que l'actuelle, vos points de vie restent à leur valeur actuelle."
  },
  "Storm of Vengeance": {
+  "Name": "Tempête vengeresse",
   "School": "Invocation",
   "Classes": [
    "Druide"
@@ -4243,9 +4260,11 @@
   "CastingTime": "1 action",
   "Range": "Champ de vision",
   "Duration": "Concentration, jusqu'à 1 minute",
-  "Components": "V, S"
+  "Components": "V, S",
+  "Description": "Un nuage d'orage tourbillonnant se forme, centré sur un point que vous pouvez voir, et s'étend sur un rayon de 108 mètres. Des éclairs zèbrent la zone, le tonnerre gronde et des vents violents rugissent. Chaque créature qui se trouve sous le nuage (à 1 500 mètres au plus sous celui-ci) lorsqu'il apparaît doit effectuer un jet de sauvegarde de Constitution. En cas d'échec, elle subit 2d6 dégâts de tonnerre et est assourdie pendant 5 minutes.\n\nÀ chaque round où vous maintenez votre concentration sur ce sort, la tempête produit des effets supplémentaires lors de votre tour.\n\nRound 2 : une pluie acide tombe du nuage. Chaque créature et chaque objet sous le nuage subit 1d6 dégâts d'acide.\n\nRound 3 : vous faites tomber du nuage six éclairs, qui frappent six créatures ou objets de votre choix sous le nuage. Une même créature ou un même objet ne peut pas être frappé par plus d'un éclair. Une créature frappée doit effectuer un jet de sauvegarde de Dextérité. Elle subit 10d6 dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nRound 4 : des grêlons tombent du nuage. Chaque créature sous le nuage subit 2d6 dégâts contondants.\n\nRounds 5 à 10 : des rafales et une pluie verglaçante s'abattent sur la zone située sous le nuage. La zone devient un terrain difficile et une zone à visibilité nulle. Chaque créature qui s'y trouve subit 1d6 dégâts de froid. Les attaques d'arme à distance y sont impossibles. Le vent et la pluie comptent comme une distraction importante pour le maintien de la concentration sur les sorts. Enfin, des rafales de vent violent (de 30 à 80 kilomètres par heure) dispersent automatiquement le brouillard, la brume et les phénomènes similaires de la zone, qu'ils soient naturels ou magiques."
  },
  "Time Stop": {
+  "Name": "Arrêt du temps",
   "School": "Transmutation",
   "Classes": [
    "Ensorceleur",
@@ -4254,9 +4273,11 @@
   "CastingTime": "1 action",
   "Range": "Personnelle",
   "Duration": "Instantanée",
-  "Components": "V"
+  "Components": "V",
+  "Description": "Vous arrêtez brièvement l'écoulement du temps pour tout le monde sauf vous. Le temps ne s'écoule pas pour les autres créatures, tandis que vous jouez 1d4+1 tours d'affilée, pendant lesquels vous pouvez agir et vous déplacer normalement.\n\nCe sort prend fin si l'une des actions que vous utilisez pendant cette période, ou l'un des effets que vous créez pendant cette période, affecte une créature autre que vous ou un objet porté ou transporté par quelqu'un d'autre que vous. De plus, le sort prend fin si vous vous éloignez de plus de 300 mètres de l'endroit où vous l'avez lancé."
  },
  "True Polymorph": {
+  "Name": "Métamorphose suprême",
   "School": "Transmutation",
   "Classes": [
    "Barde",
@@ -4266,9 +4287,11 @@
   "CastingTime": "1 action",
   "Range": "9 mètres",
   "Duration": "Concentration, jusqu'à 1 heure",
-  "Components": "V, S, M (a drop of mercury, a dollop of gum arabic, and a wisp of smoke)"
+  "Components": "V, S, M (une goutte de mercure, une noix de gomme arabique et une volute de fumée)",
+  "Description": "Choisissez une créature ayant au moins 1 point de vie, ou un objet non magique, que vous pouvez voir à portée. Vous transformez la créature en une autre créature, la créature en objet, ou l'objet en créature (l'objet ne doit être ni porté ni transporté par une autre créature). La transformation dure pour toute la durée du sort, ou jusqu'à ce que la cible tombe à 0 point de vie ou meure. Si vous maintenez votre concentration sur ce sort pendant toute sa durée, la transformation devient permanente.\n\nLes métamorphes ne sont pas affectés par ce sort. Une créature non consentante peut effectuer un jet de sauvegarde de Sagesse ; en cas de réussite, elle n'est pas affectée par ce sort.\n\nCréature en créature : si vous transformez une créature en une autre espèce de créature, la nouvelle forme peut être n'importe quelle espèce de votre choix dont la puissance est inférieure ou égale à celle de la cible (ou à son niveau, si elle n'a pas de puissance). Les statistiques de jeu de la cible, y compris ses caractéristiques mentales, sont remplacées par celles de la nouvelle forme. Elle conserve son alignement et sa personnalité.\n\nLa cible prend les points de vie de sa nouvelle forme et, lorsqu'elle reprend sa forme normale, elle retrouve le nombre de points de vie qu'elle avait avant sa transformation. Si elle reprend sa forme normale parce qu'elle est tombée à 0 point de vie, l'excédent de dégâts est reporté sur sa forme normale. Tant que cet excédent ne fait pas tomber la forme normale de la créature à 0 point de vie, elle ne perd pas connaissance.\n\nLes actions que la créature peut effectuer sont limitées par la nature de sa nouvelle forme, et elle ne peut ni parler, ni lancer de sorts, ni effectuer toute autre action nécessitant des mains ou la parole, à moins que sa nouvelle forme n'en soit capable.\n\nL'équipement de la cible se fond dans sa nouvelle forme. La créature ne peut ni activer, ni utiliser, ni manier son équipement, ni en tirer le moindre bénéfice.\n\nObjet en créature : vous pouvez transformer un objet en n'importe quelle espèce de créature, à condition que sa taille ne dépasse pas celle de l'objet et que sa puissance soit de 9 ou moins. La créature est amicale envers vous et vos compagnons. Elle agit à chacun de vos tours. Vous décidez de l'action qu'elle effectue et de la manière dont elle se déplace. Le MD dispose des statistiques de la créature et résout toutes ses actions et tous ses déplacements.\n\nSi le sort devient permanent, vous ne contrôlez plus la créature. Elle peut rester amicale envers vous, selon la manière dont vous l'avez traitée.\n\nCréature en objet : si vous transformez une créature en objet, elle se transforme sous cette forme avec tout ce qu'elle porte et transporte. Les statistiques de la créature deviennent celles de l'objet, et la créature n'a aucun souvenir du temps passé sous cette forme lorsque le sort prend fin et qu'elle reprend sa forme normale."
  },
  "True Resurrection": {
+  "Name": "Résurrection suprême",
   "School": "Nécromancie",
   "Classes": [
    "Clerc",
@@ -4277,9 +4300,11 @@
   "CastingTime": "1 heure",
   "Range": "Contact",
   "Duration": "Instantanée",
-  "Components": "V, S, M (a sprinkle of holy water and diamonds worth at least 25,000 gp, which the spell consumes)"
+  "Components": "V, S, M (quelques gouttes d'eau bénite et des diamants d'une valeur minimale de 25 000 po, que le sort consume)",
+  "Description": "Vous touchez une créature morte depuis 200 ans au plus, et pour toute autre raison que la vieillesse. Si l'âme de la créature est libre et consentante, la créature revient à la vie avec tous ses points de vie.\n\nCe sort referme toutes les blessures, neutralise les poisons, guérit toutes les maladies et lève toutes les malédictions qui affectaient la créature au moment de sa mort. Le sort remplace les organes et les membres endommagés ou manquants.\n\nLe sort peut même fournir un nouveau corps si l'original n'existe plus ; vous devez alors prononcer le nom de la créature. Celle-ci apparaît ensuite dans un espace inoccupé de votre choix situé à 3 mètres ou moins de vous."
  },
  "Weird": {
+  "Name": "Ennemi subconscient",
   "School": "Illusion",
   "Classes": [
    "Magicien"
@@ -4287,9 +4312,11 @@
   "CastingTime": "1 action",
   "Range": "36 mètres",
   "Duration": "Concentration, jusqu'à 1 minute",
-  "Components": "V, S"
+  "Components": "V, S",
+  "Description": "En puisant dans les peurs les plus profondes d'un groupe de créatures, vous créez dans leur esprit des créatures illusoires visibles d'elles seules. Chaque créature située dans une sphère de 9 mètres de rayon centrée sur un point de votre choix à portée doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec, une créature est effrayée pour la durée du sort. L'illusion fait appel aux peurs les plus profondes de la créature et donne à ses pires cauchemars la forme d'une menace implacable. À la fin de chacun des tours de la créature effrayée, celle-ci doit réussir un jet de sauvegarde de Sagesse, sinon elle subit 4d10 dégâts psychiques. En cas de réussite, le sort prend fin pour cette créature."
  },
  "Wish": {
+  "Name": "Souhait",
   "School": "Invocation",
   "Classes": [
    "Ensorceleur",
@@ -4298,6 +4325,7 @@
   "CastingTime": "1 action",
   "Range": "Personnelle",
   "Duration": "Instantanée",
-  "Components": "V, S, M"
+  "Components": "V, S, M",
+  "Description": "Souhait est le sort le plus puissant qu'une créature mortelle puisse lancer. En parlant simplement à voix haute, vous pouvez modifier les fondements mêmes de la réalité selon vos désirs.\n\nL'utilisation de base de ce sort consiste à reproduire n'importe quel autre sort de niveau 8 ou inférieur. Vous n'avez pas besoin de remplir les conditions de ce sort, y compris les composantes coûteuses. Le sort prend simplement effet. Vous pouvez aussi créer l'un des effets suivants, au choix.\n\n• Vous créez un objet d'une valeur maximale de 25 000 po qui n'est pas un objet magique. L'objet ne peut pas dépasser 90 mètres dans aucune dimension, et il apparaît au sol dans un espace inoccupé que vous pouvez voir.\n\n• Vous permettez à un maximum de vingt créatures que vous pouvez voir de récupérer tous leurs points de vie, et vous mettez fin à tous les effets décrits dans le sort restauration supérieure qui les affectent.\n\n• Vous conférez à un maximum de dix créatures que vous pouvez voir la résistance à un type de dégâts de votre choix.\n\n• Vous conférez à un maximum de dix créatures que vous pouvez voir l'immunité contre un unique sort ou autre effet magique pendant 8 heures. Par exemple, vous pourriez vous immuniser, vous et tous vos compagnons, contre l'attaque d'absorption de vie d'une liche.\n\n• Vous annulez un unique événement récent en forçant à relancer n'importe quel jet effectué au cours du dernier round (y compris votre dernier tour). La réalité se remodèle pour s'adapter au nouveau résultat. Par exemple, un sort de souhait pourrait annuler la réussite d'un adversaire à un jet de sauvegarde, le coup critique d'un ennemi ou l'échec d'un allié à un jet de sauvegarde. Vous pouvez imposer que le nouveau jet soit effectué avec un avantage ou un désavantage, et vous pouvez choisir de garder le nouveau jet ou le jet d'origine.\n\nVous pourriez parvenir à quelque chose qui dépasse le cadre des exemples ci-dessus. Énoncez votre souhait au MD aussi précisément que possible. Le MD dispose d'une grande latitude pour décider de ce qui se produit dans ce cas : plus le souhait est ambitieux, plus il est probable que quelque chose tourne mal. Le sort peut simplement échouer, l'effet désiré peut n'être que partiellement obtenu, ou vous pouvez subir une conséquence imprévue en raison de la formulation du souhait. Par exemple, souhaiter la mort d'un ennemi pourrait vous projeter dans le futur, à une époque où cet ennemi n'est plus en vie, ce qui vous retire en pratique de la partie. De même, souhaiter un objet magique légendaire ou un artefact pourrait vous transporter instantanément en présence de son propriétaire actuel.\n\nL'épreuve que représente l'incantation de ce sort pour produire un autre effet que la reproduction d'un sort vous affaiblit. Après avoir subi cette épreuve, chaque fois que vous lancez un sort avant d'avoir terminé un repos long, vous subissez 1d10 dégâts nécrotiques par niveau de ce sort. Ces dégâts ne peuvent être ni réduits ni empêchés d'aucune manière. De plus, votre Force tombe à 3, si elle n'est pas déjà de 3 ou moins, pendant 2d4 jours. Pour chacun de ces jours passés à vous reposer sans faire autre chose qu'une activité légère, le temps de récupération restant diminue de 2 jours. Enfin, si vous subissez cette épreuve, il y a 33 % de chances que vous soyez incapable de lancer souhait à jamais."
  }
 }

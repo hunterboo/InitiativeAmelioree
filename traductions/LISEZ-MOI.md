@@ -4,14 +4,13 @@ Les fichiers anglais d'origine (`ogl_creatures.json`, `ogl_spells.json`) ne sont
 le serveur remplace chaque fiche par sa version française si elle existe :
 
 - `creatures.fr.json` : les 317 monstres traduits, indexés par nom anglais.
-- `sorts.fr.json` : sorts traduits, indexés par nom anglais. Les sorts pas encore traduits ont déjà
-  leurs champs courts en français (école, classes, temps d'incantation, portée, durée).
+- `sorts.fr.json` : les 319 sorts traduits, indexés par nom anglais.
 
 L'identifiant d'une fiche reste celui du nom anglais : les rencontres déjà enregistrées retrouvent leurs
 créatures. La recherche fonctionne avec le nom français comme avec le nom anglais.
 
-`lots/glossaire-sorts.md` liste les noms français des sorts de niveau 5+ déjà cités dans les fiches de
-monstres : les reprendre tels quels en traduisant ces sorts.
+`lots/glossaire-sorts.md` liste les noms français de sorts cités dans les fiches de monstres : un sort
+renommé doit l'être aussi dans ces fiches pour que les liens fonctionnent.
 
 ## Corriger une traduction
 

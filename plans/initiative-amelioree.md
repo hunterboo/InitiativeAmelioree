@@ -32,7 +32,7 @@ d'Improved Initiative, risque de compilation minimal).
 - [x] Monstres FP 0 à 4 : 205 fiches (lots contrôlés automatiquement).
 - [x] Monstres FP 5 et plus (112 fiches) : les 317 monstres sont traduits.
 - [x] Sorts de niveau 0 à 4 : 200 fiches (`traductions/sorts.fr.json`, lots contrôlés automatiquement).
-- [ ] Sorts de niveau 5 et plus (119 fiches).
+- [x] Sorts de niveau 5 et plus (119 fiches) : les 319 sorts sont traduits.
 - [x] Liens vers les sorts compatibles avec les noms accentués (`concatenatedStringRegex`).
 
 ## Étape 4 : livres de consultation
