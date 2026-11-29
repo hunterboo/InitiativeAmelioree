@@ -15,15 +15,20 @@
 | Eyebite | Mauvais œil |
 | Flame Strike | Colonne de flamme |
 | Geas | Quête |
+| Globe of Invulnerability | Globe d'invulnérabilité |
 | Heal | Guérison |
 | Legend Lore | Mythes et légendes |
+| Mind Blank | Esprit impénétrable |
 | Plane Shift | Changement de plan |
 | Power Word Stun | Mot de pouvoir étourdissant |
 | Raise Dead | Rappel à la vie |
 | Ray of Sickness | Rayon empoisonné |
 | Scrying | Scrutation |
 | Telekinesis | Télékinésie |
+| Teleport | Téléportation |
+| Time Stop | Arrêt du temps |
 | True Polymorph | Métamorphose suprême |
 | True Seeing | Vision suprême |
+| Wall of Force | Mur de force |
 | Wind Walk | Marche sur le vent |
 | Wish | Souhait |

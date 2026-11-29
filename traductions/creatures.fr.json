@@ -16013,6 +16013,925 @@
   "Reactions": [],
   "LegendaryActions": []
  },
+ "Roc": {
+  "Type": "Créature monstrueuse de taille Gig, sans alignement",
+  "AC": {
+   "Value": 15,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "vol 36 m"
+  ],
+  "Senses": [],
+  "Languages": [],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 4
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 4
+   },
+   {
+    "Name": "Con",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 4
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 3
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Roc",
+  "Traits": [
+   {
+    "Name": "Vue aiguisée",
+    "Content": "Le roc a l'avantage aux tests de Sagesse (Perception) basés sur la vue.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le roc effectue deux attaques : une avec son bec et une avec ses serres.",
+    "Usage": ""
+   },
+   {
+    "Name": "Bec",
+    "Content": "Attaque d'arme au corps à corps : +13 au toucher, allonge 3 m, une cible. Touché : 27 (4d8 + 9) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Serres",
+    "Content": "Attaque d'arme au corps à corps : +13 au toucher, allonge 1,50 m, une cible. Touché : 23 (4d6 + 9) dégâts tranchants, et la cible est agrippée (DD 19 pour s'échapper). Tant que l'empoignade dure, la cible est entravée, et le roc ne peut pas utiliser ses serres contre une autre cible.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Archmage": {
+  "Type": "Humanoïde (toute race) de taille M, tout alignement",
+  "AC": {
+   "Value": 12,
+   "Notes": "(15 avec armure de mage)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "six langues au choix"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 13
+   },
+   {
+    "Name": "Histoire",
+    "Modifier": 13
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Int",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "dégâts des sorts",
+   "contondant, perforant et tranchant d'armes non magiques (grâce à peau de pierre)"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Archimage",
+  "Traits": [
+   {
+    "Name": "Résistance à la magie",
+    "Content": "L'archimage a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Incantation",
+    "Content": "L'archimage est un lanceur de sorts de niveau 18. Sa caractéristique d'incantation est l'Intelligence (DD de sauvegarde des sorts 17, +9 au toucher pour les attaques de sort). L'archimage peut lancer déguisement et invisibilité à volonté, et il a préparé les sorts de magicien suivants :\n\n• Sorts mineurs (à volonté) : trait de feu, lumière, main de mage, prestidigitation, poigne électrique\n• Niveau 1 (4 emplacements) : détection de la magie, identification, armure de mage*, projectile magique\n• Niveau 2 (3 emplacements) : détection des pensées, image miroir, foulée brumeuse\n• Niveau 3 (3 emplacements) : contresort, vol, éclair\n• Niveau 4 (3 emplacements) : bannissement, bouclier de feu, peau de pierre*\n• Niveau 5 (3 emplacements) : cône de froid, scrutation, mur de force\n• Niveau 6 (1 emplacement) : globe d'invulnérabilité\n• Niveau 7 (1 emplacement) : téléportation\n• Niveau 8 (1 emplacement) : esprit impénétrable*\n• Niveau 9 (1 emplacement) : arrêt du temps\n* L'archimage lance ces sorts sur lui-même avant le combat.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Dague",
+    "Content": "Attaque d'arme au corps à corps ou à distance : +6 au toucher, allonge 1,50 m ou portée 6/18 m, une cible. Touché : 4 (1d4 + 2) dégâts perforants.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Bone Devil": {
+  "Type": "Fiélon (diable) de taille G, loyal mauvais",
+  "AC": {
+   "Value": 19,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "vol 12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 7
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 6
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Int",
+    "Modifier": 5
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ],
+  "Name": "Diable osseux",
+  "Traits": [
+   {
+    "Name": "Vision du diable",
+    "Content": "Les ténèbres magiques ne gênent pas la vision dans le noir du diable.",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance à la magie",
+    "Content": "Le diable a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le diable effectue trois attaques : deux avec ses griffes et une avec son dard.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 8 (1d8 + 4) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Dard",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 3 m, une cible. Touché : 13 (2d8 + 4) dégâts perforants plus 17 (5d6) dégâts de poison, et la cible doit réussir un jet de sauvegarde de Constitution DD 14, sinon elle est empoisonnée pendant 1 minute. La cible peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Erinyes": {
+  "Type": "Fiélon (diable) de taille M, loyal mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(harnois)"
+  },
+  "Speed": [
+   "9 m",
+   "vol 18 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "infernal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 7
+   },
+   {
+    "Name": "Con",
+    "Modifier": 8
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques et non argentées"
+  ],
+  "DamageImmunities": [
+   "feu",
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ],
+  "Name": "Érinye",
+  "Traits": [
+   {
+    "Name": "Armes infernales",
+    "Content": "Les attaques d'arme de l'érinye sont magiques et infligent 13 (3d8) dégâts de poison supplémentaires lorsqu'elles touchent (inclus dans les attaques).",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance à la magie",
+    "Content": "L'érinye a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "L'érinye effectue trois attaques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Épée longue",
+    "Content": "Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d8 + 4) dégâts tranchants, ou 9 (1d10 + 4) dégâts tranchants si elle est maniée à deux mains, plus 13 (3d8) dégâts de poison.",
+    "Usage": ""
+   },
+   {
+    "Name": "Arc long",
+    "Content": "Attaque d'arme à distance : +7 au toucher, portée 45/180 m, une cible. Touché : 7 (1d8 + 3) dégâts perforants plus 13 (3d8) dégâts de poison, et la cible doit réussir un jet de sauvegarde de Constitution DD 14, sinon elle est empoisonnée. Le poison dure jusqu'à ce qu'il soit neutralisé par le sort restauration partielle ou une magie similaire.",
+    "Usage": ""
+   },
+   {
+    "Name": "Variante : corde d'enchevêtrement",
+    "Content": "Certaines érinyes transportent une corde d'enchevêtrement (décrite dans le Guide du maître). Lorsqu'une telle érinye utilise Attaques multiples, elle peut utiliser la corde à la place de deux des attaques.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [
+   {
+    "Name": "Parade",
+    "Content": "L'érinye ajoute 4 à sa CA contre une attaque au corps à corps qui la toucherait. Pour cela, elle doit voir l'attaquant et manier une arme de corps à corps.",
+    "Usage": ""
+   }
+  ],
+  "LegendaryActions": []
+ },
+ "Adult Brass Dragon": {
+  "Type": "Dragon de taille TG, chaotique bon",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 12 m",
+   "vol 24 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Histoire",
+    "Modifier": 7
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 11
+   },
+   {
+    "Name": "Persuasion",
+    "Modifier": 8
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 8
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "feu"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Dragon d'airain adulte",
+  "Traits": [
+   {
+    "Name": "Résistance légendaire (3/jour)",
+    "Content": "Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 3 m, une cible. Touché : 17 (2d10 + 6) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d6 + 6) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 4,50 m, une cible. Touché : 15 (2d8 + 6) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Présence terrifiante",
+    "Content": "Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 16, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Armes de souffle (recharge 5-6)",
+    "Content": "Le dragon utilise l'une des armes de souffle suivantes.\nSouffle de feu. Le dragon exhale du feu sur une ligne de 18 m de long et 1,50 m de large. Chaque créature sur cette ligne doit effectuer un jet de sauvegarde de Dextérité DD 18 ; elle subit 45 (13d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\nSouffle soporifique. Le dragon exhale un gaz soporifique dans un cône de 18 m. Chaque créature dans cette zone doit réussir un jet de sauvegarde de Constitution DD 18, sinon elle tombe inconsciente pendant 10 minutes. Cet effet prend fin pour une créature si elle subit des dégâts ou si quelqu'un utilise une action pour la réveiller.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Adult White Dragon": {
+  "Type": "Dragon de taille TG, chaotique mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m",
+   "creusement 9 m",
+   "vol 24 m",
+   "nage 12 m"
+  ],
+  "Senses": [
+   "vision aveugle 18 m",
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "commun",
+   "draconique"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 11
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 5
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 5
+   },
+   {
+    "Name": "Con",
+    "Modifier": 11
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 6
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "froid"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Dragon blanc adulte",
+  "Traits": [
+   {
+    "Name": "Marche sur la glace",
+    "Content": "Le dragon peut se déplacer sur des surfaces glacées et les escalader sans avoir à effectuer de test de caractéristique. De plus, un terrain difficile composé de glace ou de neige ne lui coûte pas de déplacement supplémentaire.",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance légendaire (3/jour)",
+    "Content": "Si le dragon échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le dragon peut utiliser sa Présence terrifiante. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 3 m, une cible. Touché : 17 (2d10 + 6) dégâts perforants plus 4 (1d8) dégâts de froid.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d6 + 6) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Queue",
+    "Content": "Attaque d'arme au corps à corps : +11 au toucher, allonge 4,50 m, une cible. Touché : 15 (2d8 + 6) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Présence terrifiante",
+    "Content": "Chaque créature du choix du dragon située à 36 m ou moins de lui et consciente de sa présence doit réussir un jet de sauvegarde de Sagesse DD 14, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre la Présence terrifiante du dragon pendant les 24 heures suivantes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Souffle de froid (recharge 5-6)",
+    "Content": "Le dragon exhale un souffle glacial dans un cône de 18 m. Chaque créature dans cette zone doit effectuer un jet de sauvegarde de Constitution DD 19 ; elle subit 54 (12d8) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": [
+   {
+    "Name": "Détection",
+    "Content": "Le dragon effectue un test de Sagesse (Perception).",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque de queue",
+    "Content": "Le dragon effectue une attaque de queue.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque d'ailes (coûte 2 actions)",
+    "Content": "Le dragon bat des ailes. Chaque créature située à 3 m ou moins du dragon doit réussir un jet de sauvegarde de Dextérité DD 19, sinon elle subit 13 (2d6 + 6) dégâts contondants et tombe à terre. Le dragon peut ensuite voler sur une distance égale à la moitié de sa vitesse de vol.",
+    "Usage": ""
+   }
+  ]
+ },
+ "Nalfeshnee": {
+  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
+  "AC": {
+   "Value": 18,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "6 m",
+   "vol 9 m"
+  ],
+  "Senses": [
+   "vision véritable 36 m"
+  ],
+  "Languages": [
+   "abyssal",
+   "télépathie 36 m"
+  ],
+  "Skills": [],
+  "Saves": [
+   {
+    "Name": "Con",
+    "Modifier": 11
+   },
+   {
+    "Name": "Int",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 6
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 7
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid",
+   "feu",
+   "foudre",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [
+   "poison"
+  ],
+  "ConditionImmunities": [
+   "empoisonné"
+  ],
+  "Name": "Nalfeshnie",
+  "Traits": [
+   {
+    "Name": "Résistance à la magie",
+    "Content": "Le nalfeshnie a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le nalfeshnie utilise Nimbe d'horreur s'il le peut. Il effectue ensuite trois attaques : une avec sa morsure et deux avec ses griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure",
+    "Content": "Attaque d'arme au corps à corps : +10 au toucher, allonge 1,50 m, une cible. Touché : 32 (5d10 + 5) dégâts perforants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +10 au toucher, allonge 3 m, une cible. Touché : 15 (3d6 + 5) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Nimbe d'horreur (recharge 5-6)",
+    "Content": "Le nalfeshnie émet magiquement une lumière scintillante et multicolore. Chaque créature située à 4,50 m ou moins de lui et qui peut voir la lumière doit réussir un jet de sauvegarde de Sagesse DD 15, sinon elle est effrayée pendant 1 minute. Une créature peut répéter le jet de sauvegarde à la fin de chacun de ses tours, et mettre fin à l'effet en cas de réussite. Si une créature réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre le Nimbe d'horreur du nalfeshnie pendant les 24 heures suivantes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Téléportation",
+    "Content": "Le nalfeshnie se téléporte magiquement, avec l'équipement qu'il porte ou transporte, de 36 m au maximum vers un espace inoccupé qu'il peut voir.",
+    "Usage": ""
+   },
+   {
+    "Name": "Variante : convocation de démon (1/jour)",
+    "Content": "Le démon choisit ce qu'il convoque et tente une convocation magique.\nUn nalfeshnie a 50 % de chances de convoquer 1d4 vrocks, 1d3 hezrous, 1d2 glabrezus ou un nalfeshnie.\nUn démon convoqué apparaît dans un espace inoccupé situé à 18 m ou moins de celui qui l'a convoqué, agit comme son allié et ne peut pas convoquer d'autres démons. Il reste pendant 1 minute, jusqu'à ce que lui-même ou celui qui l'a convoqué meure, ou jusqu'à ce que ce dernier le congédie par une action.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Rakshasa": {
+  "Type": "Fiélon de taille M, loyal mauvais",
+  "AC": {
+   "Value": 16,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "12 m"
+  ],
+  "Senses": [
+   "vision dans le noir 18 m"
+  ],
+  "Languages": [
+   "commun",
+   "infernal"
+  ],
+  "Skills": [
+   {
+    "Name": "Tromperie",
+    "Modifier": 10
+   },
+   {
+    "Name": "Perspicacité",
+    "Modifier": 8
+   }
+  ],
+  "Saves": [],
+  "DamageVulnerabilities": [
+   "piercing from magic weapons wielded by good creatures"
+  ],
+  "DamageResistances": [],
+  "DamageImmunities": [
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Rakshasa",
+  "Traits": [
+   {
+    "Name": "Immunité limitée à la magie",
+    "Content": "Le rakshasa ne peut être ni affecté ni détecté par les sorts de niveau 6 ou inférieur, à moins qu'il ne le souhaite. Il a l'avantage aux jets de sauvegarde contre tous les autres sorts et effets magiques.",
+    "Usage": ""
+   },
+   {
+    "Name": "Incantation innée",
+    "Content": "La caractéristique d'incantation innée du rakshasa est le Charisme (DD de sauvegarde des sorts 18, +10 au toucher pour les attaques de sort). Le rakshasa peut lancer les sorts suivants de manière innée, sans composantes matérielles :\n\nÀ volonté : détection des pensées, déguisement, main de mage, illusion mineure\n3/jour chacun : charme-personne, détection de la magie, invisibilité, image majeure, suggestion\n1/jour chacun : domination de personne, vol, changement de plan, vision suprême",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le rakshasa effectue deux attaques de griffes.",
+    "Usage": ""
+   },
+   {
+    "Name": "Griffes",
+    "Content": "Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 9 (2d6 + 2) dégâts tranchants, et la cible est maudite s'il s'agit d'une créature. La malédiction magique fait effet chaque fois que la cible prend un repos court ou long, emplissant ses pensées d'images et de rêves horribles. La cible maudite ne tire aucun bénéfice d'un repos court ou long. La malédiction dure jusqu'à ce qu'elle soit levée par un sort de délivrance des malédictions ou une magie similaire.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Storm Giant": {
+  "Type": "Géant de taille TG, chaotique bon",
+  "AC": {
+   "Value": 16,
+   "Notes": "(armure d'écailles)"
+  },
+  "Speed": [
+   "15 m",
+   "nage 15 m"
+  ],
+  "Senses": [],
+  "Languages": [
+   "commun",
+   "géant"
+  ],
+  "Skills": [
+   {
+    "Name": "Arcanes",
+    "Modifier": 8
+   },
+   {
+    "Name": "Athlétisme",
+    "Modifier": 14
+   },
+   {
+    "Name": "Histoire",
+    "Modifier": 8
+   },
+   {
+    "Name": "Perception",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "For",
+    "Modifier": 14
+   },
+   {
+    "Name": "Con",
+    "Modifier": 10
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 9
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "froid"
+  ],
+  "DamageImmunities": [
+   "foudre",
+   "tonnerre"
+  ],
+  "ConditionImmunities": [],
+  "Name": "Géant des tempêtes",
+  "Traits": [
+   {
+    "Name": "Amphibie",
+    "Content": "Le géant peut respirer à l'air libre et sous l'eau.",
+    "Usage": ""
+   },
+   {
+    "Name": "Incantation innée",
+    "Content": "La caractéristique d'incantation innée du géant est le Charisme (DD de sauvegarde des sorts 17). Il peut lancer les sorts suivants de manière innée, sans composantes matérielles :\n\nÀ volonté : détection de la magie, feuille morte, lévitation, lumière\n3/jour chacun : contrôle du climat, respiration aquatique",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples",
+    "Content": "Le géant effectue deux attaques d'épée à deux mains.",
+    "Usage": ""
+   },
+   {
+    "Name": "Épée à deux mains",
+    "Content": "Attaque d'arme au corps à corps : +14 au toucher, allonge 3 m, une cible. Touché : 30 (6d6 + 9) dégâts tranchants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Rocher",
+    "Content": "Attaque d'arme à distance : +14 au toucher, portée 18/72 m, une cible. Touché : 35 (4d12 + 9) dégâts contondants.",
+    "Usage": ""
+   },
+   {
+    "Name": "Coup de foudre (recharge 5-6)",
+    "Content": "Le géant lance un éclair magique sur un point qu'il peut voir à 150 m ou moins de lui. Chaque créature située à 3 m ou moins de ce point doit effectuer un jet de sauvegarde de Dextérité DD 17 ; elle subit 54 (12d8) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": []
+ },
+ "Vampire": {
+  "Type": "Mort-vivant (métamorphe) de taille M, loyal mauvais",
+  "AC": {
+   "Value": 16,
+   "Notes": "(armure naturelle)"
+  },
+  "Speed": [
+   "9 m"
+  ],
+  "Senses": [
+   "vision dans le noir 36 m"
+  ],
+  "Languages": [
+   "les langues qu'il connaissait de son vivant"
+  ],
+  "Skills": [
+   {
+    "Name": "Perception",
+    "Modifier": 7
+   },
+   {
+    "Name": "Discrétion",
+    "Modifier": 9
+   }
+  ],
+  "Saves": [
+   {
+    "Name": "Dex",
+    "Modifier": 9
+   },
+   {
+    "Name": "Sag",
+    "Modifier": 7
+   },
+   {
+    "Name": "Cha",
+    "Modifier": 9
+   }
+  ],
+  "DamageVulnerabilities": [],
+  "DamageResistances": [
+   "nécrotique",
+   "contondant",
+   "perforant",
+   "et tranchant d'armes non magiques"
+  ],
+  "DamageImmunities": [],
+  "ConditionImmunities": [],
+  "Name": "Vampire",
+  "Traits": [
+   {
+    "Name": "Métamorphe",
+    "Content": "Si le vampire ne se trouve ni à la lumière du soleil ni dans une eau courante, il peut utiliser son action pour se métamorphoser en chauve-souris de taille TP ou en nuage de brume de taille M, ou pour reprendre sa véritable forme.\nSous forme de chauve-souris, le vampire ne peut pas parler, sa vitesse au sol est de 1,50 m et il a une vitesse de vol de 9 m. Ses statistiques, à l'exception de sa taille et de sa vitesse, ne changent pas. Ce qu'il porte se transforme avec lui, mais pas ce qu'il transporte. Il reprend sa véritable forme s'il meurt.\nSous forme de brume, le vampire ne peut effectuer aucune action, ni parler, ni manipuler d'objets. Il est sans poids, a une vitesse de vol de 6 m, peut faire du surplace et peut entrer dans l'espace d'une créature hostile et s'y arrêter. De plus, si l'air peut passer par un espace, la brume peut le faire sans se faufiler, mais elle ne peut pas traverser l'eau. Il a l'avantage aux jets de sauvegarde de Force, de Dextérité et de Constitution, et il est immunisé contre tous les dégâts non magiques, à l'exception de ceux que lui inflige la lumière du soleil.",
+    "Usage": ""
+   },
+   {
+    "Name": "Résistance légendaire (3/jour)",
+    "Content": "Si le vampire échoue à un jet de sauvegarde, il peut choisir de le réussir à la place.",
+    "Usage": ""
+   },
+   {
+    "Name": "Fuite brumeuse",
+    "Content": "Lorsqu'il tombe à 0 point de vie en dehors de son lieu de repos, le vampire se transforme en nuage de brume (comme pour le trait Métamorphe) au lieu de tomber inconscient, à condition de ne se trouver ni à la lumière du soleil ni dans une eau courante. S'il ne peut pas se transformer, il est détruit.\nTant qu'il a 0 point de vie sous forme de brume, il ne peut pas reprendre sa forme de vampire, et il doit atteindre son lieu de repos dans les 2 heures, sous peine d'être détruit. Une fois dans son lieu de repos, il reprend sa forme de vampire. Il est alors paralysé jusqu'à ce qu'il récupère au moins 1 point de vie. Après avoir passé 1 heure dans son lieu de repos avec 0 point de vie, il récupère 1 point de vie.",
+    "Usage": ""
+   },
+   {
+    "Name": "Régénération",
+    "Content": "Le vampire récupère 20 points de vie au début de son tour s'il a au moins 1 point de vie et ne se trouve ni à la lumière du soleil ni dans une eau courante. S'il subit des dégâts radiants ou des dégâts infligés par de l'eau bénite, ce trait ne fonctionne pas au début de son prochain tour.",
+    "Usage": ""
+   },
+   {
+    "Name": "Pattes d'araignée",
+    "Content": "Le vampire peut escalader des surfaces difficiles, y compris la tête en bas au plafond, sans avoir à effectuer de test de caractéristique.",
+    "Usage": ""
+   },
+   {
+    "Name": "Faiblesses du vampire",
+    "Content": "Le vampire a les défauts suivants :\nInterdiction. Le vampire ne peut pas entrer dans une demeure sans y avoir été invité par l'un de ses occupants.\nVulnérabilité à l'eau courante. Le vampire subit 20 dégâts d'acide s'il termine son tour dans une eau courante.\nPieu dans le cœur. Si une arme perforante en bois est plantée dans le cœur du vampire alors qu'il est neutralisé dans son lieu de repos, il est paralysé jusqu'à ce que le pieu soit retiré.\nHypersensibilité au soleil. Le vampire subit 20 dégâts radiants lorsqu'il commence son tour à la lumière du soleil. Tant qu'il est à la lumière du soleil, il a un désavantage aux jets d'attaque et aux tests de caractéristique.",
+    "Usage": ""
+   }
+  ],
+  "Actions": [
+   {
+    "Name": "Attaques multiples (forme de vampire uniquement)",
+    "Content": "Le vampire effectue deux attaques, dont une seule peut être une attaque de morsure.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque à mains nues (forme de vampire uniquement)",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une créature. Touché : 8 (1d8 + 4) dégâts contondants. Au lieu d'infliger des dégâts, le vampire peut agripper la cible (DD 18 pour s'échapper).",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure (forme de chauve-souris ou de vampire uniquement)",
+    "Content": "Attaque d'arme au corps à corps : +9 au toucher, allonge 1,50 m, une créature consentante, ou une créature agrippée par le vampire, neutralisée ou entravée. Touché : 7 (1d6 + 4) dégâts perforants plus 10 (3d6) dégâts nécrotiques. Le maximum de points de vie de la cible est réduit d'un montant égal aux dégâts nécrotiques subis, et le vampire récupère un nombre de points de vie égal à ce montant. La réduction dure jusqu'à ce que la cible termine un repos long. La cible meurt si cet effet réduit son maximum de points de vie à 0. Un humanoïde tué de cette manière puis enterré se relève la nuit suivante sous la forme d'un rejeton vampirique contrôlé par le vampire.",
+    "Usage": ""
+   },
+   {
+    "Name": "Charme",
+    "Content": "Le vampire cible un humanoïde qu'il peut voir à 9 m ou moins de lui. Si la cible peut voir le vampire, elle doit réussir un jet de sauvegarde de Sagesse DD 17 contre cette magie, sinon elle est charmée par le vampire. La cible charmée considère le vampire comme un ami de confiance qu'il faut écouter et protéger. Bien qu'elle ne soit pas sous le contrôle du vampire, elle accueille ses demandes et ses actes de la manière la plus favorable possible, et elle est une cible consentante pour l'attaque de morsure du vampire.\nChaque fois que le vampire ou ses compagnons font du mal à la cible, celle-ci peut répéter le jet de sauvegarde, et mettre fin à l'effet en cas de réussite. Sinon, l'effet dure 24 heures, ou jusqu'à ce que le vampire soit détruit, qu'il se trouve sur un autre plan d'existence que la cible, ou qu'il utilise une action bonus pour mettre fin à l'effet.",
+    "Usage": ""
+   },
+   {
+    "Name": "Enfants de la nuit (1/jour)",
+    "Content": "Le vampire appelle magiquement 2d4 nuées de chauves-souris ou de rats, à condition que le soleil ne soit pas levé. En extérieur, le vampire peut appeler 3d6 loups à la place. Les créatures appelées arrivent au bout de 1d4 rounds, agissent comme des alliés du vampire et obéissent à ses ordres verbaux. Les bêtes restent pendant 1 heure, jusqu'à ce que le vampire meure, ou jusqu'à ce qu'il les congédie par une action bonus.",
+    "Usage": ""
+   }
+  ],
+  "Reactions": [],
+  "LegendaryActions": [
+   {
+    "Name": "Déplacement",
+    "Content": "Le vampire se déplace d'une distance égale à sa vitesse sans provoquer d'attaques d'opportunité.",
+    "Usage": ""
+   },
+   {
+    "Name": "Attaque à mains nues",
+    "Content": "Le vampire effectue une attaque à mains nues.",
+    "Usage": ""
+   },
+   {
+    "Name": "Morsure (coûte 2 actions)",
+    "Content": "Le vampire effectue une attaque de morsure.",
+    "Usage": ""
+   }
+  ]
+ },
  "Adult Black Dragon": {
   "Type": "Dragon de taille TG, chaotique mauvais",
   "AC": {
@@ -16118,68 +17037,6 @@
   "DamageResistances": [],
   "DamageImmunities": [
    "foudre"
-  ],
-  "ConditionImmunities": []
- },
- "Adult Brass Dragon": {
-  "Type": "Dragon de taille TG, chaotique bon",
-  "AC": {
-   "Value": 18,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "creusement 12 m",
-   "vol 24 m"
-  ],
-  "Senses": [
-   "vision aveugle 18 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
-   {
-    "Name": "Histoire",
-    "Modifier": 7
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 11
-   },
-   {
-    "Name": "Persuasion",
-    "Modifier": 8
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 5
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 5
-   },
-   {
-    "Name": "Con",
-    "Modifier": 10
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 6
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 8
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "feu"
   ],
   "ConditionImmunities": []
  },
@@ -16535,61 +17392,6 @@
    {
     "Name": "Cha",
     "Modifier": 10
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "froid"
-  ],
-  "ConditionImmunities": []
- },
- "Adult White Dragon": {
-  "Type": "Dragon de taille TG, chaotique mauvais",
-  "AC": {
-   "Value": 18,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "creusement 9 m",
-   "vol 24 m",
-   "nage 12 m"
-  ],
-  "Senses": [
-   "vision aveugle 18 m",
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "commun",
-   "draconique"
-  ],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 11
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 5
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 5
-   },
-   {
-    "Name": "Con",
-    "Modifier": 11
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 6
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 6
    }
   ],
   "DamageVulnerabilities": [],
@@ -17247,47 +18049,6 @@
    "effrayé"
   ]
  },
- "Archmage": {
-  "Type": "Humanoïde (toute race) de taille M, tout alignement",
-  "AC": {
-   "Value": 12,
-   "Notes": "(15 avec armure de mage)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [],
-  "Languages": [
-   "six langues au choix"
-  ],
-  "Skills": [
-   {
-    "Name": "Arcanes",
-    "Modifier": 13
-   },
-   {
-    "Name": "Histoire",
-    "Modifier": 13
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Int",
-    "Modifier": 9
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 6
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "dégâts des sorts",
-   "contondant, perforant et tranchant d'armes non magiques (grâce à peau de pierre)"
-  ],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
  "Balor": {
   "Type": "Fiélon (démon) de taille TG, chaotique mauvais",
   "AC": {
@@ -17340,62 +18101,6 @@
    "empoisonné"
   ]
  },
- "Bone Devil": {
-  "Type": "Fiélon (diable) de taille G, loyal mauvais",
-  "AC": {
-   "Value": 19,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m",
-   "vol 12 m"
-  ],
-  "Senses": [
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "infernal",
-   "télépathie 36 m"
-  ],
-  "Skills": [
-   {
-    "Name": "Tromperie",
-    "Modifier": 7
-   },
-   {
-    "Name": "Perspicacité",
-    "Modifier": 6
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Int",
-    "Modifier": 5
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 6
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 7
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "froid",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques et non argentées"
-  ],
-  "DamageImmunities": [
-   "feu",
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "empoisonné"
-  ]
- },
  "Dragon Turtle": {
   "Type": "Dragon de taille Gig, neutre",
   "AC": {
@@ -17434,57 +18139,6 @@
   ],
   "DamageImmunities": [],
   "ConditionImmunities": []
- },
- "Erinyes": {
-  "Type": "Fiélon (diable) de taille M, loyal mauvais",
-  "AC": {
-   "Value": 18,
-   "Notes": "(harnois)"
-  },
-  "Speed": [
-   "9 m",
-   "vol 18 m"
-  ],
-  "Senses": [
-   "vision véritable 36 m"
-  ],
-  "Languages": [
-   "infernal",
-   "télépathie 36 m"
-  ],
-  "Skills": [],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 7
-   },
-   {
-    "Name": "Con",
-    "Modifier": 8
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 6
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 8
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "froid",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques et non argentées"
-  ],
-  "DamageImmunities": [
-   "feu",
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "empoisonné"
-  ]
  },
  "Ice Devil": {
   "Type": "Fiélon (diable) de taille G, loyal mauvais",
@@ -17808,58 +18462,6 @@
    "empoisonné"
   ]
  },
- "Nalfeshnee": {
-  "Type": "Fiélon (démon) de taille G, chaotique mauvais",
-  "AC": {
-   "Value": 18,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "6 m",
-   "vol 9 m"
-  ],
-  "Senses": [
-   "vision véritable 36 m"
-  ],
-  "Languages": [
-   "abyssal",
-   "télépathie 36 m"
-  ],
-  "Skills": [],
-  "Saves": [
-   {
-    "Name": "Con",
-    "Modifier": 11
-   },
-   {
-    "Name": "Int",
-    "Modifier": 9
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 6
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 7
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "froid",
-   "feu",
-   "foudre",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques"
-  ],
-  "DamageImmunities": [
-   "poison"
-  ],
-  "ConditionImmunities": [
-   "empoisonné"
-  ]
- },
  "Pit Fiend": {
   "Type": "Fiélon (diable) de taille G, loyal mauvais",
   "AC": {
@@ -17989,85 +18591,6 @@
   "DamageImmunities": [],
   "ConditionImmunities": []
  },
- "Rakshasa": {
-  "Type": "Fiélon de taille M, loyal mauvais",
-  "AC": {
-   "Value": 16,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "12 m"
-  ],
-  "Senses": [
-   "vision dans le noir 18 m"
-  ],
-  "Languages": [
-   "commun",
-   "infernal"
-  ],
-  "Skills": [
-   {
-    "Name": "Tromperie",
-    "Modifier": 10
-   },
-   {
-    "Name": "Perspicacité",
-    "Modifier": 8
-   }
-  ],
-  "Saves": [],
-  "DamageVulnerabilities": [
-   "piercing from magic weapons wielded by good creatures"
-  ],
-  "DamageResistances": [],
-  "DamageImmunities": [
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques"
-  ],
-  "ConditionImmunities": []
- },
- "Roc": {
-  "Type": "Créature monstrueuse de taille Gig, sans alignement",
-  "AC": {
-   "Value": 15,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "6 m",
-   "vol 36 m"
-  ],
-  "Senses": [],
-  "Languages": [],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 4
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 4
-   },
-   {
-    "Name": "Con",
-    "Modifier": 9
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 4
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 3
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
- },
  "Solar": {
   "Type": "Céleste de taille G, loyal bon",
   "AC": {
@@ -18123,67 +18646,6 @@
    "empoisonné"
   ]
  },
- "Storm Giant": {
-  "Type": "Géant de taille TG, chaotique bon",
-  "AC": {
-   "Value": 16,
-   "Notes": "(armure d'écailles)"
-  },
-  "Speed": [
-   "15 m",
-   "nage 15 m"
-  ],
-  "Senses": [],
-  "Languages": [
-   "commun",
-   "géant"
-  ],
-  "Skills": [
-   {
-    "Name": "Arcanes",
-    "Modifier": 8
-   },
-   {
-    "Name": "Athlétisme",
-    "Modifier": 14
-   },
-   {
-    "Name": "Histoire",
-    "Modifier": 8
-   },
-   {
-    "Name": "Perception",
-    "Modifier": 9
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "For",
-    "Modifier": 14
-   },
-   {
-    "Name": "Con",
-    "Modifier": 10
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 9
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 9
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "froid"
-  ],
-  "DamageImmunities": [
-   "foudre",
-   "tonnerre"
-  ],
-  "ConditionImmunities": []
- },
  "Tarrasque": {
   "Type": "Créature monstrueuse (titan) de taille Gig, sans alignement",
   "AC": {
@@ -18227,54 +18689,5 @@
    "paralysé",
    "empoisonné"
   ]
- },
- "Vampire": {
-  "Type": "Mort-vivant (métamorphe) de taille M, loyal mauvais",
-  "AC": {
-   "Value": 16,
-   "Notes": "(armure naturelle)"
-  },
-  "Speed": [
-   "9 m"
-  ],
-  "Senses": [
-   "vision dans le noir 36 m"
-  ],
-  "Languages": [
-   "les langues qu'il connaissait de son vivant"
-  ],
-  "Skills": [
-   {
-    "Name": "Perception",
-    "Modifier": 7
-   },
-   {
-    "Name": "Discrétion",
-    "Modifier": 9
-   }
-  ],
-  "Saves": [
-   {
-    "Name": "Dex",
-    "Modifier": 9
-   },
-   {
-    "Name": "Sag",
-    "Modifier": 7
-   },
-   {
-    "Name": "Cha",
-    "Modifier": 9
-   }
-  ],
-  "DamageVulnerabilities": [],
-  "DamageResistances": [
-   "nécrotique",
-   "contondant",
-   "perforant",
-   "et tranchant d'armes non magiques"
-  ],
-  "DamageImmunities": [],
-  "ConditionImmunities": []
  }
 }
