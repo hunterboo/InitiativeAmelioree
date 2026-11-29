@@ -1,0 +1,83 @@
+### Owl => Chouette
+[T] Vol rasant :: La chouette ne provoque pas d'attaque d'opportunité quand elle sort en volant de l'allonge d'un ennemi.
+[T] Ouïe et vue aiguisées :: La chouette a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou la vue.
+[A] Serres :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât tranchant.
+### Owlbear => Ours-hibou
+[T] Vue et odorat aiguisés :: L'ours-hibou a l'avantage aux tests de Sagesse (Perception) basés sur la vue ou l'odorat.
+[A] Attaques multiples :: L'ours-hibou effectue deux attaques : une avec son bec et une avec ses griffes.
+[A] Bec :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une créature. Touché : 10 (1d10 + 5) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 14 (2d8 + 5) dégâts tranchants.
+### Panther => Panthère
+[T] Odorat aiguisé :: La panthère a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[T] Bond :: Si la panthère se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque de griffe pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 12, sinon elle tombe à terre. Si la cible est à terre, la panthère peut effectuer contre elle une attaque de morsure par une action bonus.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.
+[A] Griffe :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d4 + 2) dégâts tranchants.
+### Pegasus => Pégase
+[A] Sabots :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants.
+### Phase Spider => Araignée de phase
+[T] Saut éthéré :: Par une action bonus, l'araignée peut passer magiquement du plan Matériel au plan Éthéré, ou inversement.
+[T] Pattes d'araignée :: L'araignée peut escalader les surfaces difficiles, y compris au plafond la tête en bas, sans avoir à faire de test de caractéristique.
+[T] Marche dans les toiles :: L'araignée ignore les restrictions de déplacement dues aux toiles d'araignée.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 7 (1d10 + 2) dégâts perforants, et la cible doit effectuer un jet de sauvegarde de Constitution DD 11 ; elle subit 18 (4d8) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Si ces dégâts de poison réduisent la cible à 0 point de vie, elle est stabilisée mais empoisonnée pendant 1 heure, même après avoir récupéré des points de vie, et elle est paralysée tant qu'elle est empoisonnée de cette façon.
+### Plesiosaurus => Plésiosaure
+[T] Retenir son souffle :: Le plésiosaure peut retenir son souffle pendant 1 heure.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 3 m, une cible. Touché : 14 (3d6 + 4) dégâts perforants.
+### Poisonous Snake => Serpent venimeux
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât perforant, et la cible doit effectuer un jet de sauvegarde de Constitution DD 10 ; elle subit 5 (2d4) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Polar Bear => Ours polaire
+[T] Odorat aiguisé :: L'ours a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[A] Attaques multiples :: L'ours effectue deux attaques : une avec sa morsure et une avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 9 (1d8 + 5) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 12 (2d6 + 5) dégâts tranchants.
+### Pony => Poney
+[A] Sabots :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 7 (2d4 + 2) dégâts contondants.
+### Priest => Prêtre
+[T] Éminence divine :: Par une action bonus, le prêtre peut dépenser un emplacement de sort pour que ses attaques avec une arme de corps à corps infligent magiquement 10 (3d6) dégâts radiants supplémentaires à la cible quand elles touchent. Ce bénéfice dure jusqu'à la fin du tour. Si le prêtre dépense un emplacement de niveau 2 ou supérieur, les dégâts supplémentaires augmentent de 1d6 par niveau au-delà du 1er.
+[T] Incantation :: Le prêtre est un lanceur de sorts de niveau 5. Sa caractéristique d'incantation est la Sagesse (DD du jet de sauvegarde contre ses sorts 13, +5 au toucher pour les attaques avec un sort). Le prêtre a préparé les sorts de clerc suivants :
+
+• Sorts mineurs (à volonté) : lumière, flamme sacrée, thaumaturgie
+• Niveau 1 (4 emplacements) : soins, éclair traçant, sanctuaire
+• Niveau 2 (3 emplacements) : restauration partielle, arme spirituelle
+• Niveau 3 (2 emplacements) : dissipation de la magie, esprits gardiens
+[A] Masse d'armes :: Attaque d'arme au corps à corps : +2 au toucher, allonge 1,50 m, une cible. Touché : 3 (1d6) dégâts contondants.
+### Pseudodragon => Pseudo-dragon
+[T] Sens aiguisés :: Le pseudo-dragon a l'avantage aux tests de Sagesse (Perception) basés sur la vue, l'ouïe ou l'odorat.
+[T] Résistance à la magie :: Le pseudo-dragon a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Télépathie limitée :: Le pseudo-dragon peut communiquer magiquement par télépathie des idées simples, des émotions et des images avec toute créature à 30 m ou moins de lui qui comprend une langue.
+[T] Variante : familier :: Le pseudo-dragon peut servir une autre créature en tant que familier, en formant un lien magique et télépathique avec ce compagnon consentant. Tant qu'ils sont liés, le compagnon peut percevoir ce que perçoit le pseudo-dragon, à condition qu'ils soient à 1,5 km ou moins l'un de l'autre. Tant que le pseudo-dragon est à 3 m ou moins de son compagnon, celui-ci bénéficie de son trait Résistance à la magie. À tout moment et pour n'importe quelle raison, le pseudo-dragon peut cesser de servir de familier, ce qui met fin au lien télépathique.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d4 + 2) dégâts perforants.
+[A] Dard :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 4 (1d4 + 2) dégâts perforants, et la cible doit réussir un jet de sauvegarde de Constitution DD 11, sinon elle est empoisonnée pendant 1 heure. Si le jet échoue de 5 ou plus, la cible tombe inconsciente pendant la même durée, ou jusqu'à ce qu'elle subisse des dégâts ou qu'une autre créature utilise une action pour la secouer.
+### Quasit => Quasit
+[T] Métamorphe :: Le quasit peut utiliser son action pour se métamorphoser en une bête ressemblant à une chauve-souris (vitesse 3 m, vol 12 m), à un mille-pattes (12 m, escalade 12 m) ou à un crapaud (12 m, nage 12 m), ou reprendre sa véritable forme. Ses statistiques sont identiques sous chaque forme, à l'exception des changements de vitesse indiqués. L'équipement qu'il porte n'est pas transformé. Il reprend sa véritable forme s'il meurt.
+[T] Résistance à la magie :: Le quasit a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Variante : familier :: Le quasit peut servir une autre créature en tant que familier, en formant un lien télépathique avec son maître consentant. Tant qu'ils sont liés, le maître peut percevoir ce que perçoit le quasit, à condition qu'ils soient à 1,5 km ou moins l'un de l'autre. Tant que le quasit est à 3 m ou moins de son maître, celui-ci bénéficie de son trait Résistance à la magie. À tout moment et pour n'importe quelle raison, le quasit peut cesser de servir de familier, ce qui met fin au lien télépathique.
+[A] Griffe (morsure sous forme de bête) :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d4 + 3) dégâts perforants, et la cible doit réussir un jet de sauvegarde de Constitution DD 10, sinon elle subit 5 (2d4) dégâts de poison et est empoisonnée pendant 1 minute. Elle peut refaire le jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet en cas de réussite.
+[A] Effroi (1/jour) :: Une créature au choix du quasit à 6 m ou moins de lui doit réussir un jet de sauvegarde de Sagesse DD 10, sinon elle est effrayée pendant 1 minute. Elle peut refaire le jet de sauvegarde à la fin de chacun de ses tours, avec le désavantage si le quasit est dans sa ligne de vue, mettant fin à l'effet en cas de réussite.
+[A] Invisibilité :: Le quasit devient magiquement invisible jusqu'à ce qu'il attaque ou utilise Effroi, ou jusqu'à ce que sa concentration prenne fin (comme s'il se concentrait sur un sort). L'équipement qu'il porte est invisible avec lui.
+### Quipper => Piranha
+[T] Frénésie sanguinaire :: Le piranha a l'avantage aux jets d'attaque au corps à corps contre toute créature qui n'a pas tous ses points de vie.
+[T] Respiration aquatique :: Le piranha ne peut respirer que sous l'eau.
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât perforant.
+### Rat => Rat
+[T] Odorat aiguisé :: Le rat a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[A] Morsure :: Attaque d'arme au corps à corps : +0 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât perforant.
+### Raven => Corbeau
+[T] Mimétisme :: Le corbeau peut imiter des sons simples qu'il a entendus, comme une personne qui chuchote, un bébé qui pleure ou un animal qui jacasse. Une créature qui entend ces sons peut deviner qu'il s'agit d'imitations en réussissant un test de Sagesse (Perspicacité) DD 10.
+[A] Bec :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât perforant.
+### Red Dragon Wyrmling => Dragonnet rouge
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 9 (1d10 + 4) dégâts perforants plus 3 (1d6) dégâts de feu.
+[A] Souffle de feu (recharge 5-6) :: Le dragon exhale du feu dans un cône de 4,50 m. Chaque créature dans la zone doit effectuer un jet de sauvegarde de Dextérité DD 13 ; elle subit 24 (7d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Reef Shark => Requin de récif
+[T] Tactique de groupe :: Le requin a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[T] Respiration aquatique :: Le requin ne peut respirer que sous l'eau.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d8 + 2) dégâts perforants.
+### Rhinoceros => Rhinocéros
+[T] Charge :: Si le rhinocéros se déplace d'au moins 6 m en ligne droite vers une cible puis la touche avec une attaque d'encornement pendant le même tour, la cible subit 9 (2d8) dégâts contondants supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 15, sinon elle tombe à terre.
+[A] Encornement :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 14 (2d8 + 5) dégâts contondants.
+### Riding Horse => Cheval de selle
+[A] Sabots :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 8 (2d4 + 3) dégâts contondants.
+### Rug of Smothering => Tapis étouffeur
+[T] Vulnérabilité à l'antimagie :: Le tapis est neutralisé tant qu'il se trouve dans un champ antimagie. S'il est ciblé par une dissipation de la magie, le tapis doit réussir un jet de sauvegarde de Constitution contre le DD du jet de sauvegarde contre les sorts du lanceur, sinon il tombe inconscient pendant 1 minute.
+[T] Transfert de dégâts :: Tant qu'il agrippe une créature, le tapis ne subit que la moitié des dégâts qui lui sont infligés, et la créature qu'il agrippe subit l'autre moitié.
+[T] Apparence trompeuse :: Tant que le tapis reste immobile, il est impossible à distinguer d'un tapis ordinaire.
+[A] Étouffement :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une créature de taille M ou inférieure. Touché : la créature est agrippée (DD 13 pour s'échapper). Tant que cette prise dure, la cible est entravée, aveuglée et risque de suffoquer, et le tapis ne peut pas étouffer une autre cible. De plus, au début de chacun des tours de la cible, celle-ci subit 10 (2d6 + 3) dégâts contondants.

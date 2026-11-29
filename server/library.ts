@@ -17,7 +17,7 @@ const formatStringForId = (str: string) =>
     .replace(/[\s]/g, "-")
     .replace(/[^a-z0-9-]/g, "");
 
-const createId = (name: string, source: string) => {
+export const createId = (name: string, source: string) => {
   const sourceString = formatStringForId(source);
   const sourcePrefix = sourceAbbreviations[sourceString] || sourceString;
   const lowerCaseName = formatStringForId(name);
@@ -45,7 +45,8 @@ export class Library<TItem extends Listable> {
     filename: string,
     route: string,
     getSearchHint: (item: I) => string,
-    getMetadata: (item: I) => FilterDimensions
+    getMetadata: (item: I) => FilterDimensions,
+    transform?: (items: any[]) => any[]
   ): Library<I> {
     const library = new Library<I>(route, getSearchHint, getMetadata);
 
@@ -57,7 +58,7 @@ export class Library<TItem extends Listable> {
       }
 
       const newItems: any[] = JSON.parse(buffer.toString());
-      library.Add(newItems);
+      library.Add(transform ? transform(newItems) : newItems);
     });
 
     return library;
@@ -68,7 +69,8 @@ export class Library<TItem extends Listable> {
       if (!(c.Name && c.Source)) {
         throw `Missing Name or Source: Couldn't import ${JSON.stringify(c)}`;
       }
-      c.Id = createId(c.Name, c.Source);
+      // Initiative Améliorée : un identifiant fourni (traduction) est conservé
+      c.Id = c.Id || createId(c.Name, c.Source);
       this.items[c.Id] = c;
       const listing: ListingMeta = {
         Name: c.Name,

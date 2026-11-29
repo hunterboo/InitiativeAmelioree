@@ -1,0 +1,23 @@
+### Will-o'-Wisp => Feu follet
+[T] Consumer la vie :: Par une action bonus, le feu follet peut cibler une créature qu'il peut voir à 1,50 m ou moins de lui, qui est à 0 point de vie mais encore en vie. La cible doit réussir un jet de sauvegarde de Constitution DD 10 contre cette magie, sinon elle meurt. Si la cible meurt, le feu follet récupère 10 (3d6) points de vie.
+[T] Éphémère :: Le feu follet ne peut rien porter ni transporter.
+[T] Déplacement intangible :: Le feu follet peut traverser les autres créatures et les objets comme s'il s'agissait d'un terrain difficile. Il subit 5 (1d10) dégâts de force s'il termine son tour à l'intérieur d'un objet.
+[T] Illumination variable :: Le feu follet émet une lumière vive dans un rayon de 1,50 à 6 m, et une lumière faible sur une distance supplémentaire égale au rayon choisi. Il peut modifier ce rayon par une action bonus.
+[A] Décharge :: Attaque de sort au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 9 (2d8) dégâts de foudre.
+[A] Invisibilité :: Le feu follet et sa lumière deviennent magiquement invisibles jusqu'à ce qu'il attaque ou utilise Consumer la vie, ou jusqu'à ce que sa concentration prenne fin (comme s'il se concentrait sur un sort).
+### Winter Wolf => Loup arctique
+[T] Ouïe et odorat aiguisés :: Le loup a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou l'odorat.
+[T] Tactique de groupe :: Le loup a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[T] Camouflage dans la neige :: Le loup a l'avantage aux tests de Dextérité (Discrétion) pour se cacher en terrain enneigé.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts perforants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 14, sinon elle tombe à terre.
+[A] Souffle de froid (recharge 5-6) :: Le loup exhale un vent glacial dans un cône de 4,50 m. Chaque créature dans la zone doit effectuer un jet de sauvegarde de Dextérité DD 12 ; elle subit 18 (4d8) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Wolf => Loup
+[T] Ouïe et odorat aiguisés :: Le loup a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou l'odorat.
+[T] Tactique de groupe :: Le loup a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 7 (2d4 + 2) dégâts perforants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 11, sinon elle tombe à terre.
+### Worg => Worg
+[T] Ouïe et odorat aiguisés :: Le worg a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou l'odorat.
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts perforants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 13, sinon elle tombe à terre.
+### Zombie => Zombi
+[T] Robustesse de mort-vivant :: Si des dégâts réduisent le zombi à 0 point de vie, il doit effectuer un jet de sauvegarde de Constitution DD 5 + les dégâts subis, sauf s'il s'agit de dégâts radiants ou d'un coup critique. En cas de réussite, le zombi tombe à 1 point de vie à la place.
+[A] Coup :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d6 + 1) dégâts contondants.

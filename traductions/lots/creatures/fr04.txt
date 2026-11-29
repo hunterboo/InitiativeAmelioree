@@ -1,0 +1,90 @@
+### Frog => Grenouille
+[T] Amphibie :: La grenouille peut respirer dans l'air et dans l'eau.
+[T] Bond sans élan :: La grenouille peut sauter jusqu'à 3 m en longueur et 1,50 m en hauteur, avec ou sans élan.
+### Gargoyle => Gargouille
+[T] Apparence trompeuse :: Tant que la gargouille reste immobile, elle est impossible à distinguer d'une statue inanimée.
+[A] Attaques multiples :: La gargouille effectue deux attaques : une avec sa morsure et une avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d6 + 2) dégâts tranchants.
+### Gelatinous Cube => Cube gélatineux
+[T] Cube de vase :: Le cube occupe tout son espace. D'autres créatures peuvent entrer dans cet espace, mais celle qui le fait subit l'engloutissement du cube et a le désavantage au jet de sauvegarde.
+Les créatures à l'intérieur du cube sont visibles mais bénéficient d'un abri total.
+Une créature à 1,50 m ou moins du cube peut utiliser une action pour en extraire une créature ou un objet. Il lui faut réussir un test de Force DD 12, et la créature qui tente l'opération subit 10 (3d6) dégâts d'acide.
+Le cube ne peut contenir qu'une seule créature de taille G, ou jusqu'à quatre créatures de taille M ou inférieure à la fois.
+[T] Transparent :: Même quand le cube est bien en vue, il faut réussir un test de Sagesse (Perception) DD 15 pour repérer un cube qui ne s'est ni déplacé ni n'a attaqué. Une créature qui tente d'entrer dans l'espace du cube sans le savoir est surprise par lui.
+[A] Pseudopode :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 10 (3d6) dégâts d'acide.
+[A] Engloutissement :: Le cube se déplace d'une distance maximale égale à sa vitesse. Ce faisant, il peut entrer dans l'espace de créatures de taille G ou inférieure. Chaque fois qu'il entre dans l'espace d'une créature, celle-ci doit effectuer un jet de sauvegarde de Dextérité DD 12.
+En cas de réussite, la créature peut choisir d'être repoussée de 1,50 m en arrière ou sur le côté du cube. Une créature qui choisit de ne pas être repoussée subit les conséquences d'un échec.
+En cas d'échec, le cube entre dans l'espace de la créature, qui subit 10 (3d6) dégâts d'acide et est engloutie. La créature engloutie ne peut pas respirer, elle est entravée et subit 21 (6d6) dégâts d'acide au début de chaque tour du cube. Quand le cube se déplace, la créature engloutie se déplace avec lui.
+Une créature engloutie peut tenter de s'échapper en utilisant une action pour effectuer un test de Force DD 12. En cas de réussite, elle s'échappe et entre dans un espace de son choix à 1,50 m ou moins du cube.
+### Ghast => Blême
+[T] Puanteur :: Toute créature qui commence son tour à 1,50 m ou moins du blême doit réussir un jet de sauvegarde de Constitution DD 10, sinon elle est empoisonnée jusqu'au début de son tour suivant. En cas de réussite, la créature est immunisée contre la puanteur du blême pendant 24 heures.
+[T] Résistance au renvoi :: Le blême et les goules à 9 m ou moins de lui ont l'avantage aux jets de sauvegarde contre les effets qui repoussent les morts-vivants.
+[A] Morsure :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une créature. Touché : 12 (2d8 + 3) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts tranchants. Si la cible est une créature autre qu'un mort-vivant, elle doit réussir un jet de sauvegarde de Constitution DD 10, sinon elle est paralysée pendant 1 minute. Elle peut refaire le jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet en cas de réussite.
+### Ghost => Fantôme
+[T] Vision éthérée :: Le fantôme peut voir jusqu'à 18 m dans le plan Éthéré quand il se trouve sur le plan Matériel, et inversement.
+[T] Déplacement intangible :: Le fantôme peut traverser les autres créatures et les objets comme s'il s'agissait d'un terrain difficile. Il subit 5 (1d10) dégâts de force s'il termine son tour à l'intérieur d'un objet.
+[A] Toucher flétrissant :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 17 (4d6 + 3) dégâts nécrotiques.
+[A] Forme éthérée :: Le fantôme passe du plan Matériel au plan Éthéré, ou inversement. Il est visible sur le plan Matériel tant qu'il se trouve dans la Frontière éthérée, et inversement, mais il ne peut ni affecter ni être affecté par quoi que ce soit sur l'autre plan.
+[A] Visage terrifiant :: Chaque créature non morte-vivante à 18 m ou moins du fantôme qui peut le voir doit réussir un jet de sauvegarde de Sagesse DD 13, sinon elle est effrayée pendant 1 minute. Si le jet échoue de 5 ou plus, la cible vieillit aussi de 1d4 × 10 ans. Une cible effrayée peut refaire le jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'état effrayé en cas de réussite. Si le jet d'une cible réussit ou si l'effet prend fin pour elle, la cible est immunisée contre le visage terrifiant de ce fantôme pendant 24 heures. Le vieillissement peut être annulé par le sort restauration supérieure, mais seulement dans les 24 heures qui suivent.
+[A] Possession (recharge 6) :: Un humanoïde que le fantôme peut voir à 1,50 m ou moins de lui doit réussir un jet de sauvegarde de Charisme DD 13, sinon il est possédé par le fantôme ; celui-ci disparaît alors, et la cible est neutralisée et perd le contrôle de son corps. Le fantôme contrôle désormais le corps sans priver la cible de sa conscience. Il ne peut être ciblé par aucune attaque, aucun sort ni aucun autre effet, sauf ceux qui repoussent les morts-vivants, et il conserve son alignement, son Intelligence, sa Sagesse, son Charisme et son immunité contre les états charmé et effrayé. Pour le reste, il utilise les statistiques de la cible possédée, sans accéder à ses connaissances, ses aptitudes de classe ou ses maîtrises.
+La possession dure jusqu'à ce que le corps tombe à 0 point de vie, que le fantôme y mette fin par une action bonus, ou que le fantôme soit repoussé ou expulsé par un effet comme le sort dissipation du mal et du bien. Quand la possession prend fin, le fantôme réapparaît dans un espace inoccupé à 1,50 m ou moins du corps. La cible est immunisée contre la possession de ce fantôme pendant 24 heures après avoir réussi le jet de sauvegarde ou après la fin de la possession.
+### Ghoul => Goule
+[A] Morsure :: Attaque d'arme au corps à corps : +2 au toucher, allonge 1,50 m, une créature. Touché : 9 (2d6 + 2) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 7 (2d4 + 2) dégâts tranchants. Si la cible est une créature autre qu'un elfe ou un mort-vivant, elle doit réussir un jet de sauvegarde de Constitution DD 10, sinon elle est paralysée pendant 1 minute. Elle peut refaire le jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet en cas de réussite.
+### Giant Badger => Blaireau géant
+[T] Odorat aiguisé :: Le blaireau a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[A] Attaques multiples :: Le blaireau effectue deux attaques : une avec sa morsure et une avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d6 + 1) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 6 (2d4 + 1) dégâts tranchants.
+### Giant Bat => Chauve-souris géante
+[T] Écholocalisation :: La chauve-souris ne peut pas utiliser sa vision aveugle si elle est assourdie.
+[T] Ouïe aiguisée :: La chauve-souris a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 5 (1d6 + 2) dégâts perforants.
+### Giant Boar => Sanglier géant
+[T] Charge :: Si le sanglier se déplace d'au moins 6 m en ligne droite vers une cible puis la touche avec une attaque de défense pendant le même tour, la cible subit 7 (2d6) dégâts tranchants supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 13, sinon elle tombe à terre.
+[T] Acharné (recharge après un repos court ou long) :: Si le sanglier subit 10 dégâts ou moins qui devraient le réduire à 0 point de vie, il tombe à 1 point de vie à la place.
+[A] Défense :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts tranchants.
+### Giant Centipede => Mille-pattes géant
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 4 (1d4 + 2) dégâts perforants, et la cible doit réussir un jet de sauvegarde de Constitution DD 11, sinon elle subit 10 (3d6) dégâts de poison. Si ces dégâts de poison réduisent la cible à 0 point de vie, elle est stabilisée mais empoisonnée pendant 1 heure, même après avoir récupéré des points de vie, et elle est paralysée tant qu'elle est empoisonnée de cette façon.
+### Giant Constrictor Snake => Serpent constricteur géant
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 3 m, une créature. Touché : 11 (2d6 + 4) dégâts perforants.
+[A] Constriction :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une créature. Touché : 13 (2d8 + 4) dégâts contondants, et la cible est agrippée (DD 16 pour s'échapper). Tant que cette prise dure, la créature est entravée et le serpent ne peut pas étouffer une autre cible.
+### Giant Crab => Crabe géant
+[T] Amphibie :: Le crabe peut respirer dans l'air et dans l'eau.
+[A] Pince :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d6 + 1) dégâts contondants, et la cible est agrippée (DD 11 pour s'échapper). Le crabe a deux pinces, et chacune ne peut agripper qu'une seule cible.
+### Giant Eagle => Aigle géant
+[T] Vue aiguisée :: L'aigle a l'avantage aux tests de Sagesse (Perception) basés sur la vue.
+[A] Attaques multiples :: L'aigle effectue deux attaques : une avec son bec et une avec ses serres.
+[A] Bec :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts perforants.
+[A] Serres :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts tranchants.
+### Giant Elk => Élan géant
+[T] Charge :: Si l'élan se déplace d'au moins 6 m en ligne droite vers une cible puis la touche avec une attaque de bélier pendant le même tour, la cible subit 7 (2d6) dégâts supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 14, sinon elle tombe à terre.
+[A] Bélier :: Attaque d'arme au corps à corps : +6 au toucher, allonge 3 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants.
+[A] Sabots :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une créature à terre. Touché : 22 (4d8 + 4) dégâts contondants.
+### Giant Fire Beetle => Scarabée de feu géant
+[T] Illumination :: Le scarabée émet une lumière vive dans un rayon de 3 m et une lumière faible sur 3 m supplémentaires.
+[A] Morsure :: Attaque d'arme au corps à corps : +1 au toucher, allonge 1,50 m, une cible. Touché : 2 (1d6 - 1) dégâts tranchants.
+### Giant Frog => Grenouille géante
+[T] Amphibie :: La grenouille peut respirer dans l'air et dans l'eau.
+[T] Bond sans élan :: La grenouille peut sauter jusqu'à 6 m en longueur et 3 m en hauteur, avec ou sans élan.
+[A] Morsure :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d6 + 1) dégâts perforants, et la cible est agrippée (DD 11 pour s'échapper). Tant que cette prise dure, la cible est entravée et la grenouille ne peut pas mordre une autre cible.
+[A] Avaler :: La grenouille effectue une attaque de morsure contre une cible de taille P ou inférieure qu'elle agrippe. Si l'attaque touche, la cible est avalée et la prise prend fin. La cible avalée est aveuglée et entravée, elle bénéficie d'un abri total contre les attaques et autres effets provenant de l'extérieur de la grenouille, et elle subit 5 (2d4) dégâts d'acide au début de chaque tour de la grenouille. La grenouille ne peut avoir qu'une seule cible avalée à la fois. Si elle meurt, la créature avalée n'est plus entravée et peut s'extraire du cadavre en utilisant 1,50 m de déplacement ; elle en sort à terre.
+### Giant Goat => Chèvre géante
+[T] Charge :: Si la chèvre se déplace d'au moins 6 m en ligne droite vers une cible puis la touche avec une attaque de bélier pendant le même tour, la cible subit 5 (2d4) dégâts contondants supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 13, sinon elle tombe à terre.
+[T] Pied sûr :: La chèvre a l'avantage aux jets de sauvegarde de Force et de Dextérité contre les effets qui la feraient tomber à terre.
+[A] Bélier :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 8 (2d4 + 3) dégâts contondants.
+### Giant Hyena => Hyène géante
+[T] Saccage :: Quand la hyène réduit une créature à 0 point de vie avec une attaque au corps à corps pendant son tour, elle peut utiliser une action bonus pour se déplacer de la moitié de sa vitesse au maximum et effectuer une attaque de morsure.
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts perforants.
+### Giant Lizard => Lézard géant
+[T] Variante : retenir son souffle :: Le lézard peut retenir son souffle pendant 15 minutes. (Un lézard qui possède ce trait a aussi une vitesse de nage de 9 m.)
+[T] Variante : pattes d'araignée :: Le lézard peut escalader les surfaces difficiles, y compris au plafond la tête en bas, sans avoir à faire de test de caractéristique.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d8 + 2) dégâts perforants.
+### Giant Octopus => Pieuvre géante
+[T] Retenir son souffle :: Hors de l'eau, la pieuvre peut retenir son souffle pendant 1 heure.
+[T] Camouflage sous-marin :: La pieuvre a l'avantage aux tests de Dextérité (Discrétion) effectués sous l'eau.
+[T] Respiration aquatique :: La pieuvre ne peut respirer que sous l'eau.
+[A] Tentacules :: Attaque d'arme au corps à corps : +5 au toucher, allonge 4,50 m, une cible. Touché : 10 (2d6 + 3) dégâts contondants. Si la cible est une créature, elle est agrippée (DD 16 pour s'échapper). Tant que cette prise dure, la cible est entravée et la pieuvre ne peut pas utiliser ses tentacules sur une autre cible.
+[A] Nuage d'encre (recharge après un repos court ou long) :: Si la pieuvre est sous l'eau, un nuage d'encre s'étend dans un rayon de 6 m tout autour d'elle. La zone est fortement obscurcie pendant 1 minute, mais un courant important peut disperser l'encre. Après avoir libéré l'encre, la pieuvre peut utiliser l'action Foncer par une action bonus.

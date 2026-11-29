@@ -1,0 +1,92 @@
+### Swarm of Insects => Nuée d'insectes
+[T] Nuée :: La nuée peut occuper l'espace d'une autre créature et inversement, et elle peut traverser toute ouverture assez grande pour un insecte de taille TP. La nuée ne peut pas récupérer de points de vie ni obtenir de points de vie temporaires.
+[A] Morsures :: Attaque d'arme au corps à corps : +3 au toucher, allonge 0 m, une cible dans l'espace de la nuée. Touché : 10 (4d4) dégâts perforants, ou 5 (2d4) dégâts perforants si la nuée a la moitié de ses points de vie ou moins.
+### Swarm of Poisonous Snakes => Nuée de serpents venimeux
+[T] Nuée :: La nuée peut occuper l'espace d'une autre créature et inversement, et elle peut traverser toute ouverture assez grande pour un serpent de taille TP. La nuée ne peut pas récupérer de points de vie ni obtenir de points de vie temporaires.
+[A] Morsures :: Attaque d'arme au corps à corps : +6 au toucher, allonge 0 m, une créature dans l'espace de la nuée. Touché : 7 (2d6) dégâts perforants, ou 3 (1d6) dégâts perforants si la nuée a la moitié de ses points de vie ou moins. La cible doit effectuer un jet de sauvegarde de Constitution DD 10 ; elle subit 14 (4d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Swarm of Quippers => Nuée de piranhas
+[T] Frénésie sanguinaire :: La nuée a l'avantage aux jets d'attaque au corps à corps contre toute créature qui n'a pas tous ses points de vie.
+[T] Nuée :: La nuée peut occuper l'espace d'une autre créature et inversement, et elle peut traverser toute ouverture assez grande pour un piranha de taille TP. La nuée ne peut pas récupérer de points de vie ni obtenir de points de vie temporaires.
+[T] Respiration aquatique :: La nuée ne peut respirer que sous l'eau.
+[A] Morsures :: Attaque d'arme au corps à corps : +5 au toucher, allonge 0 m, une créature dans l'espace de la nuée. Touché : 14 (4d6) dégâts perforants, ou 7 (2d6) dégâts perforants si la nuée a la moitié de ses points de vie ou moins.
+### Swarm of Rats => Nuée de rats
+[T] Odorat aiguisé :: La nuée a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[T] Nuée :: La nuée peut occuper l'espace d'une autre créature et inversement, et elle peut traverser toute ouverture assez grande pour un rat de taille TP. La nuée ne peut pas récupérer de points de vie ni obtenir de points de vie temporaires.
+[A] Morsures :: Attaque d'arme au corps à corps : +2 au toucher, allonge 0 m, une cible dans l'espace de la nuée. Touché : 7 (2d6) dégâts perforants, ou 3 (1d6) dégâts perforants si la nuée a la moitié de ses points de vie ou moins.
+### Swarm of Ravens => Nuée de corbeaux
+[T] Nuée :: La nuée peut occuper l'espace d'une autre créature et inversement, et elle peut traverser toute ouverture assez grande pour un corbeau de taille TP. La nuée ne peut pas récupérer de points de vie ni obtenir de points de vie temporaires.
+[A] Becs :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible dans l'espace de la nuée. Touché : 7 (2d6) dégâts perforants, ou 3 (1d6) dégâts perforants si la nuée a la moitié de ses points de vie ou moins.
+### Thug => Malfrat
+[T] Tactique de groupe :: Le malfrat a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[A] Attaques multiples :: Le malfrat effectue deux attaques au corps à corps.
+[A] Masse d'armes :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 5 (1d6 + 2) dégâts contondants.
+[A] Arbalète lourde :: Attaque d'arme à distance : +2 au toucher, portée 30/120 m, une cible. Touché : 5 (1d10) dégâts perforants.
+### Tiger => Tigre
+[T] Odorat aiguisé :: Le tigre a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[T] Bond :: Si le tigre se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque de griffe pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 13, sinon elle tombe à terre. Si la cible est à terre, le tigre peut effectuer contre elle une attaque de morsure par une action bonus.
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d10 + 3) dégâts perforants.
+[A] Griffe :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d8 + 3) dégâts tranchants.
+### Tribal Warrior => Guerrier tribal
+[T] Tactique de groupe :: Le guerrier a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[A] Lance :: Attaque d'arme au corps à corps ou à distance : +3 au toucher, allonge 1,50 m ou portée 6/18 m, une cible. Touché : 4 (1d6 + 1) dégâts perforants, ou 5 (1d8 + 1) dégâts perforants si elle est maniée à deux mains pour une attaque au corps à corps.
+### Veteran => Vétéran
+[A] Attaques multiples :: Le vétéran effectue deux attaques d'épée longue. S'il a dégainé une épée courte, il peut aussi effectuer une attaque d'épée courte.
+[A] Épée longue :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d8 + 3) dégâts tranchants, ou 8 (1d10 + 3) dégâts tranchants si elle est maniée à deux mains.
+[A] Épée courte :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts perforants.
+[A] Arbalète lourde :: Attaque d'arme à distance : +3 au toucher, portée 30/120 m, une cible. Touché : 6 (1d10 + 1) dégâts perforants.
+### Violet Fungus => Champignon violet
+[T] Apparence trompeuse :: Tant que le champignon violet reste immobile, il est impossible à distinguer d'un champignon ordinaire.
+[A] Attaques multiples :: Le champignon effectue 1d4 attaques de toucher putréfiant.
+[A] Toucher putréfiant :: Attaque d'arme au corps à corps : +2 au toucher, allonge 3 m, une créature. Touché : 4 (1d8) dégâts nécrotiques.
+### Vulture => Vautour
+[T] Vue et odorat aiguisés :: Le vautour a l'avantage aux tests de Sagesse (Perception) basés sur la vue ou l'odorat.
+[T] Tactique de groupe :: Le vautour a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[A] Bec :: Attaque d'arme au corps à corps : +2 au toucher, allonge 1,50 m, une cible. Touché : 2 (1d4) dégâts perforants.
+### Warhorse => Cheval de guerre
+[T] Charge piétinante :: Si le cheval se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque de sabots pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 14, sinon elle tombe à terre. Si la cible est à terre, le cheval peut effectuer contre elle une autre attaque de sabots par une action bonus.
+[A] Sabots :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants.
+### Warhorse Skeleton => Squelette de cheval de guerre
+[A] Sabots :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants.
+### Weasel => Belette
+[T] Ouïe et odorat aiguisés :: La belette a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou l'odorat.
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une créature. Touché : 1 dégât perforant.
+### Wereboar => Sanglier-garou
+[T] Métamorphe :: Le sanglier-garou peut utiliser son action pour se métamorphoser en hybride sanglier-humanoïde ou en sanglier, ou reprendre sa véritable forme, qui est humanoïde. Ses statistiques, hormis sa CA, sont identiques sous chaque forme. L'équipement qu'il porte n'est pas transformé. Il reprend sa véritable forme s'il meurt.
+[T] Charge (forme de sanglier ou hybride uniquement) :: Si le sanglier-garou se déplace d'au moins 4,50 m en ligne droite vers une cible puis la touche avec ses défenses pendant le même tour, la cible subit 7 (2d6) dégâts tranchants supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 13, sinon elle tombe à terre.
+[T] Acharné (recharge après un repos court ou long) :: Si le sanglier-garou subit 14 dégâts ou moins qui devraient le réduire à 0 point de vie, il tombe à 1 point de vie à la place.
+[A] Attaques multiples (forme humanoïde ou hybride uniquement) :: Le sanglier-garou effectue deux attaques, dont une seule peut être faite avec ses défenses.
+[A] Maillet d'armes (forme humanoïde ou hybride uniquement) :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts contondants.
+[A] Défenses (forme de sanglier ou hybride uniquement) :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts tranchants. Si la cible est un humanoïde, elle doit réussir un jet de sauvegarde de Constitution DD 12, sinon elle est frappée par la malédiction de lycanthropie du sanglier-garou.
+### Wererat => Rat-garou
+[T] Métamorphe :: Le rat-garou peut utiliser son action pour se métamorphoser en hybride rat-humanoïde ou en rat géant, ou reprendre sa véritable forme, qui est humanoïde. Ses statistiques, hormis sa taille, sont identiques sous chaque forme. L'équipement qu'il porte n'est pas transformé. Il reprend sa véritable forme s'il meurt.
+[T] Odorat aiguisé :: Le rat-garou a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[A] Attaques multiples (forme humanoïde ou hybride uniquement) :: Le rat-garou effectue deux attaques, dont une seule peut être une morsure.
+[A] Morsure (forme de rat ou hybride uniquement) :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d4 + 2) dégâts perforants. Si la cible est un humanoïde, elle doit réussir un jet de sauvegarde de Constitution DD 11, sinon elle est frappée par la malédiction de lycanthropie du rat-garou.
+[A] Épée courte (forme humanoïde ou hybride uniquement) :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.
+[A] Arbalète de poing (forme humanoïde ou hybride uniquement) :: Attaque d'arme à distance : +4 au toucher, portée 9/36 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.
+### Weretiger => Tigre-garou
+[T] Métamorphe :: Le tigre-garou peut utiliser son action pour se métamorphoser en hybride tigre-humanoïde ou en tigre, ou reprendre sa véritable forme, qui est humanoïde. Ses statistiques, hormis sa taille, sont identiques sous chaque forme. L'équipement qu'il porte n'est pas transformé. Il reprend sa véritable forme s'il meurt.
+[T] Ouïe et odorat aiguisés :: Le tigre-garou a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou l'odorat.
+[T] Bond (forme de tigre ou hybride uniquement) :: Si le tigre-garou se déplace d'au moins 4,50 m en ligne droite vers une créature puis la touche avec une attaque de griffe pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 14, sinon elle tombe à terre. Si la cible est à terre, le tigre-garou peut effectuer contre elle une attaque de morsure par une action bonus.
+[A] Attaques multiples (forme humanoïde ou hybride uniquement) :: Sous forme humanoïde, le tigre-garou effectue deux attaques de cimeterre ou deux attaques d'arc long. Sous forme hybride, il peut attaquer comme un humanoïde ou effectuer deux attaques de griffe.
+[A] Morsure (forme de tigre ou hybride uniquement) :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d10 + 3) dégâts perforants. Si la cible est un humanoïde, elle doit réussir un jet de sauvegarde de Constitution DD 13, sinon elle est frappée par la malédiction de lycanthropie du tigre-garou.
+[A] Griffe (forme de tigre ou hybride uniquement) :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d8 + 3) dégâts tranchants.
+[A] Cimeterre (forme humanoïde ou hybride uniquement) :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts tranchants.
+[A] Arc long (forme humanoïde ou hybride uniquement) :: Attaque d'arme à distance : +4 au toucher, portée 45/180 m, une cible. Touché : 6 (1d8 + 2) dégâts perforants.
+### Werewolf => Loup-garou
+[T] Métamorphe :: Le loup-garou peut utiliser son action pour se métamorphoser en hybride loup-humanoïde ou en loup, ou reprendre sa véritable forme, qui est humanoïde. Ses statistiques, hormis sa CA, sont identiques sous chaque forme. L'équipement qu'il porte n'est pas transformé. Il reprend sa véritable forme s'il meurt.
+[T] Ouïe et odorat aiguisés :: Le loup-garou a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou l'odorat.
+[A] Attaques multiples (forme humanoïde ou hybride uniquement) :: Le loup-garou effectue deux attaques : une avec sa morsure et une avec ses griffes ou sa lance.
+[A] Morsure (forme de loup ou hybride uniquement) :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d8 + 2) dégâts perforants. Si la cible est un humanoïde, elle doit réussir un jet de sauvegarde de Constitution DD 12, sinon elle est frappée par la malédiction de lycanthropie du loup-garou.
+[A] Griffes (forme hybride uniquement) :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 7 (2d4 + 2) dégâts tranchants.
+[A] Lance (forme humanoïde uniquement) :: Attaque d'arme au corps à corps ou à distance : +4 au toucher, allonge 1,50 m ou portée 6/18 m, une créature. Touché : 5 (1d6 + 2) dégâts perforants, ou 6 (1d8 + 2) dégâts perforants si elle est maniée à deux mains pour une attaque au corps à corps.
+### White Dragon Wyrmling => Dragonnet blanc
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d10 + 2) dégâts perforants plus 2 (1d4) dégâts de froid.
+[A] Souffle de froid (recharge 5-6) :: Le dragon exhale un souffle de grêle glacée dans un cône de 4,50 m. Chaque créature dans la zone doit effectuer un jet de sauvegarde de Constitution DD 12 ; elle subit 22 (5d8) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Wight => Nécrophage
+[T] Sensibilité au soleil :: À la lumière du soleil, le nécrophage a le désavantage aux jets d'attaque, ainsi qu'aux tests de Sagesse (Perception) basés sur la vue.
+[A] Attaques multiples :: Le nécrophage effectue deux attaques d'épée longue ou deux attaques d'arc long. Il peut utiliser son absorption de vie à la place d'une attaque d'épée longue.
+[A] Absorption de vie :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 5 (1d6 + 2) dégâts nécrotiques. La cible doit réussir un jet de sauvegarde de Constitution DD 13, sinon son maximum de points de vie est réduit d'un montant égal aux dégâts subis. Cette réduction dure jusqu'à ce que la cible termine un repos long. La cible meurt si cet effet réduit son maximum de points de vie à 0.
+Un humanoïde tué par cette attaque se relève 24 heures plus tard sous la forme d'un zombi contrôlé par le nécrophage, sauf s'il est ramené à la vie ou si son corps est détruit. Le nécrophage ne peut pas contrôler plus de douze zombis à la fois.
+[A] Épée longue :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d8 + 2) dégâts tranchants, ou 7 (1d10 + 2) dégâts tranchants si elle est maniée à deux mains.
+[A] Arc long :: Attaque d'arme à distance : +4 au toucher, portée 45/180 m, une cible. Touché : 6 (1d8 + 2) dégâts perforants.

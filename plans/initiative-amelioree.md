@@ -25,7 +25,10 @@ d'Improved Initiative, risque de compilation minimal).
 - Branché au début de `window.onload` (`client/Index.ts`).
 - [ ] Validation à l'écran, puis relevé des textes restés en anglais.
 
-## Étape 3 : contenus (plus tard)
+## Étape 3 : contenus (en cours)
 
-Monstres et sorts : traduction à la demande (PNJ du MJ et leurs sorts), la bibliothèque OGL complète
-éventuellement ensuite.
+- [x] Chargement hors ligne des règles de base (ogl_creatures.json, ogl_spells.json) côté client.
+- [x] Mécanisme de traduction côté serveur (`traductions/*.fr.json`, identifiants stables, recherche FR/EN).
+- [x] Monstres FP 0 à 4 : 205 fiches (lots contrôlés automatiquement).
+- [ ] Monstres FP 5 et plus (112 fiches).
+- [ ] Sorts (319 fiches).

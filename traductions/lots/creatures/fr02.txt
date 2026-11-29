@@ -1,0 +1,91 @@
+### Blood Hawk => Faucon de sang
+[T] Vue aiguisée :: Le faucon a l'avantage aux tests de Sagesse (Perception) basés sur la vue.
+[T] Tactique de groupe :: Le faucon a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[A] Bec :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d4 + 2) dégâts perforants.
+### Blue Dragon Wyrmling => Dragonnet bleu
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d10 + 3) dégâts perforants plus 3 (1d6) dégâts de foudre.
+[A] Souffle de foudre (recharge 5-6) :: Le dragon exhale de la foudre sur une ligne de 9 m de long et 1,50 m de large. Chaque créature dans la ligne doit effectuer un jet de sauvegarde de Dextérité DD 12 ; elle subit 22 (4d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Boar => Sanglier
+[T] Charge :: Si le sanglier se déplace d'au moins 6 m en ligne droite vers une cible puis la touche avec une attaque de défense pendant le même tour, la cible subit 3 (1d6) dégâts tranchants supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 11, sinon elle tombe à terre.
+[T] Acharné (recharge après un repos court ou long) :: Si le sanglier subit 7 dégâts ou moins qui devraient le réduire à 0 point de vie, il tombe à 1 point de vie à la place.
+[A] Défense :: Attaque d'arme : +3 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d6 + 1) dégâts tranchants.
+### Brass Dragon Wyrmling => Dragonnet d'airain
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d10 + 2) dégâts perforants.
+[A] Souffles (recharge 5-6) :: Le dragon utilise l'un des souffles suivants.
+Souffle de feu. Le dragon exhale du feu sur une ligne de 6 m de long et 1,50 m de large. Chaque créature dans la ligne doit effectuer un jet de sauvegarde de Dextérité DD 11 ; elle subit 14 (4d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle de sommeil. Le dragon exhale un gaz soporifique dans un cône de 4,50 m. Chaque créature dans la zone doit réussir un jet de sauvegarde de Constitution DD 11, sinon elle tombe inconsciente pendant 1 minute. L'effet prend fin pour une créature si elle subit des dégâts ou si quelqu'un utilise une action pour la réveiller.
+### Bronze Dragon Wyrmling => Dragonnet de bronze
+[T] Amphibie :: Le dragon peut respirer dans l'air et dans l'eau.
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d10 + 3) dégâts perforants.
+[A] Souffles (recharge 5-6) :: Le dragon utilise l'un des souffles suivants.
+Souffle de foudre. Le dragon exhale de la foudre sur une ligne de 12 m de long et 1,50 m de large. Chaque créature dans la ligne doit effectuer un jet de sauvegarde de Dextérité DD 12 ; elle subit 16 (3d10) dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle répulsif. Le dragon exhale une énergie répulsive dans un cône de 9 m. Chaque créature dans la zone doit réussir un jet de sauvegarde de Force DD 12. En cas d'échec, la créature est repoussée de 9 m à l'opposé du dragon.
+### Brown Bear => Ours brun
+[T] Odorat aiguisé :: L'ours a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[A] Attaques multiples :: L'ours effectue deux attaques : une avec sa morsure et une avec ses griffes.
+[A] Morsure :: Attaque d'arme : +5 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d8 + 4) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.
+### Bugbear => Gobelours
+[T] Brute :: Une arme de corps à corps inflige un dé de dégâts supplémentaire quand le gobelours touche avec elle (inclus dans l'attaque).
+[T] Attaque surprise :: Si le gobelours surprend une créature et la touche avec une attaque pendant le premier round de combat, la cible subit 7 (2d6) dégâts supplémentaires de cette attaque.
+[A] Morgenstern :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d8 + 2) dégâts perforants.
+[A] Javeline :: Attaque d'arme au corps à corps ou à distance : +4 au toucher, allonge 1,50 m ou portée 9/36 m, une cible. Touché : 9 (2d6 + 2) dégâts perforants au corps à corps, ou 5 (1d6 + 2) dégâts perforants à distance.
+### Camel => Chameau
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 2 (1d4) dégâts contondants.
+### Cat => Chat
+[T] Odorat aiguisé :: Le chat a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[A] Griffes :: Attaque d'arme au corps à corps : +0 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât tranchant.
+### Centaur => Centaure
+[T] Charge :: Si le centaure se déplace d'au moins 9 m en ligne droite vers une cible puis la touche avec une attaque de pique pendant le même tour, la cible subit 10 (3d6) dégâts perforants supplémentaires.
+[A] Attaques multiples :: Le centaure effectue deux attaques : une avec sa pique et une avec ses sabots, ou deux avec son arc long.
+[A] Pique :: Attaque d'arme au corps à corps : +6 au toucher, allonge 3 m, une cible. Touché : 9 (1d10 + 4) dégâts perforants.
+[A] Sabots :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants.
+[A] Arc long :: Attaque d'arme à distance : +4 au toucher, portée 45/180 m, une cible. Touché : 6 (1d8 + 2) dégâts perforants.
+### Chuul => Chuul
+[T] Amphibie :: Le chuul peut respirer dans l'air et dans l'eau.
+[T] Perception de la magie :: Le chuul perçoit la magie à 36 m ou moins de lui, à volonté. Ce trait fonctionne comme le sort détection de la magie, mais n'est pas lui-même magique.
+[A] Attaques multiples :: Le chuul effectue deux attaques de pince. S'il agrippe une créature, il peut aussi utiliser ses tentacules une fois.
+[A] Pince :: Attaque d'arme au corps à corps : +6 au toucher, allonge 3 m, une cible. Touché : 11 (2d6 + 4) dégâts contondants. La cible est agrippée (DD 14 pour s'échapper) si c'est une créature de taille G ou inférieure et que le chuul n'agrippe pas déjà deux autres créatures.
+[A] Tentacules :: Une créature agrippée par le chuul doit réussir un jet de sauvegarde de Constitution DD 13, sinon elle est empoisonnée pendant 1 minute. Tant que ce poison dure, la cible est paralysée. Elle peut refaire le jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet en cas de réussite.
+### Cockatrice => Cocatrix
+[A] Morsure :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une créature. Touché : 3 (1d4 + 1) dégâts perforants, et la cible doit réussir un jet de sauvegarde de Constitution DD 11 pour ne pas être pétrifiée magiquement. En cas d'échec, la créature commence à se changer en pierre et elle est entravée. Elle doit refaire le jet de sauvegarde à la fin de son tour suivant. En cas de réussite, l'effet prend fin. En cas d'échec, la créature est pétrifiée pendant 24 heures.
+### Commoner => Roturier
+[A] Gourdin :: Attaque d'arme au corps à corps : +2 au toucher, allonge 1,50 m, une cible. Touché : 2 (1d4) dégâts contondants.
+### Constrictor Snake => Serpent constricteur
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 5 (1d6 + 2) dégâts perforants.
+[A] Constriction :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 6 (1d8 + 2) dégâts contondants, et la cible est agrippée (DD 14 pour s'échapper). Tant que cette prise dure, la créature est entravée et le serpent ne peut pas étouffer une autre cible.
+### Copper Dragon Wyrmling => Dragonnet de cuivre
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d10 + 2) dégâts perforants.
+[A] Souffles (recharge 5-6) :: Le dragon utilise l'un des souffles suivants.
+Souffle acide. Le dragon exhale de l'acide sur une ligne de 6 m de long et 1,50 m de large. Chaque créature dans la ligne doit effectuer un jet de sauvegarde de Dextérité DD 11 ; elle subit 18 (4d8) dégâts d'acide en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle ralentissant. Le dragon exhale un gaz dans un cône de 4,50 m. Chaque créature dans la zone doit réussir un jet de sauvegarde de Constitution DD 11. En cas d'échec, la créature ne peut pas utiliser de réaction, sa vitesse est réduite de moitié et elle ne peut pas effectuer plus d'une attaque pendant son tour. De plus, elle peut utiliser soit une action, soit une action bonus pendant son tour, mais pas les deux. Ces effets durent 1 minute. La créature peut refaire le jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet en cas de réussite.
+### Couatl => Couatl
+[T] Incantation innée :: La caractéristique d'incantation du couatl est le Charisme (DD du jet de sauvegarde contre ses sorts 14). Il peut lancer de façon innée les sorts suivants, en n'ayant besoin que de composantes verbales :
+
+À volonté : détection du mal et du bien, détection de la magie, détection des pensées
+3/jour chacun : bénédiction, création de nourriture et d'eau, soins, restauration partielle, protection contre le poison, sanctuaire, bouclier
+1/jour chacun : rêve, restauration supérieure, scrutation
+[T] Armes magiques :: Les attaques avec une arme du couatl sont magiques.
+[T] Esprit protégé :: Le couatl est immunisé contre la scrutation et contre tout effet qui permettrait de percevoir ses émotions, de lire ses pensées ou de détecter sa position.
+[A] Morsure :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une créature. Touché : 8 (1d6 + 5) dégâts perforants, et la cible doit réussir un jet de sauvegarde de Constitution DD 13, sinon elle est empoisonnée pendant 24 heures. Tant que ce poison dure, la cible est inconsciente. Une autre créature peut utiliser une action pour la secouer et la réveiller.
+[A] Constriction :: Attaque d'arme au corps à corps : +6 au toucher, allonge 3 m, une créature de taille M ou inférieure. Touché : 10 (2d6 + 3) dégâts contondants, et la cible est agrippée (DD 15 pour s'échapper). Tant que cette prise dure, la cible est entravée et le couatl ne peut pas étouffer une autre cible.
+[A] Changement de forme :: Le couatl se métamorphose magiquement en un humanoïde ou une bête dont le facteur de puissance est inférieur ou égal au sien, ou reprend sa véritable forme. Il reprend sa véritable forme s'il meurt. L'équipement qu'il porte est absorbé ou porté par la nouvelle forme (au choix du couatl).
+Sous une nouvelle forme, le couatl conserve ses statistiques de jeu et sa capacité à parler, mais sa CA, ses modes de déplacement, sa Force, sa Dextérité et ses autres actions sont remplacés par ceux de la nouvelle forme. Il obtient aussi les statistiques et capacités de la nouvelle forme qu'il ne possède pas (sauf les aptitudes de classe, les actions légendaires et les actions de repaire). Si la nouvelle forme possède une attaque de morsure, le couatl peut utiliser sa morsure sous cette forme.
+### Crab => Crabe
+[T] Amphibie :: Le crabe peut respirer dans l'air et dans l'eau.
+[A] Pince :: Attaque d'arme au corps à corps : +0 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât contondant.
+### Crocodile => Crocodile
+[T] Retenir son souffle :: Le crocodile peut retenir son souffle pendant 15 minutes.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 7 (1d10 + 2) dégâts perforants, et la cible est agrippée (DD 12 pour s'échapper). Tant que cette prise dure, la cible est entravée et le crocodile ne peut pas mordre une autre cible.
+### Cult Fanatic => Fanatique de culte
+[T] Sombre dévotion :: Le fanatique a l'avantage aux jets de sauvegarde pour ne pas être charmé ou effrayé.
+[T] Incantation :: Le fanatique est un lanceur de sorts de niveau 4. Sa caractéristique d'incantation est la Sagesse (DD du jet de sauvegarde contre ses sorts 11, +3 au toucher pour les attaques avec un sort). Le fanatique a préparé les sorts de clerc suivants :
+
+• Sorts mineurs (à volonté) : lumière, flamme sacrée, thaumaturgie
+• Niveau 1 (4 emplacements) : injonction, blessure, bouclier de la foi
+• Niveau 2 (3 emplacements) : immobilisation de personne, arme spirituelle
+[A] Attaques multiples :: Le fanatique effectue deux attaques au corps à corps.
+[A] Dague :: Attaque d'arme au corps à corps ou à distance : +4 au toucher, allonge 1,50 m ou portée 6/18 m, une créature. Touché : 4 (1d4 + 2) dégâts perforants.
+### Cultist => Adepte de culte
+[T] Sombre dévotion :: L'adepte a l'avantage aux jets de sauvegarde pour ne pas être charmé ou effrayé.
+[A] Cimeterre :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une créature. Touché : 4 (1d6 + 1) dégâts tranchants.

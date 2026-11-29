@@ -1,0 +1,98 @@
+### Griffon => Griffon
+[T] Vue aiguisée :: Le griffon a l'avantage aux tests de Sagesse (Perception) basés sur la vue.
+[A] Attaques multiples :: Le griffon effectue deux attaques : une avec son bec et une avec ses griffes.
+[A] Bec :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d8 + 4) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 11 (2d6 + 4) dégâts tranchants.
+### Grimlock => Grimlock
+[T] Sens aveugles :: Le grimlock ne peut pas utiliser sa vision aveugle s'il est assourdi et privé d'odorat.
+[T] Ouïe et odorat aiguisés :: Le grimlock a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou l'odorat.
+[T] Camouflage dans la pierre :: Le grimlock a l'avantage aux tests de Dextérité (Discrétion) pour se cacher en terrain rocheux.
+[A] Massue en os cloutée :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d4 + 3) dégâts contondants plus 2 (1d4) dégâts perforants.
+### Guard => Garde
+[A] Lance :: Attaque d'arme au corps à corps ou à distance : +3 au toucher, allonge 1,50 m ou portée 6/18 m, une cible. Touché : 4 (1d6 + 1) dégâts perforants, ou 5 (1d8 + 1) dégâts perforants si elle est maniée à deux mains pour une attaque au corps à corps.
+### Harpy => Harpie
+[A] Attaques multiples :: La harpie effectue deux attaques : une avec ses griffes et une avec son gourdin.
+[A] Griffes :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 6 (2d4 + 1) dégâts tranchants.
+[A] Gourdin :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 3 (1d4 + 1) dégâts contondants.
+[A] Chant envoûtant :: La harpie chante une mélodie magique. Chaque humanoïde et chaque géant à 90 m ou moins de la harpie qui peut entendre le chant doit réussir un jet de sauvegarde de Sagesse DD 11, sinon il est charmé jusqu'à la fin du chant. La harpie doit utiliser une action bonus à ses tours suivants pour continuer à chanter. Elle peut cesser de chanter à tout moment. Le chant prend fin si la harpie est neutralisée.
+Tant qu'elle est charmée par la harpie, la cible est neutralisée et ignore les chants des autres harpies. Si la cible charmée se trouve à plus de 1,50 m de la harpie, elle doit se déplacer pendant son tour vers la harpie par le chemin le plus direct. Elle n'évite pas les attaques d'opportunité, mais avant d'entrer dans une zone dangereuse, comme de la lave ou une fosse, et chaque fois qu'elle subit des dégâts d'une autre source que la harpie, la cible peut refaire le jet de sauvegarde. Une créature peut aussi refaire le jet de sauvegarde à la fin de chacun de ses tours. Si le jet d'une créature réussit, l'effet prend fin pour elle.
+Une cible qui réussit son jet de sauvegarde est immunisée contre le chant de cette harpie pendant 24 heures.
+### Hawk => Faucon
+[T] Vue aiguisée :: Le faucon a l'avantage aux tests de Sagesse (Perception) basés sur la vue.
+[A] Serres :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât tranchant.
+### Hell Hound => Chien de l'enfer
+[T] Ouïe et odorat aiguisés :: Le chien a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou l'odorat.
+[T] Tactique de groupe :: Le chien a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d8 + 3) dégâts perforants plus 7 (2d6) dégâts de feu.
+[A] Souffle de feu (recharge 5-6) :: Le chien exhale du feu dans un cône de 4,50 m. Chaque créature dans la zone doit effectuer un jet de sauvegarde de Dextérité DD 12 ; elle subit 21 (6d6) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Hippogriff => Hippogriffe
+[T] Vue aiguisée :: L'hippogriffe a l'avantage aux tests de Sagesse (Perception) basés sur la vue.
+[A] Attaques multiples :: L'hippogriffe effectue deux attaques : une avec son bec et une avec ses griffes.
+[A] Bec :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 8 (1d10 + 3) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts tranchants.
+### Hobgoblin => Hobgobelin
+[T] Avantage martial :: Une fois par tour, le hobgobelin peut infliger 7 (2d6) dégâts supplémentaires à une créature qu'il touche avec une attaque avec une arme, si cette créature se trouve à 1,50 m d'un allié du hobgobelin qui n'est pas neutralisé.
+[A] Épée longue :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d8 + 1) dégâts tranchants, ou 6 (1d10 + 1) dégâts tranchants si elle est maniée à deux mains.
+[A] Arc long :: Attaque d'arme à distance : +3 au toucher, portée 45/180 m, une cible. Touché : 5 (1d8 + 1) dégâts perforants.
+### Homunculus => Homoncule
+[T] Lien télépathique :: Tant que l'homoncule se trouve sur le même plan d'existence que son maître, il peut lui transmettre magiquement ce qu'il perçoit, et tous deux peuvent communiquer par télépathie.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 1 dégât perforant, et la cible doit réussir un jet de sauvegarde de Constitution DD 10, sinon elle est empoisonnée pendant 1 minute. Si le jet échoue de 5 ou plus, la cible est à la place empoisonnée pendant 5 (1d10) minutes et inconsciente tant qu'elle est empoisonnée de cette façon.
+### Hunter Shark => Requin chasseur
+[T] Frénésie sanguinaire :: Le requin a l'avantage aux jets d'attaque au corps à corps contre toute créature qui n'a pas tous ses points de vie.
+[T] Respiration aquatique :: Le requin ne peut respirer que sous l'eau.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 13 (2d8 + 4) dégâts perforants.
+### Hyena => Hyène
+[T] Tactique de groupe :: La hyène a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[A] Morsure :: Attaque d'arme : +2 au toucher, allonge 1,50 m, une cible. Touché : 3 (1d6) dégâts perforants.
+### Ice Mephit => Méphite de glace
+[T] Explosion mortelle :: Quand le méphite meurt, il explose en une gerbe d'éclats de glace. Chaque créature à 1,50 m ou moins de lui doit effectuer un jet de sauvegarde de Dextérité DD 10 ; elle subit 4 (1d8) dégâts tranchants en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[T] Apparence trompeuse :: Tant que le méphite reste immobile, il est impossible à distinguer d'un éclat de glace ordinaire.
+[T] Incantation innée (1/jour) :: Le méphite peut lancer de façon innée le sort nappe de brouillard, sans avoir besoin de composantes matérielles. Sa caractéristique d'incantation innée est le Charisme.
+[A] Griffes :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une créature. Touché : 3 (1d4 + 1) dégâts tranchants plus 2 (1d4) dégâts de froid.
+[A] Souffle de givre (recharge 6) :: Le méphite exhale un cône d'air glacé de 4,50 m. Chaque créature dans la zone doit réussir un jet de sauvegarde de Dextérité DD 10 ; elle subit 5 (2d4) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[A] Variante : invocation de méphites (1/jour) :: Le méphite a 25 % de chances d'invoquer 1d4 méphites de son espèce. Un méphite invoqué apparaît dans un espace inoccupé à 18 m ou moins de son invocateur, agit comme son allié et ne peut pas invoquer d'autres méphites. Il reste 1 minute, jusqu'à ce que lui ou son invocateur meure, ou jusqu'à ce que son invocateur le renvoie par une action.
+### Imp => Diablotin
+[T] Métamorphe :: Le diablotin peut utiliser son action pour se métamorphoser en une bête ressemblant à un rat (vitesse 6 m), à un corbeau (6 m, vol 18 m) ou à une araignée (6 m, escalade 6 m), ou reprendre sa véritable forme. Ses statistiques sont identiques sous chaque forme, à l'exception des changements de vitesse indiqués. L'équipement qu'il porte n'est pas transformé. Il reprend sa véritable forme s'il meurt.
+[T] Vision du diable :: Les ténèbres magiques ne gênent pas la vision dans le noir du diablotin.
+[T] Résistance à la magie :: Le diablotin a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Variante : familier :: Le diablotin peut servir une autre créature en tant que familier, en formant un lien télépathique avec son maître consentant. Tant qu'ils sont liés, le maître peut percevoir ce que perçoit le diablotin, à condition qu'ils soient à 1,5 km ou moins l'un de l'autre. Tant que le diablotin est à 3 m ou moins de son maître, celui-ci bénéficie de son trait Résistance à la magie. À tout moment et pour n'importe quelle raison, le diablotin peut cesser de servir de familier, ce qui met fin au lien télépathique.
+[A] Dard (morsure sous forme de bête) :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d4 + 3) dégâts perforants, et la cible doit effectuer un jet de sauvegarde de Constitution DD 11 ; elle subit 10 (3d6) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[A] Invisibilité :: Le diablotin devient magiquement invisible jusqu'à ce qu'il attaque, ou jusqu'à ce que sa concentration prenne fin (comme s'il se concentrait sur un sort). L'équipement qu'il porte est invisible avec lui.
+### Jackal => Chacal
+[T] Ouïe et odorat aiguisés :: Le chacal a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou l'odorat.
+[T] Tactique de groupe :: Le chacal a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[A] Morsure :: Attaque d'arme au corps à corps : +1 au toucher, allonge 1,50 m, une cible. Touché : 1 (1d4 - 1) dégâts perforants.
+### Killer Whale => Orque
+[T] Écholocalisation :: L'orque ne peut pas utiliser sa vision aveugle si elle est assourdie.
+[T] Retenir son souffle :: L'orque peut retenir son souffle pendant 30 minutes.
+[T] Ouïe aiguisée :: L'orque a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 21 (5d6 + 4) dégâts perforants.
+### Knight => Chevalier
+[T] Brave :: Le chevalier a l'avantage aux jets de sauvegarde pour ne pas être effrayé.
+[A] Attaques multiples :: Le chevalier effectue deux attaques au corps à corps.
+[A] Épée à deux mains :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts tranchants.
+[A] Arbalète lourde :: Attaque d'arme à distance : +2 au toucher, portée 30/120 m, une cible. Touché : 5 (1d10) dégâts perforants.
+[A] Commandement (recharge après un repos court ou long) :: Pendant 1 minute, le chevalier peut lancer un ordre ou un avertissement chaque fois qu'une créature non hostile qu'il peut voir à 9 m ou moins de lui effectue un jet d'attaque ou un jet de sauvegarde. La créature peut ajouter un d4 à son jet, à condition de pouvoir entendre et comprendre le chevalier. Une créature ne peut bénéficier que d'un seul dé de commandement à la fois. L'effet prend fin si le chevalier est neutralisé.
+[R] Parade :: Le chevalier ajoute 2 à sa CA contre une attaque au corps à corps qui le toucherait. Pour cela, il doit voir l'attaquant et tenir une arme de corps à corps.
+### Kobold => Kobold
+[T] Sensibilité au soleil :: À la lumière du soleil, le kobold a le désavantage aux jets d'attaque, ainsi qu'aux tests de Sagesse (Perception) basés sur la vue.
+[T] Tactique de groupe :: Le kobold a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[A] Dague :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d4 + 2) dégâts perforants.
+[A] Fronde :: Attaque d'arme à distance : +4 au toucher, portée 9/36 m, une cible. Touché : 4 (1d4 + 2) dégâts contondants.
+### Lamia => Lamie
+[T] Incantation innée :: La caractéristique d'incantation innée de la lamie est le Charisme (DD du jet de sauvegarde contre ses sorts 13). Elle peut lancer de façon innée les sorts suivants, sans avoir besoin de composantes matérielles. À volonté : déguisement (toute forme humanoïde), image majeure. 3/jour chacun : charme-personne, image miroir, scrutation, suggestion. 1/jour : quête
+[A] Attaques multiples :: La lamie effectue deux attaques : une avec ses griffes et une avec sa dague ou son toucher enivrant.
+[A] Griffes :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 14 (2d10 + 3) dégâts tranchants.
+[A] Dague :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d4 + 3) dégâts perforants.
+[A] Toucher enivrant :: Attaque de sort au corps à corps : +5 au toucher, allonge 1,50 m, une créature. Touché : la cible est magiquement maudite pendant 1 heure. Jusqu'à la fin de la malédiction, elle a le désavantage aux jets de sauvegarde de Sagesse et à tous les tests de caractéristique.
+### Lemure => Lémure
+[T] Vision du diable :: Les ténèbres magiques ne gênent pas la vision dans le noir du lémure.
+[T] Régénération infernale :: Un lémure qui meurt dans les Neuf Enfers revient à la vie avec tous ses points de vie en 1d10 jours, sauf s'il est tué par une créature d'alignement bon sur laquelle a été lancé un sort de bénédiction, ou si ses restes sont aspergés d'eau bénite.
+[A] Poing :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 2 (1d4) dégâts contondants.
+### Lion => Lion
+[T] Odorat aiguisé :: Le lion a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[T] Tactique de groupe :: Le lion a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[T] Bond :: Si le lion se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque de griffe pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 13, sinon elle tombe à terre. Si la cible est à terre, le lion peut effectuer contre elle une attaque de morsure par une action bonus.
+[T] Saut avec élan :: Avec 3 m d'élan, le lion peut sauter jusqu'à 7,50 m en longueur.
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d8 + 3) dégâts perforants.
+[A] Griffe :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts tranchants.

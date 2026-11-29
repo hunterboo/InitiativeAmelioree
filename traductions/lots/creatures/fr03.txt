@@ -1,0 +1,113 @@
+### Darkmantle => Manteleur
+[T] Écholocalisation :: Le manteleur ne peut pas utiliser sa vision aveugle s'il est assourdi.
+[T] Apparence trompeuse :: Tant que le manteleur reste immobile, il est impossible à distinguer d'une formation rocheuse comme une stalactite ou une stalagmite.
+[A] Écrasement :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une créature. Touché : 6 (1d6 + 3) dégâts contondants, et le manteleur s'accroche à la cible. Si la cible est de taille M ou inférieure et que le manteleur avait l'avantage au jet d'attaque, il s'accroche en enveloppant la tête de la cible, qui est alors aussi aveuglée et incapable de respirer tant qu'il reste accroché ainsi.
+Tant qu'il est accroché à la cible, le manteleur ne peut attaquer aucune autre créature, mais il a l'avantage à ses jets d'attaque. Sa vitesse tombe aussi à 0, il ne peut bénéficier d'aucun bonus de vitesse, et il se déplace avec la cible.
+Une créature peut décrocher le manteleur en réussissant un test de Force DD 13 par une action. Pendant son tour, le manteleur peut se décrocher de la cible en utilisant 1,50 m de déplacement.
+[A] Aura de ténèbres (1/jour) :: Des ténèbres magiques s'étendent dans un rayon de 4,50 m autour du manteleur, se déplacent avec lui et contournent les angles. Elles durent tant que le manteleur maintient sa concentration, jusqu'à 10 minutes (comme s'il se concentrait sur un sort). La vision dans le noir ne perce pas ces ténèbres, et aucune lumière naturelle ne peut les éclairer. Si une partie des ténèbres chevauche une zone de lumière créée par un sort de niveau 2 ou inférieur, le sort qui crée la lumière est dissipé.
+### Death Dog => Chien de la mort
+[T] Deux têtes :: Le chien a l'avantage aux tests de Sagesse (Perception) et aux jets de sauvegarde pour ne pas être aveuglé, charmé, assourdi, effrayé, étourdi ou rendu inconscient.
+[A] Attaques multiples :: Le chien effectue deux attaques de morsure.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Constitution DD 12 contre la maladie, sinon elle est empoisonnée jusqu'à ce que la maladie soit guérie. Toutes les 24 heures, la créature doit refaire le jet de sauvegarde ; en cas d'échec, son maximum de points de vie est réduit de 5 (1d10). Cette réduction dure jusqu'à la guérison de la maladie. La créature meurt si la maladie réduit son maximum de points de vie à 0.
+### Deep Gnome (Svirfneblin) => Gnome des profondeurs (svirfnebelin)
+[T] Camouflage dans la pierre :: Le gnome a l'avantage aux tests de Dextérité (Discrétion) pour se cacher en terrain rocheux.
+[T] Ruse gnome :: Le gnome a l'avantage aux jets de sauvegarde d'Intelligence, de Sagesse et de Charisme contre la magie.
+[T] Incantation innée :: La caractéristique d'incantation innée du gnome est l'Intelligence (DD du jet de sauvegarde contre ses sorts 11). Il peut lancer de façon innée les sorts suivants, sans avoir besoin de composantes matérielles :
+À volonté : antidétection (lui-même uniquement)
+1/jour chacun : cécité/surdité, flou, déguisement
+[A] Pic de guerre :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d8 + 2) dégâts perforants.
+[A] Fléchette empoisonnée :: Attaque d'arme à distance : +4 au toucher, portée 9/36 m, une créature. Touché : 4 (1d4 + 2) dégâts perforants, et la cible doit réussir un jet de sauvegarde de Constitution DD 12, sinon elle est empoisonnée pendant 1 minute. Elle peut refaire le jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet en cas de réussite.
+### Deer => Cerf
+[A] Morsure :: Attaque d'arme au corps à corps : +2 au toucher, allonge 1,50 m, une cible. Touché : 2 (1d4) dégâts perforants.
+### Dire Wolf => Loup sanguinaire
+[T] Ouïe et odorat aiguisés :: Le loup a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou l'odorat.
+[T] Tactique de groupe :: Le loup a l'avantage aux jets d'attaque contre une créature si au moins un de ses alliés se trouve à 1,50 m de cette créature et n'est pas neutralisé.
+[A] Morsure :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts perforants. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 13, sinon elle tombe à terre.
+### Doppelganger => Doppelganger
+[T] Métamorphe :: Le doppelganger peut utiliser son action pour se métamorphoser en un humanoïde de taille P ou M qu'il a déjà vu, ou reprendre sa véritable forme. Ses statistiques, hormis sa taille, sont identiques sous chaque forme. L'équipement qu'il porte n'est pas transformé. Il reprend sa véritable forme s'il meurt.
+[T] Embusqué :: Pendant le premier round d'un combat, le doppelganger a l'avantage aux jets d'attaque contre toute créature qu'il a surprise.
+[T] Attaque surprise :: Si le doppelganger surprend une créature et la touche avec une attaque pendant le premier round de combat, la cible subit 10 (3d6) dégâts supplémentaires de cette attaque.
+[A] Attaques multiples :: Le doppelganger effectue deux attaques au corps à corps.
+[A] Coup :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 7 (1d6 + 4) dégâts contondants.
+[A] Lecture des pensées :: Le doppelganger lit magiquement les pensées superficielles d'une créature située à 18 m ou moins de lui. L'effet traverse les obstacles, mais 90 cm de bois ou de terre, 60 cm de pierre, 5 cm de métal ou une fine feuille de plomb le bloquent. Tant que la cible est à portée, le doppelganger peut continuer à lire ses pensées, tant que sa concentration n'est pas rompue (comme s'il se concentrait sur un sort). Pendant qu'il lit dans l'esprit de la cible, il a l'avantage aux tests de Sagesse (Perspicacité) et de Charisme (Tromperie, Intimidation et Persuasion) contre elle.
+### Draft Horse => Cheval de trait
+[A] Sabots :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 9 (2d4 + 4) dégâts contondants.
+### Dretch => Dretch
+[A] Attaques multiples :: Le dretch effectue deux attaques : une avec sa morsure et une avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +2 au toucher, allonge 1,50 m, une cible. Touché : 3 (1d6) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +2 au toucher, allonge 1,50 m, une cible. Touché : 5 (2d4) dégâts tranchants.
+[A] Nuage fétide (1/jour) :: Un gaz vert répugnant s'étend dans un rayon de 3 m autour du dretch. Le gaz contourne les angles, et sa zone est légèrement obscurcie. Il dure 1 minute ou jusqu'à ce qu'un vent fort le disperse. Toute créature qui commence son tour dans la zone doit réussir un jet de sauvegarde de Constitution DD 11, sinon elle est empoisonnée jusqu'au début de son tour suivant. Tant qu'elle est empoisonnée de cette façon, la cible peut utiliser soit une action, soit une action bonus pendant son tour, mais pas les deux, et elle ne peut pas utiliser de réaction.
+### Drow => Drow
+[T] Ascendance féerique :: Le drow a l'avantage aux jets de sauvegarde pour ne pas être charmé, et la magie ne peut pas l'endormir.
+[T] Incantation innée :: La caractéristique d'incantation du drow est le Charisme (DD du jet de sauvegarde contre ses sorts 11). Il peut lancer de façon innée les sorts suivants, sans avoir besoin de composantes matérielles :
+À volonté : lumières dansantes
+1/jour chacun : ténèbres, lueurs féeriques
+[T] Sensibilité au soleil :: À la lumière du soleil, le drow a le désavantage aux jets d'attaque, ainsi qu'aux tests de Sagesse (Perception) basés sur la vue.
+[A] Épée courte :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.
+[A] Arbalète de poing :: Attaque d'arme à distance : +4 au toucher, portée 9/36 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants, et la cible doit réussir un jet de sauvegarde de Constitution DD 13, sinon elle est empoisonnée pendant 1 heure. Si le jet échoue de 5 ou plus, la cible est aussi inconsciente tant qu'elle est empoisonnée de cette façon. Elle se réveille si elle subit des dégâts ou si une autre créature utilise une action pour la secouer.
+### Druid => Druide
+[T] Incantation :: Le druide est un lanceur de sorts de niveau 4. Sa caractéristique d'incantation est la Sagesse (DD du jet de sauvegarde contre ses sorts 12, +4 au toucher pour les attaques avec un sort). Il a préparé les sorts de druide suivants :
+
+• Sorts mineurs (à volonté) : druidisme, production de flamme, gourdin magique
+• Niveau 1 (4 emplacements) : enchevêtrement, grande foulée, communication avec les animaux, vague tonnante
+• Niveau 2 (3 emplacements) : messager animal, peau d'écorce
+[A] Bâton :: Attaque d'arme au corps à corps : +2 au toucher (+4 au toucher avec gourdin magique), allonge 1,50 m, une cible. Touché : 3 (1d6) dégâts contondants, ou 6 (1d8 + 2) dégâts contondants avec gourdin magique ou s'il est manié à deux mains.
+### Dryad => Dryade
+[T] Incantation innée :: La caractéristique d'incantation innée de la dryade est le Charisme (DD du jet de sauvegarde contre ses sorts 14). Elle peut lancer de façon innée les sorts suivants, sans avoir besoin de composantes matérielles :
+
+À volonté : druidisme
+3/jour chacun : enchevêtrement, baies nourricières
+1/jour chacun : peau d'écorce, passage sans trace, gourdin magique
+[T] Résistance à la magie :: La dryade a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[T] Communication avec les bêtes et les plantes :: La dryade peut communiquer avec les bêtes et les plantes comme si elles partageaient une langue.
+[T] Voyage par les arbres :: Une fois pendant son tour, la dryade peut utiliser 3 m de son déplacement pour entrer magiquement dans un arbre vivant à sa portée et ressortir d'un second arbre vivant situé à 18 m ou moins du premier, dans un espace inoccupé à 1,50 m ou moins du second arbre. Les deux arbres doivent être de taille G ou supérieure.
+[A] Gourdin :: Attaque d'arme au corps à corps : +2 au toucher (+6 au toucher avec gourdin magique), allonge 1,50 m, une cible. Touché : 2 (1d4) dégâts contondants, ou 8 (1d8 + 4) dégâts contondants avec gourdin magique.
+[A] Charme féerique :: La dryade cible un humanoïde ou une bête qu'elle peut voir à 9 m ou moins d'elle. Si la cible peut voir la dryade, elle doit réussir un jet de sauvegarde de Sagesse DD 14, sinon elle est charmée magiquement. La créature charmée considère la dryade comme une amie de confiance à écouter et à protéger. Bien qu'elle ne soit pas sous son contrôle, la cible interprète les demandes ou les actes de la dryade de la façon la plus favorable possible.
+Chaque fois que la dryade ou ses alliés font quelque chose de nuisible à la cible, celle-ci peut refaire le jet de sauvegarde, mettant fin à l'effet en cas de réussite. Sinon, l'effet dure 24 heures, ou jusqu'à ce que la dryade meure, se trouve sur un autre plan d'existence que la cible, ou mette fin à l'effet par une action bonus. Si le jet de sauvegarde d'une cible réussit, elle est immunisée contre le charme féerique de la dryade pendant 24 heures.
+La dryade ne peut pas charmer plus d'un humanoïde et de trois bêtes à la fois.
+### Duergar => Duergar
+[T] Résilience duergar :: Le duergar a l'avantage aux jets de sauvegarde contre le poison, les sorts et les illusions, ainsi que pour ne pas être charmé ou paralysé.
+[T] Sensibilité au soleil :: À la lumière du soleil, le duergar a le désavantage aux jets d'attaque, ainsi qu'aux tests de Sagesse (Perception) basés sur la vue.
+[A] Agrandissement (recharge après un repos court ou long) :: Pendant 1 minute, le duergar grandit magiquement, avec tout ce qu'il porte. Ainsi agrandi, le duergar est de taille G, il double ses dés de dégâts pour les attaques avec une arme basées sur la Force (inclus dans les attaques) et il a l'avantage aux tests et aux jets de sauvegarde de Force. S'il manque de place pour devenir de taille G, il atteint la plus grande taille possible dans l'espace disponible.
+[A] Pic de guerre :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d8 + 2) dégâts perforants, ou 11 (2d8 + 2) dégâts perforants s'il est agrandi.
+[A] Javeline :: Attaque d'arme au corps à corps ou à distance : +4 au toucher, allonge 1,50 m ou portée 9/36 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants, ou 9 (2d6 + 2) dégâts perforants s'il est agrandi.
+[A] Invisibilité (recharge après un repos court ou long) :: Le duergar devient magiquement invisible jusqu'à ce qu'il attaque, lance un sort ou utilise son agrandissement, ou jusqu'à ce que sa concentration soit rompue, pendant 1 heure au maximum (comme s'il se concentrait sur un sort). L'équipement qu'il porte est invisible avec lui.
+### Dust Mephit => Méphite de poussière
+[T] Explosion mortelle :: Quand le méphite meurt, il explose en un nuage de poussière. Chaque créature à 1,50 m ou moins de lui doit alors réussir un jet de sauvegarde de Constitution DD 10, sinon elle est aveuglée pendant 1 minute. Une créature aveuglée peut refaire le jet de sauvegarde à chacun de ses tours, mettant fin à l'effet en cas de réussite.
+[T] Incantation innée (1/jour) :: Le méphite peut lancer de façon innée le sort sommeil, sans avoir besoin de composantes matérielles. Sa caractéristique d'incantation innée est le Charisme.
+[A] Griffes :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 4 (1d4 + 2) dégâts tranchants.
+[A] Souffle aveuglant (recharge 6) :: Le méphite exhale un cône de poussière aveuglante de 4,50 m. Chaque créature dans la zone doit réussir un jet de sauvegarde de Dextérité DD 10, sinon elle est aveuglée pendant 1 minute. Une créature peut refaire le jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet en cas de réussite.
+[A] Variante : invocation de méphites (1/jour) :: Le méphite a 25 % de chances d'invoquer 1d4 méphites de son espèce. Un méphite invoqué apparaît dans un espace inoccupé à 18 m ou moins de son invocateur, agit comme son allié et ne peut pas invoquer d'autres méphites. Il reste 1 minute, jusqu'à ce que lui ou son invocateur meure, ou jusqu'à ce que son invocateur le renvoie par une action.
+### Eagle => Aigle
+[T] Vue aiguisée :: L'aigle a l'avantage aux tests de Sagesse (Perception) basés sur la vue.
+[A] Serres :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 4 (1d4 + 2) dégâts tranchants.
+### Elephant => Éléphant
+[T] Charge piétinante :: Si l'éléphant se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque d'encornement pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 12, sinon elle tombe à terre. Si la cible est à terre, l'éléphant peut effectuer contre elle une attaque de piétinement par une action bonus.
+[A] Encornement :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une cible. Touché : 19 (3d8 + 6) dégâts perforants.
+[A] Piétinement :: Attaque d'arme au corps à corps : +8 au toucher, allonge 1,50 m, une créature à terre. Touché : 22 (3d10 + 6) dégâts contondants.
+### Elk => Élan
+[T] Charge :: Si l'élan se déplace d'au moins 6 m en ligne droite vers une cible puis la touche avec une attaque de bélier pendant le même tour, la cible subit 7 (2d6) dégâts supplémentaires. Si la cible est une créature, elle doit réussir un jet de sauvegarde de Force DD 13, sinon elle tombe à terre.
+[A] Bélier :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts contondants.
+[A] Sabots :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une créature à terre. Touché : 8 (2d4 + 3) dégâts contondants.
+### Ettercap => Ettercap
+[T] Pattes d'araignée :: L'ettercap peut escalader les surfaces difficiles, y compris au plafond la tête en bas, sans avoir à faire de test de caractéristique.
+[T] Sens de la toile :: Tant qu'il est en contact avec une toile, l'ettercap connaît la position exacte de toute autre créature en contact avec la même toile.
+[T] Marche dans les toiles :: L'ettercap ignore les restrictions de déplacement dues aux toiles d'araignée.
+[A] Attaques multiples :: L'ettercap effectue deux attaques : une avec sa morsure et une avec ses griffes.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 6 (1d8 + 2) dégâts perforants plus 4 (1d8) dégâts de poison. La cible doit réussir un jet de sauvegarde de Constitution DD 11, sinon elle est empoisonnée pendant 1 minute. Elle peut refaire le jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet en cas de réussite.
+[A] Griffes :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 7 (2d4 + 2) dégâts tranchants.
+[A] Toile (recharge 5-6) :: Attaque d'arme à distance : +4 au toucher, portée 9/18 m, une créature de taille G ou inférieure. Touché : la créature est entravée par la toile. Par une action, la créature entravée peut effectuer un test de Force DD 11 et se libère de la toile en cas de réussite. L'effet prend fin si la toile est détruite. La toile a une CA de 10 et 5 points de vie, elle est vulnérable aux dégâts de feu et immunisée contre les dégâts contondants.
+[A] Variante : garrot de toile :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature de taille M ou P contre laquelle l'ettercap a l'avantage au jet d'attaque. Touché : 4 (1d4 + 2) dégâts contondants, et la cible est agrippée (DD 12 pour s'échapper). Tant que cette prise dure, la cible ne peut pas respirer, et l'ettercap a l'avantage aux jets d'attaque contre elle.
+### Ettin => Ettin
+[T] Deux têtes :: L'ettin a l'avantage aux tests de Sagesse (Perception) et aux jets de sauvegarde pour ne pas être aveuglé, charmé, assourdi, effrayé, étourdi ou rendu inconscient.
+[T] Vigilant :: Quand l'une des têtes de l'ettin dort, l'autre est éveillée.
+[A] Attaques multiples :: L'ettin effectue deux attaques : une avec sa hache d'armes et une avec sa morgenstern.
+[A] Hache d'armes :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 14 (2d8 + 5) dégâts tranchants.
+[A] Morgenstern :: Attaque d'arme au corps à corps : +7 au toucher, allonge 1,50 m, une cible. Touché : 14 (2d8 + 5) dégâts perforants.
+### Flying Snake => Serpent volant
+[T] Vol rasant :: Le serpent ne provoque pas d'attaque d'opportunité quand il sort en volant de l'allonge d'un ennemi.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât perforant plus 7 (3d4) dégâts de poison.
+### Flying Sword => Épée volante
+[T] Vulnérabilité à l'antimagie :: L'épée est neutralisée tant qu'elle se trouve dans un champ antimagie. Si elle est ciblée par une dissipation de la magie, l'épée doit réussir un jet de sauvegarde de Constitution contre le DD du jet de sauvegarde contre les sorts du lanceur, sinon elle tombe inconsciente pendant 1 minute.
+[T] Apparence trompeuse :: Tant que l'épée reste immobile et ne vole pas, elle est impossible à distinguer d'une épée ordinaire.
+[A] Épée longue :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d8 + 1) dégâts tranchants.

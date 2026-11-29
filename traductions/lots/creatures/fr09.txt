@@ -1,0 +1,115 @@
+### Rust Monster => Oxydeur
+[T] Odorat du fer :: L'oxydeur peut localiser précisément, à l'odeur, le métal ferreux situé à 9 m ou moins de lui.
+[T] Rouille :: Toute arme non magique en métal qui touche l'oxydeur se corrode. Après avoir infligé ses dégâts, l'arme subit un malus permanent et cumulatif de -1 aux jets de dégâts. Si ce malus atteint -5, l'arme est détruite. Une munition non magique en métal qui touche l'oxydeur est détruite après avoir infligé ses dégâts.
+[A] Morsure :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d8 + 1) dégâts perforants.
+[A] Antennes :: L'oxydeur corrode un objet non magique en métal ferreux qu'il peut voir à 1,50 m ou moins de lui. Si l'objet n'est ni porté ni transporté, le contact en détruit un cube de 30 cm de côté. Si l'objet est porté ou transporté par une créature, celle-ci peut effectuer un jet de sauvegarde de Dextérité DD 11 pour éviter le contact de l'oxydeur.
+Si l'objet touché est une armure ou un bouclier en métal porté ou transporté, il subit un malus permanent et cumulatif de -1 à la CA qu'il offre. Une armure réduite à une CA de 10, ou un bouclier dont le bonus tombe à +0, est détruit. Si l'objet touché est une arme en métal tenue en main, elle rouille comme décrit dans le trait Rouille.
+### Saber-Toothed Tiger => Tigre à dents de sabre
+[T] Odorat aiguisé :: Le tigre a l'avantage aux tests de Sagesse (Perception) basés sur l'odorat.
+[T] Bond :: Si le tigre se déplace d'au moins 6 m en ligne droite vers une créature puis la touche avec une attaque de griffe pendant le même tour, la cible doit réussir un jet de sauvegarde de Force DD 14, sinon elle tombe à terre. Si la cible est à terre, le tigre peut effectuer contre elle une attaque de morsure par une action bonus.
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 10 (1d10 + 5) dégâts perforants.
+[A] Griffe :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 12 (2d6 + 5) dégâts tranchants.
+### Sahuagin => Sahuagin
+[T] Frénésie sanguinaire :: Le sahuagin a l'avantage aux jets d'attaque au corps à corps contre toute créature qui n'a pas tous ses points de vie.
+[T] Amphibie limité :: Le sahuagin peut respirer dans l'air et dans l'eau, mais il doit être immergé au moins une fois toutes les 4 heures pour ne pas suffoquer.
+[T] Télépathie avec les requins :: Le sahuagin peut commander magiquement tout requin situé à 36 m ou moins de lui, grâce à une télépathie limitée.
+[A] Attaques multiples :: Le sahuagin effectue deux attaques au corps à corps : une avec sa morsure et une avec ses griffes ou sa lance.
+[A] Morsure :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 3 (1d4 + 1) dégâts perforants.
+[A] Griffes :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 3 (1d4 + 1) dégâts tranchants.
+[A] Lance :: Attaque d'arme au corps à corps ou à distance : +3 au toucher, allonge 1,50 m ou portée 6/18 m, une cible. Touché : 4 (1d6 + 1) dégâts perforants, ou 5 (1d8 + 1) dégâts perforants si elle est maniée à deux mains pour une attaque au corps à corps.
+### Satyr => Satyre
+[T] Résistance à la magie :: Le satyre a l'avantage aux jets de sauvegarde contre les sorts et autres effets magiques.
+[A] Bélier :: Attaque d'arme au corps à corps : +3 au toucher, allonge 1,50 m, une cible. Touché : 6 (2d4 + 1) dégâts contondants.
+[A] Épée courte :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts perforants.
+[A] Arc court :: Attaque d'arme à distance : +5 au toucher, portée 24/96 m, une cible. Touché : 6 (1d6 + 3) dégâts perforants.
+[A] Variante : flûte de Pan :: Berceuse apaisante. La créature s'endort et est inconsciente pendant 1 minute. L'effet prend fin si la créature subit des dégâts ou si quelqu'un utilise une action pour la secouer et la réveiller.
+### Scorpion => Scorpion
+[A] Dard :: Attaque d'arme au corps à corps : +2 au toucher, allonge 1,50 m, une créature. Touché : 1 dégât perforant, et la cible doit effectuer un jet de sauvegarde de Constitution DD 9 ; elle subit 4 (1d8) dégâts de poison en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+### Scout => Éclaireur
+[T] Ouïe et vue aiguisées :: L'éclaireur a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe ou la vue.
+[A] Attaques multiples :: L'éclaireur effectue deux attaques au corps à corps ou deux attaques à distance.
+[A] Épée courte :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.
+[A] Arc long :: Attaque d'arme à distance : +4 au toucher, portée 45/180 m, une cible. Touché : 6 (1d8 + 2) dégâts perforants.
+### Sea Hag => Guenaude marine
+[T] Amphibie :: La guenaude peut respirer dans l'air et dans l'eau.
+[T] Apparence horrifique :: Tout humanoïde qui commence son tour à 9 m ou moins de la guenaude et peut voir sa véritable forme doit effectuer un jet de sauvegarde de Sagesse DD 11. En cas d'échec, la créature est effrayée pendant 1 minute. Elle peut refaire le jet de sauvegarde à la fin de chacun de ses tours, avec le désavantage si la guenaude est dans sa ligne de vue, mettant fin à l'effet en cas de réussite. Si le jet d'une créature réussit ou si l'effet prend fin pour elle, la créature est immunisée contre l'apparence horrifique de la guenaude pendant 24 heures.
+Sauf si la cible est surprise ou si la véritable forme de la guenaude est révélée brusquement, la cible peut détourner les yeux et éviter le jet de sauvegarde initial. Jusqu'au début de son tour suivant, une créature qui détourne les yeux a le désavantage aux jets d'attaque contre la guenaude.
+[T] Assemblée de guenaudes :: Quand les guenaudes doivent travailler ensemble, elles forment des assemblées, malgré leur nature égoïste. Une assemblée réunit des guenaudes de n'importe quel type, toutes égales au sein du groupe. Chacune continue pourtant de désirer plus de pouvoir personnel.
+Une assemblée compte trois guenaudes, afin que la troisième puisse trancher les disputes entre les deux autres. Si plus de trois guenaudes se retrouvent ensemble, par exemple quand deux assemblées entrent en conflit, il en résulte généralement le chaos.
+[T] Incantation partagée (assemblée uniquement) :: Tant que les trois membres d'une assemblée de guenaudes se trouvent à 9 m ou moins les unes des autres, chacune peut lancer les sorts suivants de la liste de sorts de magicien, mais elles doivent se partager les emplacements de sorts :
+
+• Niveau 1 (4 emplacements) : identification, rayon empoisonné
+• Niveau 2 (3 emplacements) : immobilisation de personne, localisation d'objet
+• Niveau 3 (3 emplacements) : malédiction, contresort, éclair
+• Niveau 4 (3 emplacements) : assassin imaginaire, métamorphose
+• Niveau 5 (2 emplacements) : contact avec les plans, scrutation
+• Niveau 6 (1 emplacement) : mauvais œil
+
+Pour lancer ces sorts, chaque guenaude est une lanceuse de sorts de niveau 12 qui utilise l'Intelligence comme caractéristique d'incantation. Le DD du jet de sauvegarde contre ces sorts est égal à 12 + le modificateur d'Intelligence de la guenaude, et le bonus d'attaque avec un sort est égal à 4 + son modificateur d'Intelligence.
+[T] Œil de guenaude (assemblée uniquement) :: Une assemblée de guenaudes peut fabriquer un objet magique appelé œil de guenaude : un véritable œil recouvert de vernis, souvent monté sur un pendentif ou un autre objet à porter. L'œil est généralement confié à un serviteur pour qu'il le garde et le transporte. Une guenaude de l'assemblée peut utiliser une action pour voir ce que voit l'œil, s'il se trouve sur le même plan d'existence. Un œil de guenaude a une CA de 10, 1 point de vie et une vision dans le noir dans un rayon de 18 m. S'il est détruit, chaque membre de l'assemblée subit 3d10 dégâts psychiques et est aveuglé pendant 24 heures.
+Une assemblée ne peut posséder qu'un seul œil de guenaude à la fois, et en créer un nouveau exige que ses trois membres accomplissent un rituel. Le rituel dure 1 heure, et les guenaudes ne peuvent pas l'accomplir si elles sont aveuglées. Si elles font quoi que ce soit d'autre pendant le rituel, elles doivent recommencer.
+[A] Griffes :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 10 (2d6 + 3) dégâts tranchants.
+[A] Regard mortel :: La guenaude cible une créature effrayée qu'elle peut voir à 9 m ou moins d'elle. Si la cible peut voir la guenaude, elle doit réussir un jet de sauvegarde de Sagesse DD 11 contre cette magie, sinon elle tombe à 0 point de vie.
+[A] Apparence illusoire :: La guenaude se couvre, ainsi que tout ce qu'elle porte, d'une illusion magique qui lui donne l'apparence d'une créature laide de forme humanoïde et de taille similaire. L'effet prend fin si la guenaude y met fin par une action bonus ou si elle meurt.
+Les changements produits par cet effet ne résistent pas à un examen physique. Par exemple, la guenaude peut sembler ne pas avoir de griffes, mais quelqu'un qui toucherait sa main pourrait les sentir. Sinon, une créature doit utiliser une action pour examiner visuellement l'illusion et réussir un test d'Intelligence (Investigation) DD 16 pour découvrir que la guenaude est déguisée.
+### Sea Horse => Hippocampe
+[T] Respiration aquatique :: L'hippocampe ne peut respirer que sous l'eau.
+### Shadow => Ombre
+[T] Amorphe :: L'ombre peut se déplacer à travers un espace large de 2,5 cm sans se faufiler.
+[T] Discrétion des ombres :: Dans une lumière faible ou dans les ténèbres, l'ombre peut utiliser l'action Se cacher par une action bonus. Son bonus de Discrétion passe aussi à +6.
+[T] Faiblesse au soleil :: À la lumière du soleil, l'ombre a le désavantage aux jets d'attaque, aux tests de caractéristique et aux jets de sauvegarde.
+[A] Absorption de force :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 9 (2d6 + 2) dégâts nécrotiques, et la valeur de Force de la cible diminue de 1d4. La cible meurt si sa Force tombe ainsi à 0. Sinon, la réduction dure jusqu'à ce que la cible termine un repos court ou long.
+Si un humanoïde non mauvais meurt de cette attaque, une nouvelle ombre se relève de son cadavre 1d4 heures plus tard.
+### Shrieker => Criard
+[T] Apparence trompeuse :: Tant que le criard reste immobile, il est impossible à distinguer d'un champignon ordinaire.
+[A] Cri :: Quand une lumière vive ou une créature se trouve à 9 m ou moins du criard, il émet un cri audible à 90 m ou moins de lui. Le criard continue de crier tant que la source du trouble reste à portée, puis pendant 1d4 de ses tours après son départ.
+### Silver Dragon Wyrmling => Dragonnet d'argent
+[A] Morsure :: Attaque d'arme au corps à corps : +6 au toucher, allonge 1,50 m, une cible. Touché : 9 (1d10 + 4) dégâts perforants.
+[A] Souffles (recharge 5-6) :: Le dragon utilise l'un des souffles suivants.
+Souffle de froid. Le dragon exhale un souffle glacé dans un cône de 4,50 m. Chaque créature dans la zone doit effectuer un jet de sauvegarde de Constitution DD 13 ; elle subit 18 (4d8) dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+Souffle paralysant. Le dragon exhale un gaz paralysant dans un cône de 4,50 m. Chaque créature dans la zone doit réussir un jet de sauvegarde de Constitution DD 13, sinon elle est paralysée pendant 1 minute. Une créature peut refaire le jet de sauvegarde à la fin de chacun de ses tours, mettant fin à l'effet en cas de réussite.
+### Skeleton => Squelette
+[A] Épée courte :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.
+[A] Arc court :: Attaque d'arme à distance : +4 au toucher, portée 24/96 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.
+### Specter => Spectre
+[T] Déplacement intangible :: Le spectre peut traverser les autres créatures et les objets comme s'il s'agissait d'un terrain difficile. Il subit 5 (1d10) dégâts de force s'il termine son tour à l'intérieur d'un objet.
+[T] Sensibilité au soleil :: À la lumière du soleil, le spectre a le désavantage aux jets d'attaque, ainsi qu'aux tests de Sagesse (Perception) basés sur la vue.
+[A] Absorption de vie :: Attaque de sort au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 10 (3d6) dégâts nécrotiques. La cible doit réussir un jet de sauvegarde de Constitution DD 10, sinon son maximum de points de vie est réduit d'un montant égal aux dégâts subis. Cette réduction dure jusqu'à ce que la créature termine un repos long. La cible meurt si cet effet réduit son maximum de points de vie à 0.
+### Spider => Araignée
+[T] Pattes d'araignée :: L'araignée peut escalader les surfaces difficiles, y compris au plafond la tête en bas, sans avoir à faire de test de caractéristique.
+[T] Sens de la toile :: Tant qu'elle est en contact avec une toile, l'araignée connaît la position exacte de toute autre créature en contact avec la même toile.
+[T] Marche dans les toiles :: L'araignée ignore les restrictions de déplacement dues aux toiles d'araignée.
+[A] Morsure :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une créature. Touché : 1 dégât perforant, et la cible doit réussir un jet de sauvegarde de Constitution DD 9, sinon elle subit 2 (1d4) dégâts de poison.
+### Sprite => Esprit follet
+[A] Épée longue :: Attaque d'arme au corps à corps : +2 au toucher, allonge 1,50 m, une cible. Touché : 1 dégât tranchant.
+[A] Arc court :: Attaque d'arme à distance : +6 au toucher, portée 12/48 m, une cible. Touché : 1 dégât perforant, et la cible doit réussir un jet de sauvegarde de Constitution DD 10, sinon elle est empoisonnée pendant 1 minute. Si le résultat de son jet de sauvegarde est de 5 ou moins, la cible empoisonnée tombe inconsciente pendant la même durée, ou jusqu'à ce qu'elle subisse des dégâts ou qu'une autre créature utilise une action pour la secouer.
+[A] Vision du cœur :: L'esprit follet touche une créature et connaît magiquement son état émotionnel du moment. Si la cible rate un jet de sauvegarde de Charisme DD 10, l'esprit follet connaît aussi son alignement. Les célestes, les fiélons et les morts-vivants ratent automatiquement ce jet de sauvegarde.
+[A] Invisibilité :: L'esprit follet devient magiquement invisible jusqu'à ce qu'il attaque ou lance un sort, ou jusqu'à ce que sa concentration prenne fin (comme s'il se concentrait sur un sort). L'équipement qu'il porte est invisible avec lui.
+### Spy => Espion
+[T] Ruse :: À chacun de ses tours, l'espion peut utiliser une action bonus pour effectuer l'action Foncer, Se désengager ou Se cacher.
+[T] Attaque sournoise (1/tour) :: L'espion inflige 7 (2d6) dégâts supplémentaires quand il touche une cible avec une attaque avec une arme et qu'il a l'avantage au jet d'attaque, ou quand la cible se trouve à 1,50 m d'un allié de l'espion qui n'est pas neutralisé et que l'espion n'a pas le désavantage au jet d'attaque.
+[A] Attaques multiples :: L'espion effectue deux attaques au corps à corps.
+[A] Épée courte :: Attaque d'arme au corps à corps : +4 au toucher, allonge 1,50 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.
+[A] Arbalète de poing :: Attaque d'arme à distance : +4 au toucher, portée 9/36 m, une cible. Touché : 5 (1d6 + 2) dégâts perforants.
+### Steam Mephit => Méphite de vapeur
+[T] Explosion mortelle :: Quand le méphite meurt, il explose en un nuage de vapeur. Chaque créature à 1,50 m ou moins du méphite doit réussir un jet de sauvegarde de Dextérité DD 10, sinon elle subit 4 (1d8) dégâts de feu.
+[T] Incantation innée (1/jour) :: Le méphite peut lancer de façon innée le sort flou, sans avoir besoin de composantes matérielles. Sa caractéristique d'incantation innée est le Charisme.
+[A] Griffes :: Attaque d'arme au corps à corps : +2 au toucher, allonge 1,50 m, une créature. Touché : 2 (1d4) dégâts tranchants plus 2 (1d4) dégâts de feu.
+[A] Souffle de vapeur (recharge 6) :: Le méphite exhale un cône de vapeur brûlante de 4,50 m. Chaque créature dans la zone doit réussir un jet de sauvegarde de Dextérité DD 10 ; elle subit 4 (1d8) dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+[A] Variante : invocation de méphites (1/jour) :: Le méphite a 25 % de chances d'invoquer 1d4 méphites de son espèce. Un méphite invoqué apparaît dans un espace inoccupé à 18 m ou moins de son invocateur, agit comme son allié et ne peut pas invoquer d'autres méphites. Il reste 1 minute, jusqu'à ce que lui ou son invocateur meure, ou jusqu'à ce que son invocateur le renvoie par une action.
+### Stirge => Stirge
+[A] Absorption de sang :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une créature. Touché : 5 (1d4 + 3) dégâts perforants, et la stirge s'accroche à la cible. Tant qu'elle est accrochée, la stirge n'attaque pas. À la place, au début de chacun de ses tours, la cible perd 5 (1d4 + 3) points de vie à cause de la perte de sang.
+La stirge peut se décrocher en dépensant 1,50 m de son déplacement. Elle le fait après avoir absorbé 10 points de vie de sang ou si la cible meurt. N'importe quelle créature, y compris la cible, peut utiliser son action pour décrocher la stirge.
+### Succubus/Incubus => Succube/Incube
+[T] Lien télépathique :: Le fiélon ignore la limite de portée de sa télépathie quand il communique avec une créature qu'il a charmée. Les deux n'ont même pas besoin d'être sur le même plan d'existence.
+[T] Métamorphe :: Le fiélon peut utiliser son action pour se métamorphoser en un humanoïde de taille P ou M, ou reprendre sa véritable forme. Sans ailes, il perd sa vitesse de vol. À part sa taille et sa vitesse, ses statistiques sont identiques sous chaque forme. L'équipement qu'il porte n'est pas transformé. Il reprend sa véritable forme s'il meurt.
+[A] Griffe (forme de fiélon uniquement) :: Attaque d'arme au corps à corps : +5 au toucher, allonge 1,50 m, une cible. Touché : 6 (1d6 + 3) dégâts tranchants.
+[A] Charme :: Un humanoïde que le fiélon peut voir à 9 m ou moins de lui doit réussir un jet de sauvegarde de Sagesse DD 15, sinon il est charmé magiquement pendant 1 jour. La cible charmée obéit aux ordres verbaux ou télépathiques du fiélon. Si elle subit un préjudice ou reçoit un ordre suicidaire, elle peut refaire le jet de sauvegarde, mettant fin à l'effet en cas de réussite. Si la cible réussit son jet ou si l'effet prend fin pour elle, elle est immunisée contre le charme de ce fiélon pendant 24 heures.
+Le fiélon ne peut charmer qu'une seule cible à la fois. S'il en charme une autre, l'effet prend fin sur la précédente.
+[A] Baiser drainant :: Le fiélon embrasse une créature qu'il a charmée ou une créature consentante. La cible doit effectuer un jet de sauvegarde de Constitution DD 15 contre cette magie ; elle subit 32 (5d10 + 5) dégâts psychiques en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Le maximum de points de vie de la cible est réduit d'un montant égal aux dégâts subis. Cette réduction dure jusqu'à ce que la cible termine un repos long. La cible meurt si cet effet réduit son maximum de points de vie à 0.
+[A] Forme éthérée :: Le fiélon passe magiquement du plan Matériel au plan Éthéré, ou inversement.
+### Swarm of Bats => Nuée de chauves-souris
+[T] Écholocalisation :: La nuée ne peut pas utiliser sa vision aveugle si elle est assourdie.
+[T] Ouïe aiguisée :: La nuée a l'avantage aux tests de Sagesse (Perception) basés sur l'ouïe.
+[T] Nuée :: La nuée peut occuper l'espace d'une autre créature et inversement, et elle peut traverser toute ouverture assez grande pour une chauve-souris de taille TP. La nuée ne peut pas récupérer de points de vie ni obtenir de points de vie temporaires.
+[A] Morsures :: Attaque d'arme au corps à corps : +4 au toucher, allonge 0 m, une créature dans l'espace de la nuée. Touché : 5 (2d4) dégâts perforants, ou 2 (1d4) dégâts perforants si la nuée a la moitié de ses points de vie ou moins.
