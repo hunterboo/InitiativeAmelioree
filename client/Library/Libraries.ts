@@ -163,6 +163,16 @@ async function preloadStatBlocks(
   StatBlocks: Library<StatBlock>,
   settings: Settings
 ) {
+  // Initiative Améliorée : profils des règles de base servis par le serveur local
+  // (ogl_creatures.json), disponibles hors ligne.
+  try {
+    const response = await axios.get("/statblocks/");
+    const localListings: ListingMeta[] = response.data;
+    StatBlocks.AddListings(localListings, "server");
+  } catch (error) {
+    console.warn(`Problem loading local StatBlocks: ${error}`);
+  }
+
   const enabledSources = _.pickBy(
     settings.PreloadedStatBlockSources,
     isEnabled => isEnabled
@@ -185,6 +195,16 @@ async function preloadStatBlocks(
 }
 
 async function preloadSpells(Spells: Library<Spell>, settings: Settings) {
+  // Initiative Améliorée : sorts des règles de base servis par le serveur local
+  // (ogl_spells.json), disponibles hors ligne.
+  try {
+    const response = await axios.get("/spells/");
+    const localListings: ListingMeta[] = response.data;
+    Spells.AddListings(localListings, "server");
+  } catch (error) {
+    console.warn(`Problem loading local Spells: ${error}`);
+  }
+
   const enabledSources = _.pickBy(
     settings.PreloadedSpellSources,
     isEnabled => isEnabled

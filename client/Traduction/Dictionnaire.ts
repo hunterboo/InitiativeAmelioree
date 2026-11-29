@@ -94,6 +94,8 @@ export const Termes: Record<string, string> = {
   "Quick Add a Combatant without a Statblock": "Ajout rapide d'un combattant sans profil",
   "Add New": "Nouveau",
   "Filter...": "Filtrer…",
+  "Improved Initiative comes pre-loaded with statblocks from the": "Les profils préchargés proviennent de l'",
+  ". Visit the Content tab on the Settings pane to configure preloaded content.": ". L'onglet Contenu des réglages permet de choisir le contenu préchargé.",
   "Open5e API": "API Open5e",
   "Unexpected error": "Erreur inattendue",
   "Casting Time:": "Temps d'incantation :",
