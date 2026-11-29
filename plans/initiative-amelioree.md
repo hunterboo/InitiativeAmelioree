@@ -31,4 +31,13 @@ d'Improved Initiative, risque de compilation minimal).
 - [x] Mécanisme de traduction côté serveur (`traductions/*.fr.json`, identifiants stables, recherche FR/EN).
 - [x] Monstres FP 0 à 4 : 205 fiches (lots contrôlés automatiquement).
 - [ ] Monstres FP 5 et plus (112 fiches).
-- [ ] Sorts (319 fiches).
+- [x] Sorts de niveau 0 à 4 : 200 fiches (`traductions/sorts.fr.json`, lots contrôlés automatiquement).
+- [ ] Sorts de niveau 5 et plus (119 fiches).
+- [x] Liens vers les sorts compatibles avec les noms accentués (`concatenatedStringRegex`).
+
+## Étape 4 : livres de consultation
+
+- [x] Livre des monstres et Livre des sorts en bas du menu (`client/Livres/`) : liste à gauche, fiche en
+  grand à la place des colonnes de combat, aucun ajout à la rencontre. Un sort cliqué dans une fiche
+  s'ouvre dans le Livre des sorts.
+- [ ] Validation à l'écran.

@@ -34,6 +34,18 @@ Le voyant indique l'état : gris = arrêté, orange = démarrage, vert = local, 
   navigateur comme deux sites différents. Utilisez toujours la même adresse sur un appareil donné, et
   passez par **Settings > Account > Export / Import** pour transférer vos données.
 
+## Livre des monstres et Livre des sorts
+
+En bas du menu de gauche, sous un séparateur, deux livres de consultation :
+
+- **Livre des monstres** : la liste des créatures (même filtre et mêmes regroupements que « Ajouter des
+  combattants ») ; un clic sur un monstre affiche sa fiche en grand, sans l'ajouter au combat.
+- **Livre des sorts** : même principe pour les sorts.
+
+Dans une fiche, un clic sur un nom de sort ouvre ce sort dans le Livre des sorts, et un clic sur une
+formule de dés lance les dés. La rencontre continue en arrière-plan : cliquer de nouveau sur le livre
+(ou sur la croix) revient au combat.
+
 ## Traduction de l'interface
 
 Les libellés de l'interface sont dans **`client/Traduction/Dictionnaire.ts`** : texte anglais à gauche,
@@ -48,3 +60,5 @@ Un texte resté en anglais n'a pas encore d'entrée : il suffit d'en ajouter une
   Les monstres et sorts OGL intégrés restent disponibles.
 - Le serveur écoute sur l'adresse choisie par le lanceur (variable `HOST`).
 - L'interface est traduite en français ; la bannière d'abonnement et le bouton Patreon sont masqués.
+- Monstres de FP 0 à 4 et sorts de niveau 0 à 4 traduits en français (voir `traductions/LISEZ-MOI.md`).
+- Livre des monstres et Livre des sorts (consultation).

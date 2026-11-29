@@ -27,7 +27,7 @@ interface LibraryReferencePaneProps<T extends Listable> {
   ) => JSX.Element;
   listingGroups: ListingGroup[];
   addNewText?: string;
-  addNewItem: () => void;
+  addNewItem?: () => void;
   renderPreview: (item: T, isLoading: boolean) => JSX.Element;
   showPreloadInfo?: boolean;
   showSortControl?: boolean;
@@ -176,14 +176,16 @@ export class LibraryReferencePane<T extends Listable> extends React.Component<
             </li>
           )}
         </ul>
-        <div className="buttons">
-          <Button
-            text={this.props.addNewText || "Add New"}
-            additionalClassNames="new"
-            fontAwesomeIcon="plus"
-            onClick={this.props.addNewItem}
-          />
-        </div>
+        {this.props.addNewItem && (
+          <div className="buttons">
+            <Button
+              text={this.props.addNewText || "Add New"}
+              additionalClassNames="new"
+              fontAwesomeIcon="plus"
+              onClick={this.props.addNewItem}
+            />
+          </div>
+        )}
         {previewVisible && (
           <Overlay
             handleMouseEvents={this.handlePreviewMouseEvent}

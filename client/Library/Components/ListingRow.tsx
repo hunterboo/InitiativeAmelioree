@@ -30,6 +30,8 @@ export interface ListingProps<T extends Listable> {
   extraButtons?: ExtraButton<T>[];
   showCount?: boolean;
   showSource?: boolean;
+  /** Entrée actuellement affichée dans un livre de consultation. */
+  selected?: boolean;
   /** Persists a rename and reports a recoverable result to the editor. */
   onRename?: (listing: Listing<T>, newName: string) => Promise<RenameResult>;
 }
@@ -93,7 +95,11 @@ export class ListingRow<T extends Listable> extends React.Component<
 
     const extraButtons = this.props.extraButtons || [];
     return (
-      <li className="c-listing">
+      <li
+        className={
+          this.props.selected ? "c-listing c-listing--choisi" : "c-listing"
+        }
+      >
         {this.state?.isRenaming ? (
           <InlineNameEditor
             name={listingName}

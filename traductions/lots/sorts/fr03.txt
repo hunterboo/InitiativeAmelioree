@@ -1,0 +1,117 @@
+### Entangle => Enchevêtrement
+Des herbes et des lianes agrippantes jaillissent du sol dans un carré de 6 mètres de côté partant d'un point à portée. Pour la durée du sort, ces plantes transforment le sol de la zone en terrain difficile.
+
+Une créature qui se trouve dans la zone lorsque vous lancez le sort doit réussir un jet de sauvegarde de Force ou être entravée par les plantes enchevêtrées jusqu'à la fin du sort. Une créature entravée par les plantes peut utiliser son action pour effectuer un test de Force contre le DD de sauvegarde de votre sort. En cas de réussite, elle se libère.
+
+Lorsque le sort prend fin, les plantes invoquées se flétrissent.
+
+### Expeditious Retreat => Repli expéditif
+Ce sort vous permet de vous déplacer à une vitesse incroyable. Lorsque vous lancez ce sort, puis par une action bonus à chacun de vos tours jusqu'à la fin du sort, vous pouvez effectuer l'action Foncer.
+
+### Faerie Fire => Lueurs féeriques
+Chaque objet situé dans un cube de 6 mètres d'arête à portée est souligné d'une lumière bleue, verte ou violette (au choix). Toute créature présente dans la zone au moment où le sort est lancé est également soulignée de lumière si elle échoue à un jet de sauvegarde de Dextérité. Pour la durée du sort, les objets et les créatures affectés émettent une lumière faible dans un rayon de 3 mètres.
+
+Tout jet d'attaque contre une créature ou un objet affecté a un avantage si l'attaquant peut le voir, et la créature ou l'objet affecté ne peut pas bénéficier de l'invisibilité.
+
+### False Life => Simulacre de vie
+M: une petite quantité d'alcool ou d'eau-de-vie
+Vous fortifiant d'un simulacre nécromantique de vie, vous gagnez 1d4+4 points de vie temporaires pour la durée du sort.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, vous gagnez 5 points de vie temporaires supplémentaires par niveau d'emplacement au-delà du niveau 1.
+
+### Feather Fall => Feuille morte
+M: une plume blanche ou un cœur de poule
+Réaction, que vous prenez lorsque vous ou une créature située à 18 mètres ou moins de vous tombez. Choisissez jusqu'à cinq créatures en train de tomber à portée. La vitesse de chute d'une créature est ralentie à 18 mètres par round jusqu'à la fin du sort. Si la créature atterrit avant la fin du sort, elle ne subit aucun dégât de chute et peut se recevoir sur ses pieds, et le sort prend fin pour cette créature.
+
+### Find Familiar => Appel de familier
+M: 10 po de charbon de bois, d'encens et d'herbes qui doivent être consumés par le feu dans un brasero en laiton
+Vous obtenez les services d'un familier, un esprit qui prend la forme animale de votre choix : chauve-souris, chat, crabe, grenouille (crapaud), faucon, lézard, pieuvre, chouette, serpent venimeux, poisson (piranha), rat, corbeau, hippocampe, araignée ou belette. Apparaissant dans un espace inoccupé à portée, le familier a les statistiques de la forme choisie, mais c'est un céleste, une fée ou un fiélon (au choix) plutôt qu'une bête.
+
+Votre familier agit indépendamment de vous, mais il obéit toujours à vos ordres. En combat, il lance sa propre initiative et agit lors de son propre tour. Un familier ne peut pas attaquer, mais il peut effectuer normalement d'autres actions.
+
+Lorsque le familier tombe à 0 point de vie, il disparaît sans laisser de forme physique. Il réapparaît lorsque vous lancez de nouveau ce sort. Tant que votre familier se trouve à 30 mètres ou moins de vous, vous pouvez communiquer avec lui par télépathie. De plus, par une action, vous pouvez voir par les yeux de votre familier et entendre ce qu'il entend jusqu'au début de votre prochain tour, en bénéficiant de ses éventuels sens particuliers. Pendant ce temps, vous êtes sourd et aveugle en ce qui concerne vos propres sens.
+
+Par une action, vous pouvez congédier temporairement votre familier. Il disparaît dans une dimension de poche où il attend que vous l'appeliez. Vous pouvez aussi le congédier définitivement. Par une action, tant qu'il est temporairement congédié, vous pouvez le faire réapparaître dans n'importe quel espace inoccupé situé à 9 mètres ou moins de vous.
+
+Vous ne pouvez pas avoir plus d'un familier à la fois. Si vous lancez ce sort alors que vous avez déjà un familier, vous lui faites plutôt adopter une nouvelle forme. Choisissez l'une des formes de la liste ci-dessus. Votre familier se transforme en la créature choisie.
+
+Enfin, lorsque vous lancez un sort dont la portée est le contact, votre familier peut transmettre le sort comme s'il l'avait lancé lui-même. Votre familier doit se trouver à 30 mètres ou moins de vous et doit utiliser sa réaction pour transmettre le sort lorsque vous le lancez. Si le sort nécessite un jet d'attaque, vous utilisez votre modificateur d'attaque pour ce jet.
+
+### Fog Cloud => Nappe de brouillard
+Vous créez une sphère de brouillard de 6 mètres de rayon centrée sur un point à portée. La sphère se répand en contournant les angles, et sa zone est une zone à visibilité nulle. Elle dure pour toute la durée du sort ou jusqu'à ce qu'un vent modéré ou plus fort (au moins 15 kilomètres par heure) la disperse.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, le rayon du brouillard augmente de 6 mètres par niveau d'emplacement au-delà du niveau 1.
+
+### Goodberry => Baies nourricières
+M: un brin de gui
+Jusqu'à dix baies apparaissent dans votre main, imprégnées de magie pour la durée du sort. Une créature peut utiliser son action pour manger une baie. Manger une baie rend 1 point de vie, et la baie fournit assez de nourriture pour sustenter une créature pendant une journée.
+
+Les baies perdent leur pouvoir si elles n'ont pas été consommées dans les 24 heures qui suivent l'incantation de ce sort.
+
+### Grease => Graisse
+M: un morceau de couenne de porc ou de beurre
+Une graisse glissante recouvre le sol dans un carré de 3 mètres de côté centré sur un point à portée et en fait un terrain difficile pour la durée du sort.
+
+Lorsque la graisse apparaît, chaque créature qui se tient dans sa zone doit réussir un jet de sauvegarde de Dextérité ou tomber à terre. Une créature qui entre dans la zone ou y termine son tour doit également réussir un jet de sauvegarde de Dextérité ou tomber à terre.
+
+### Guiding Bolt => Éclair traçant
+Un éclat de lumière file vers une créature de votre choix à portée. Faites une attaque de sort à distance contre la cible. En cas de réussite, la cible subit 4d6 dégâts radiants, et le prochain jet d'attaque effectué contre elle avant la fin de votre prochain tour a un avantage, grâce à la lumière faible et mystique qui scintille sur la cible jusque-là.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, les dégâts augmentent de 1d6 par niveau d'emplacement au-delà du niveau 1.
+
+### Healing Word => Mot de guérison
+Une créature de votre choix que vous pouvez voir à portée récupère un nombre de points de vie égal à 1d4 + le modificateur de votre caractéristique d'incantation. Ce sort n'a aucun effet sur les morts-vivants et les créatures artificielles.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, les soins augmentent de 1d4 par niveau d'emplacement au-delà du niveau 1.
+
+### Hellish Rebuke => Représailles infernales
+Vous pointez du doigt la créature qui vous a infligé des dégâts, et elle est un instant entourée de flammes infernales. La créature doit effectuer un jet de sauvegarde de Dextérité. Elle subit 2d10 dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, les dégâts augmentent de 1d10 par niveau d'emplacement au-delà du niveau 1.
+
+### Heroism => Héroïsme
+Une créature consentante que vous touchez est emplie de bravoure. Jusqu'à la fin du sort, la créature est immunisée contre l'état effrayé et gagne, au début de chacun de ses tours, un nombre de points de vie temporaires égal au modificateur de votre caractéristique d'incantation. Lorsque le sort prend fin, la cible perd les points de vie temporaires de ce sort qui lui restent.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 1.
+
+### Hideous Laughter => Fou rire
+M: de minuscules tartelettes et une plume agitée dans l'air
+Une créature de votre choix que vous pouvez voir à portée trouve tout hilarant et est prise d'un fou rire si ce sort l'affecte. La cible doit réussir un jet de sauvegarde de Sagesse ou tomber à terre, neutralisée et incapable de se relever pour la durée du sort. Une créature dont la valeur d'Intelligence est de 4 ou moins n'est pas affectée.
+
+À la fin de chacun de ses tours, et chaque fois qu'elle subit des dégâts, la cible peut effectuer un nouveau jet de sauvegarde de Sagesse. Elle a un avantage à ce jet s'il est déclenché par des dégâts. En cas de réussite, le sort prend fin.
+
+### Hunter's Mark => Marque du chasseur
+Vous choisissez une créature que vous pouvez voir à portée et la marquez mystiquement comme votre proie. Jusqu'à la fin du sort, vous infligez 1d6 dégâts supplémentaires à la cible chaque fois que vous la touchez avec une attaque d'arme, et vous avez un avantage à tous les tests de Sagesse (Perception) ou de Sagesse (Survie) effectués pour la trouver. Si la cible tombe à 0 point de vie avant la fin du sort, vous pouvez utiliser une action bonus lors d'un tour ultérieur pour marquer une nouvelle créature.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou 4, vous pouvez maintenir votre concentration sur le sort jusqu'à 8 heures. Avec un emplacement de niveau 5 ou supérieur, vous pouvez la maintenir jusqu'à 24 heures.
+
+### Identify => Identification
+M: une perle d'une valeur minimale de 100 po et une plume de chouette
+Vous choisissez un objet que vous devez toucher pendant toute l'incantation du sort. S'il s'agit d'un objet magique ou d'un autre objet imprégné de magie, vous apprenez ses propriétés et comment les utiliser, s'il nécessite un lien pour être utilisé, et combien de charges il possède, le cas échéant. Vous apprenez si des sorts affectent l'objet et lesquels. Si l'objet a été créé par un sort, vous apprenez quel sort l'a créé.
+
+Si vous touchez plutôt une créature pendant toute l'incantation, vous apprenez quels sorts l'affectent actuellement, le cas échéant.
+
+### Illusory Script => Écriture illusoire
+M: une encre à base de plomb d'une valeur minimale de 10 po, que le sort consume
+Vous écrivez sur un parchemin, du papier ou un autre support d'écriture adapté et l'imprégnez d'une puissante illusion qui dure pour toute la durée du sort.
+
+Pour vous et les créatures que vous désignez lorsque vous lancez le sort, l'écrit paraît normal, rédigé de votre main, et transmet le sens que vous lui avez donné en écrivant le texte. Pour tous les autres, l'écrit semble rédigé dans une écriture inconnue ou magique, inintelligible. Vous pouvez aussi faire en sorte que l'écrit semble être un message entièrement différent, rédigé d'une autre main et dans une autre langue, mais cette langue doit être l'une de celles que vous connaissez.
+
+Si le sort est dissipé, le texte d'origine et l'illusion disparaissent tous les deux.
+
+Une créature dotée de vision véritable peut lire le message caché.
+
+### Inflict Wounds => Blessure
+Faites une attaque de sort au corps à corps contre une créature à votre allonge. En cas de réussite, la cible subit 3d10 dégâts nécrotiques.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, les dégâts augmentent de 1d10 par niveau d'emplacement au-delà du niveau 1.
+
+### Jump => Saut
+M: une patte arrière de sauterelle
+Vous touchez une créature. La distance de saut de la créature est triplée jusqu'à la fin du sort.
+
+### Longstrider => Grande foulée
+M: une pincée de terre
+Vous touchez une créature. La vitesse de la cible augmente de 3 mètres jusqu'à la fin du sort.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 1.

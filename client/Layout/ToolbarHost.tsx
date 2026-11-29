@@ -14,6 +14,7 @@ export function ToolbarHost(props: { tracker: TrackerViewModel }) {
     tracker.CombatantCommander.HasOneSelected
   );
   const toolbarWide = useSubscription(tracker.ToolbarWide);
+  const livreOuvert = useSubscription(tracker.Livres.Ouvert);
 
   const commandsToHideById =
     encounterState === "active"
@@ -37,6 +38,8 @@ export function ToolbarHost(props: { tracker: TrackerViewModel }) {
       )}
       width={toolbarWide ? "wide" : "narrow"}
       showCombatantCommands={combatantSelected}
+      bookCommands={tracker.Livres.Commandes}
+      activeCommandId={livreOuvert && "livre-" + livreOuvert}
     />
   );
 }

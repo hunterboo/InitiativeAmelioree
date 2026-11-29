@@ -26,7 +26,13 @@ export function concatenatedStringRegex(strings: string[]): RegExp {
   if (allStrings.length === 0) {
     return new RegExp("a^");
   }
-  return new RegExp(`\\b(${allStrings.join("|")})\\b`, "gim");
+  // Initiative Améliorée : limites de mot qui tiennent compte des lettres
+  // accentuées (\b ne les reconnaît pas : « éclair traçant » ne serait pas trouvé)
+  const lettre = "[\\wÀ-ÖØ-öø-ÿŒœ]";
+  return new RegExp(
+    `(?<!${lettre})(${allStrings.join("|")})(?!${lettre})`,
+    "gim"
+  );
 }
 
 export function ParseJSONOrDefault<T>(json: string, defaultValue: T): T {

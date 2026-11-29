@@ -8,6 +8,8 @@ import { ToolbarHost } from "./ToolbarHost";
 import { LeftColumn } from "./LeftColumn";
 import { RightColumn } from "./RightColumn";
 import { LegacySynchronousLocalStore } from "../Utility/LegacySynchronousLocalStore";
+import { useSubscription } from "../Combatant/linkComponentToObservables";
+import { LivreDeReference } from "../Livres/LivreDeReference";
 
 export function ThreeColumnLayout(props: { tracker: TrackerViewModel }) {
   const [leftColumnWidth, setLeftColumnWidth] = useStoreBackedState(
@@ -20,6 +22,26 @@ export function ThreeColumnLayout(props: { tracker: TrackerViewModel }) {
     "rightColumnWidth",
     375
   );
+
+  const livreOuvert = useSubscription(props.tracker.Livres.Ouvert);
+
+  if (livreOuvert !== null) {
+    // Livre des monstres / des sorts : la fiche occupe la place
+    // de la liste des combattants et du combattant sélectionné.
+    return (
+      <>
+        <ToolbarHost tracker={props.tracker} />
+        <LivreDeReference
+          tracker={props.tracker}
+          livre={livreOuvert}
+          columnWidth={leftColumnWidth}
+          adjustColumnWidth={offset =>
+            setLeftColumnWidth(leftColumnWidth + offset)
+          }
+        />
+      </>
+    );
+  }
 
   return (
     <>

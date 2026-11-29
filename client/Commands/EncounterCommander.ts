@@ -26,7 +26,10 @@ export class EncounterCommander {
     this.tracker.PromptQueue.Add(prompt);
   };
 
-  public ShowLibraries = (): void => this.tracker.LibrariesVisible(true);
+  public ShowLibraries = (): void => {
+    this.tracker.Livres.Fermer();
+    this.tracker.LibrariesVisible(true);
+  };
   public HideLibraries = (): void => this.tracker.LibrariesVisible(false);
 
   public ToggleLibraryManager = (): void => this.tracker.ToggleLibraryManager();

@@ -7,6 +7,8 @@ interface ToolbarProps {
   combatantCommands: Command[];
   width: "narrow" | "wide";
   showCombatantCommands: boolean;
+  bookCommands?: Command[];
+  activeCommandId?: string | null;
 }
 
 export function Toolbar(props: ToolbarProps) {
@@ -30,11 +32,17 @@ export function Toolbar(props: ToolbarProps) {
   const className = `c-toolbar s-${props.width}`;
 
   const toCommandButton = (c: Command) => (
-    <CommandButton key={c.Id} command={c} showLabel={props.width == "wide"} />
+    <CommandButton
+      key={c.Id}
+      command={c}
+      showLabel={props.width == "wide"}
+      active={c.Id === props.activeCommandId}
+    />
   );
 
   const encounterCommandButtons = props.encounterCommands.map(toCommandButton);
   const combatantCommandButtons = props.combatantCommands.map(toCommandButton);
+  const bookCommandButtons = (props.bookCommands || []).map(toCommandButton);
 
   const style: React.CSSProperties =
     props.width == "narrow" ? { width: widthStyle } : {};
@@ -45,6 +53,9 @@ export function Toolbar(props: ToolbarProps) {
         <div className="commands-encounter">{encounterCommandButtons}</div>
         {props.showCombatantCommands && (
           <div className="commands-combatant">{combatantCommandButtons}</div>
+        )}
+        {bookCommandButtons.length > 0 && (
+          <div className="commands-livres">{bookCommandButtons}</div>
         )}
       </div>
     </div>

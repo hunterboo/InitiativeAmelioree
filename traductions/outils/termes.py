@@ -268,6 +268,16 @@ M = [
  (r"^Initiative rewound to (.+)\.$", "Initiative ramenée à $1."),
  (r"^Round (\d+)$", "Round $1"),
  (r"^(\d+) XP$", "$1 XP"),
+ (r"^Challenge (\d+(?:/\d+)?)$", "Puissance $1"),
+ (r"^Level (\d+)$", "Niveau $1"),
  (r"^other combatants removed from encounter\.$", "autres combattants retirés de la rencontre."),
  (r"^Player View launched\. Encounter ID: (.+)$", "Vue des joueurs ouverte. Identifiant de la rencontre : $1"),
 ]
+
+# Bibliothèques : tri et regroupement
+T.update({
+ "Sorted by name": "Trié par nom", "Sorted by recently used": "Trié par utilisation récente",
+ "Grouped by Folder": "Regroupé par dossier", "Grouped by Challenge": "Regroupé par puissance",
+ "Grouped by Source": "Regroupé par source", "Grouped by Type": "Regroupé par type",
+ "Grouped by Level": "Regroupé par niveau",
+})

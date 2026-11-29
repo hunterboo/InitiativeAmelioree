@@ -1,0 +1,135 @@
+### Spare the Dying => Stabilisation
+Vous touchez une créature vivante qui a 0 point de vie. La créature devient stable. Ce sort n'a aucun effet sur les morts-vivants et les créatures artificielles.
+
+### Thaumaturgy => Thaumaturgie
+Vous manifestez un prodige mineur, signe d'un pouvoir surnaturel, à portée. Vous créez l'un des effets magiques suivants à portée.
+
+• Votre voix tonne jusqu'à trois fois plus fort que d'ordinaire pendant 1 minute.
+
+• Vous faites vaciller, s'intensifier, faiblir ou changer de couleur des flammes pendant 1 minute.
+
+• Vous provoquez des secousses inoffensives dans le sol pendant 1 minute.
+
+• Vous créez un son instantané provenant d'un point de votre choix à portée, comme un grondement de tonnerre, le cri d'un corbeau ou des murmures inquiétants.
+
+• Vous faites instantanément s'ouvrir brusquement ou claquer une porte ou une fenêtre non verrouillée.
+
+• Vous modifiez l'apparence de vos yeux pendant 1 minute.
+
+Si vous lancez ce sort plusieurs fois, vous pouvez avoir jusqu'à trois de ses effets d'une minute actifs en même temps, et vous pouvez mettre fin à l'un d'eux par une action.
+
+### True Strike => Coup au but
+Vous tendez la main et pointez du doigt une cible à portée. Votre magie vous donne un bref aperçu des défenses de la cible. Lors de votre prochain tour, vous avez un avantage à votre premier jet d'attaque contre la cible, à condition que ce sort n'ait pas pris fin.
+
+### Vicious Mockery => Moquerie cruelle
+Vous lancez un torrent d'insultes, mêlé d'enchantements subtils, à une créature que vous pouvez voir à portée. Si la cible peut vous entendre (sans forcément vous comprendre), elle doit réussir un jet de sauvegarde de Sagesse ou subir 1d4 dégâts psychiques et avoir un désavantage à son prochain jet d'attaque effectué avant la fin de son prochain tour.
+
+Les dégâts de ce sort augmentent de 1d4 lorsque vous atteignez le niveau 5 (2d4), le niveau 11 (3d4) et le niveau 17 (4d4).
+
+### Alarm => Alarme
+M: une minuscule clochette et un morceau de fil d'argent fin
+Vous placez une alarme contre les intrusions indésirables. Choisissez une porte, une fenêtre ou une zone à portée qui ne dépasse pas un cube de 6 mètres d'arête. Jusqu'à la fin du sort, une alarme vous prévient chaque fois qu'une créature de taille TP ou supérieure touche la zone protégée ou y pénètre. Lorsque vous lancez le sort, vous pouvez désigner des créatures qui ne déclencheront pas l'alarme. Vous choisissez aussi si l'alarme est mentale ou sonore.
+
+Une alarme mentale vous prévient par un tintement dans votre esprit si vous êtes à 1,5 kilomètre ou moins de la zone protégée. Ce tintement vous réveille si vous dormez.
+
+Une alarme sonore produit le son d'une clochette pendant 10 secondes, audible dans un rayon de 18 mètres.
+
+### Animal Friendship => Amitié avec les animaux
+M: un morceau de nourriture
+Ce sort vous permet de convaincre une bête que vous ne lui voulez aucun mal. Choisissez une bête que vous pouvez voir à portée. Elle doit vous voir et vous entendre. Si l'Intelligence de la bête est de 4 ou plus, le sort échoue. Sinon, la bête doit réussir un jet de sauvegarde de Sagesse ou être charmée par vous pour la durée du sort. Si vous ou l'un de vos compagnons blessez la cible, le sort prend fin.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, vous pouvez affecter une bête supplémentaire par niveau d'emplacement au-delà du niveau 1.
+
+### Bane => Fléau
+M: une goutte de sang
+Jusqu'à trois créatures de votre choix que vous pouvez voir à portée doivent effectuer un jet de sauvegarde de Charisme. Chaque fois qu'une cible qui a échoué à ce jet effectue un jet d'attaque ou un jet de sauvegarde avant la fin du sort, elle doit lancer un d4 et soustraire le résultat du jet d'attaque ou du jet de sauvegarde.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 1.
+
+### Bless => Bénédiction
+M: quelques gouttes d'eau bénite
+Vous bénissez jusqu'à trois créatures de votre choix à portée. Chaque fois qu'une cible effectue un jet d'attaque ou un jet de sauvegarde avant la fin du sort, elle peut lancer un d4 et ajouter le résultat au jet d'attaque ou au jet de sauvegarde.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 1.
+
+### Burning Hands => Mains brûlantes
+Alors que vous tenez vos mains pouces joints et doigts écartés, une mince nappe de flammes jaillit du bout de vos doigts tendus. Chaque créature se trouvant dans un cône de 4,50 mètres doit effectuer un jet de sauvegarde de Dextérité. Une créature subit 3d6 dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Le feu embrase tous les objets inflammables de la zone qui ne sont ni portés ni transportés.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, les dégâts augmentent de 1d6 par niveau d'emplacement au-delà du niveau 1.
+
+### Charm Person => Charme-personne
+Vous tentez de charmer un humanoïde que vous pouvez voir à portée. Il doit effectuer un jet de sauvegarde de Sagesse, avec un avantage si vous ou vos compagnons le combattez. S'il échoue, il est charmé par vous jusqu'à la fin du sort ou jusqu'à ce que vous ou vos compagnons lui fassiez du mal. La créature charmée vous considère comme une connaissance amicale. Lorsque le sort prend fin, la créature sait qu'elle a été charmée par vous.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 1. Les créatures doivent se trouver à 9 mètres ou moins les unes des autres lorsque vous les ciblez.
+
+### Color Spray => Couleurs dansantes
+M: une pincée de poudre ou de sable coloré en rouge, jaune et bleu
+Un éblouissant éventail de lumières colorées et clignotantes jaillit de votre main. Lancez 6d10 : le total correspond au nombre de points de vie de créatures que ce sort peut affecter. Les créatures situées dans un cône de 4,50 mètres partant de vous sont affectées dans l'ordre croissant de leurs points de vie actuels (sans tenir compte des créatures inconscientes et de celles qui ne peuvent pas voir).
+
+En commençant par la créature qui a le moins de points de vie actuels, chaque créature affectée par ce sort est aveuglée jusqu'à la fin du sort. Soustrayez les points de vie de chaque créature du total avant de passer à la créature suivante dans l'ordre croissant. Les points de vie d'une créature doivent être inférieurs ou égaux au total restant pour qu'elle soit affectée.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, lancez 2d10 supplémentaires par niveau d'emplacement au-delà du niveau 1.
+
+### Command => Injonction
+Vous prononcez un ordre d'un seul mot à une créature que vous pouvez voir à portée. La cible doit réussir un jet de sauvegarde de Sagesse ou suivre l'ordre lors de son prochain tour. Le sort n'a aucun effet si la cible est un mort-vivant, si elle ne comprend pas votre langue ou si votre ordre lui est directement nuisible.
+
+Voici quelques ordres courants et leurs effets. Vous pouvez donner un ordre différent de ceux décrits ici. Dans ce cas, le MD détermine comment la cible se comporte. Si la cible ne peut pas suivre votre ordre, le sort prend fin.
+
+Approche : la cible se déplace vers vous par le chemin le plus court et le plus direct, et termine son tour si elle arrive à 1,50 mètre ou moins de vous.
+
+Lâche : la cible lâche ce qu'elle tient, puis termine son tour.
+
+Fuis : la cible passe son tour à s'éloigner de vous par le moyen le plus rapide à sa disposition.
+
+Rampe : la cible tombe à terre, puis termine son tour.
+
+Halte : la cible ne se déplace pas et n'effectue aucune action. Une créature volante reste en l'air, à condition d'en être capable. Si elle doit se déplacer pour rester en l'air, elle vole sur la distance minimale nécessaire pour y rester.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, vous pouvez affecter une créature supplémentaire par niveau d'emplacement au-delà du niveau 1. Les créatures doivent se trouver à 9 mètres ou moins les unes des autres lorsque vous les ciblez.
+
+### Comprehend Languages => Compréhension des langues
+M: une pincée de suie et de sel
+Pour la durée du sort, vous comprenez le sens littéral de toute langue parlée que vous entendez. Vous comprenez également toute langue écrite que vous voyez, mais vous devez toucher la surface sur laquelle les mots sont écrits. Il faut environ 1 minute pour lire une page de texte.
+
+Ce sort ne déchiffre pas les messages secrets d'un texte ni les glyphes, comme un sceau arcanique, qui ne font pas partie d'une langue écrite.
+
+### Create or Destroy Water => Création ou destruction d'eau
+M: une goutte d'eau pour créer de l'eau, ou quelques grains de sable pour la détruire
+Vous créez ou détruisez de l'eau.
+
+Création d'eau : vous créez jusqu'à 40 litres d'eau propre à portée, dans un récipient ouvert. Vous pouvez aussi faire tomber l'eau en pluie dans un cube de 9 mètres d'arête à portée, ce qui éteint les flammes exposées dans la zone.
+
+Destruction d'eau : vous détruisez jusqu'à 40 litres d'eau dans un récipient ouvert à portée. Vous pouvez aussi détruire le brouillard dans un cube de 9 mètres d'arête à portée.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, vous créez ou détruisez 40 litres d'eau supplémentaires, ou l'arête du cube augmente de 1,50 mètre, par niveau d'emplacement au-delà du niveau 1.
+
+### Cure Wounds => Soins
+Une créature que vous touchez récupère un nombre de points de vie égal à 1d8 + le modificateur de votre caractéristique d'incantation. Ce sort n'a aucun effet sur les morts-vivants et les créatures artificielles.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 2 ou supérieur, les soins augmentent de 1d8 par niveau d'emplacement au-delà du niveau 1.
+
+### Detect Evil and Good => Détection du mal et du bien
+Pour la durée du sort, vous savez s'il y a une aberration, un céleste, un élémentaire, une fée, un fiélon ou un mort-vivant à 9 mètres ou moins de vous, ainsi que l'emplacement de la créature. De même, vous savez s'il y a, à 9 mètres ou moins de vous, un lieu ou un objet qui a été consacré ou profané par la magie. Le sort peut traverser la plupart des obstacles, mais il est bloqué par 30 centimètres de pierre, 2,5 centimètres de métal ordinaire, une mince feuille de plomb ou 90 centimètres de bois ou de terre.
+
+### Detect Magic => Détection de la magie
+Pour la durée du sort, vous percevez la présence de magie à 9 mètres ou moins de vous. Si vous percevez ainsi de la magie, vous pouvez utiliser votre action pour voir une faible aura autour de toute créature ou de tout objet visible de la zone qui porte de la magie, et vous apprenez son école de magie, le cas échéant.
+
+Le sort peut traverser la plupart des obstacles, mais il est bloqué par 30 centimètres de pierre, 2,5 centimètres de métal ordinaire, une mince feuille de plomb ou 90 centimètres de bois ou de terre.
+
+### Detect Poison and Disease => Détection du poison et des maladies
+M: une feuille d'if
+Pour la durée du sort, vous percevez la présence et l'emplacement des poisons, des créatures venimeuses et des maladies à 9 mètres ou moins de vous. Vous identifiez également, dans chaque cas, le type de poison, de créature venimeuse ou de maladie.
+
+Le sort peut traverser la plupart des obstacles, mais il est bloqué par 30 centimètres de pierre, 2,5 centimètres de métal ordinaire, une mince feuille de plomb ou 90 centimètres de bois ou de terre.
+
+### Disguise Self => Déguisement
+Vous modifiez votre apparence, y compris celle de vos vêtements, de votre armure, de vos armes et des autres affaires que vous portez sur vous, jusqu'à la fin du sort ou jusqu'à ce que vous utilisiez votre action pour y mettre fin. Vous pouvez paraître 30 centimètres plus petit ou plus grand, et sembler mince, gros ou entre les deux. Vous ne pouvez pas changer de morphologie : vous devez adopter une forme qui a la même disposition de membres. Pour le reste, l'étendue de l'illusion est à votre discrétion.
+
+Les changements opérés par ce sort ne résistent pas à un examen physique. Par exemple, si vous ajoutez un chapeau à votre tenue, les objets traversent le chapeau, et quiconque le touche ne sentira rien ou sentira votre tête et vos cheveux. Si vous paraissez plus mince que vous ne l'êtes, la main de quelqu'un qui tend le bras pour vous toucher vous heurtera alors qu'elle semble encore être dans le vide.
+
+Pour se rendre compte que vous êtes déguisé, une créature peut utiliser son action pour examiner votre apparence et doit réussir un test d'Intelligence (Investigation) contre le DD de sauvegarde de votre sort.
+
+### Divine Favor => Faveur divine
+Votre prière vous imprègne d'un rayonnement divin. Jusqu'à la fin du sort, vos attaques avec une arme infligent 1d4 dégâts radiants supplémentaires lorsqu'elles touchent.

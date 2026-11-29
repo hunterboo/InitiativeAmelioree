@@ -3,19 +3,6 @@ import { Spell } from "../../../common/Spell";
 import { TextEnricherContext } from "../../TextEnricher/TextEnricher";
 import { LoadingIndicator } from "../../Components/LoadingIndicator";
 
-const numberSuffixes = [
-  "0th",
-  "1st",
-  "2nd",
-  "3rd",
-  "4th",
-  "5th",
-  "6th",
-  "7th",
-  "8th",
-  "9th"
-];
-
 export function SpellDetails(props: { Spell: Spell; isLoading?: boolean }) {
   const textEnricher = React.useContext(TextEnricherContext);
   if (props.isLoading) {
@@ -76,15 +63,12 @@ export function SpellDetails(props: { Spell: Spell; isLoading?: boolean }) {
   );
 }
 
+// Initiative Améliorée : « Niveau 2 - évocation (rituel) », « Sort mineur - évocation »
 function getSpellType(spell: Spell) {
-  const ritual = spell.Ritual ? " (ritual)" : "";
+  const ritual = spell.Ritual ? " (rituel)" : "";
+  const school = (spell.School || "").toLocaleLowerCase();
   if (spell.Level === 0) {
-    return `${spell.School} cantrip${ritual}`;
+    return `Sort mineur - ${school}${ritual}`;
   }
-  const numberSuffix = numberSuffixes[spell.School];
-  if (numberSuffix) {
-    return `${numberSuffix}-level ${spell.School}${ritual}`;
-  }
-
-  return `Level ${spell.Level} ${spell.School}${ritual}`;
+  return `Niveau ${spell.Level} - ${school}${ritual}`;
 }

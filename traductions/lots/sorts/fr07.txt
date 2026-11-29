@@ -1,0 +1,152 @@
+### Spider Climb => Pattes d'araignée
+M: une goutte de bitume et une araignée
+Jusqu'à la fin du sort, une créature consentante que vous touchez gagne la capacité de se déplacer verticalement, vers le haut, vers le bas et en travers de surfaces verticales, ainsi que la tête en bas le long des plafonds, tout en gardant les mains libres. La cible gagne également une vitesse d'escalade égale à sa vitesse au sol.
+
+### Spike Growth => Croissance d'épines
+M: sept épines acérées ou sept petites brindilles taillées en pointe
+Le sol, dans un rayon de 6 mètres centré sur un point à portée, se tord et se hérisse de pointes et d'épines dures. La zone devient un terrain difficile pour la durée du sort. Lorsqu'une créature entre dans la zone ou s'y déplace, elle subit 2d4 dégâts perforants par tranche de 1,50 mètre parcourue.
+
+La transformation du sol est camouflée pour paraître naturelle. Toute créature qui ne peut pas voir la zone au moment où le sort est lancé doit réussir un test de Sagesse (Perception) contre le DD de sauvegarde de votre sort pour reconnaître le terrain comme dangereux avant d'y entrer.
+
+### Spiritual Weapon => Arme spirituelle
+Vous créez à portée une arme spectrale flottante qui dure pour toute la durée du sort ou jusqu'à ce que vous lanciez de nouveau ce sort. Lorsque vous lancez le sort, vous pouvez effectuer une attaque de sort au corps à corps contre une créature située à 1,50 mètre ou moins de l'arme. En cas de réussite, la cible subit des dégâts de force égaux à 1d8 + le modificateur de votre caractéristique d'incantation.
+
+Par une action bonus lors de votre tour, vous pouvez déplacer l'arme de 6 mètres au maximum et répéter l'attaque contre une créature située à 1,50 mètre ou moins d'elle.
+
+L'arme peut prendre la forme de votre choix. Les clercs de divinités associées à une arme particulière (comme saint Cuthbert et sa masse d'armes, ou Thor et son marteau) donnent à l'effet de ce sort l'apparence de cette arme.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, les dégâts augmentent de 1d8 tous les deux niveaux d'emplacement au-delà du niveau 2.
+
+### Suggestion => Suggestion
+M: une langue de serpent et un morceau de rayon de miel ou une goutte d'huile douce
+Vous suggérez une ligne de conduite (limitée à une ou deux phrases) et influencez magiquement une créature que vous pouvez voir à portée et qui peut vous entendre et vous comprendre. Les créatures qui ne peuvent pas être charmées sont immunisées contre cet effet. La suggestion doit être formulée de manière à rendre la ligne de conduite raisonnable. Demander à la créature de se poignarder, de se jeter sur une lance, de s'immoler ou de commettre un autre acte manifestement nuisible met fin au sort.
+
+La cible doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec, elle suit de son mieux la ligne de conduite que vous avez décrite. La ligne de conduite suggérée peut se poursuivre pendant toute la durée du sort. Si l'activité suggérée peut être accomplie en moins de temps, le sort prend fin lorsque la cible a terminé ce qu'on lui a demandé.
+
+Vous pouvez aussi préciser des conditions qui déclencheront une activité particulière pendant la durée du sort. Par exemple, vous pouvez suggérer à une chevalière de donner son cheval de guerre au premier mendiant qu'elle rencontrera. Si la condition n'est pas remplie avant l'expiration du sort, l'activité n'est pas accomplie.
+
+Si vous ou l'un de vos compagnons infligez des dégâts à la cible, le sort prend fin.
+
+### Warding Bond => Lien de protection
+M: une paire d'anneaux de platine d'une valeur minimale de 50 po chacun, que vous et la cible devez porter pour toute la durée du sort
+Ce sort protège une créature consentante que vous touchez et crée un lien mystique entre vous et la cible jusqu'à la fin du sort. Tant que la cible se trouve à 18 mètres ou moins de vous, elle bénéficie d'un bonus de +1 à la CA et aux jets de sauvegarde, et elle a la résistance à tous les dégâts. Cependant, chaque fois qu'elle subit des dégâts, vous subissez le même montant de dégâts.
+
+Le sort prend fin si vous tombez à 0 point de vie, ou si vous et la cible êtes séparés de plus de 18 mètres. Il prend également fin si le sort est lancé de nouveau sur l'une des créatures liées. Vous pouvez aussi y mettre fin par une action.
+
+### Web => Toile d'araignée
+M: un bout de toile d'araignée
+Vous invoquez une masse de toiles épaisses et collantes en un point de votre choix à portée. Les toiles remplissent, à partir de ce point, un cube de 6 mètres d'arête pour la durée du sort. Les toiles constituent un terrain difficile et font de leur zone une zone à visibilité réduite.
+
+Si les toiles ne sont pas ancrées entre deux masses solides (comme des murs ou des arbres), ni étalées sur un sol, un mur ou un plafond, la toile invoquée s'effondre sur elle-même et le sort prend fin au début de votre prochain tour. Les toiles étalées sur une surface plane ont une épaisseur de 1,50 mètre.
+
+Chaque créature qui commence son tour dans les toiles ou qui y entre pendant son tour doit effectuer un jet de sauvegarde de Dextérité. En cas d'échec, la créature est entravée tant qu'elle reste dans les toiles ou jusqu'à ce qu'elle se libère.
+
+Une créature entravée par les toiles peut utiliser son action pour effectuer un test de Force contre le DD de sauvegarde de votre sort. En cas de réussite, elle n'est plus entravée.
+
+Les toiles sont inflammables. Tout cube de toiles de 1,50 mètre d'arête exposé au feu se consume en 1 round, infligeant 2d4 dégâts de feu à toute créature qui commence son tour dans le feu.
+
+### Zone of Truth => Zone de vérité
+Vous créez une zone magique qui protège contre la tromperie, dans une sphère de 4,50 mètres de rayon centrée sur un point de votre choix à portée. Jusqu'à la fin du sort, une créature qui entre dans la zone du sort pour la première fois lors d'un tour, ou qui y commence son tour, doit effectuer un jet de sauvegarde de Charisme. En cas d'échec, la créature ne peut pas mentir délibérément tant qu'elle se trouve dans la zone. Vous savez si chaque créature réussit ou échoue à son jet de sauvegarde.
+
+Une créature affectée a conscience du sort et peut donc éviter de répondre aux questions auxquelles elle répondrait normalement par un mensonge. Elle peut se montrer évasive dans ses réponses tant qu'elle reste dans les limites de la vérité.
+
+### Animate Dead => Animation des morts
+M: une goutte de sang, un morceau de chair et une pincée de poudre d'os
+Ce sort crée un serviteur mort-vivant. Choisissez à portée un tas d'ossements ou le cadavre d'un humanoïde de taille M ou P. Votre sort imprègne la cible d'une immonde parodie de vie et la relève sous la forme d'une créature morte-vivante. La cible devient un squelette si vous avez choisi des ossements, ou un zombi si vous avez choisi un cadavre (le MD dispose des statistiques de la créature).
+
+À chacun de vos tours, vous pouvez utiliser une action bonus pour donner mentalement un ordre à toute créature créée par ce sort si elle se trouve à 18 mètres ou moins de vous (si vous contrôlez plusieurs créatures, vous pouvez donner un ordre à n'importe lesquelles d'entre elles ou à toutes en même temps, en donnant le même ordre à chacune). Vous décidez de l'action que la créature effectuera et de l'endroit où elle se déplacera lors de son prochain tour, ou vous pouvez donner un ordre général, comme garder une salle ou un couloir particulier. Si vous ne donnez aucun ordre, la créature se contente de se défendre contre les créatures hostiles. Une fois l'ordre donné, la créature continue de le suivre jusqu'à ce que sa tâche soit accomplie.
+
+La créature est sous votre contrôle pendant 24 heures, après quoi elle cesse d'obéir aux ordres que vous lui avez donnés. Pour garder le contrôle de la créature pendant 24 heures de plus, vous devez lancer de nouveau ce sort sur elle avant la fin de la période de 24 heures en cours. Cette utilisation du sort réaffirme votre contrôle sur un maximum de quatre créatures que vous avez animées avec ce sort, au lieu d'en animer une nouvelle.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, vous animez deux créatures mortes-vivantes supplémentaires, ou réaffirmez votre contrôle sur deux créatures supplémentaires, par niveau d'emplacement au-delà du niveau 3. Chaque créature doit provenir d'un cadavre ou d'un tas d'ossements différent.
+
+### Beacon of Hope => Lueur d'espoir
+Ce sort confère espoir et vitalité. Choisissez un nombre quelconque de créatures à portée. Pour la durée du sort, chaque cible a un avantage aux jets de sauvegarde de Sagesse et aux jets de sauvegarde contre la mort, et récupère le nombre maximal de points de vie possible lors de tout soin.
+
+### Bestow Curse => Malédiction
+Vous touchez une créature, qui doit réussir un jet de sauvegarde de Sagesse ou être maudite pour la durée du sort. Lorsque vous lancez ce sort, choisissez la nature de la malédiction parmi les options suivantes.
+
+• Choisissez une caractéristique. Tant qu'elle est maudite, la cible a un désavantage aux tests de caractéristique et aux jets de sauvegarde effectués avec cette caractéristique.
+
+• Tant qu'elle est maudite, la cible a un désavantage aux jets d'attaque contre vous.
+
+• Tant qu'elle est maudite, la cible doit effectuer un jet de sauvegarde de Sagesse au début de chacun de ses tours. En cas d'échec, elle gaspille son action de ce tour à ne rien faire.
+
+• Tant que la cible est maudite, vos attaques et vos sorts lui infligent 1d8 dégâts nécrotiques supplémentaires.
+
+Un sort de délivrance des malédictions met fin à cet effet. Avec l'accord du MD, vous pouvez choisir un autre effet de malédiction, qui ne doit pas être plus puissant que ceux décrits ci-dessus. Le MD a le dernier mot sur l'effet d'une telle malédiction.
+
+Aux niveaux supérieurs : si vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, la durée devient « concentration, jusqu'à 10 minutes ». Avec un emplacement de niveau 5 ou supérieur, la durée est de 8 heures. Avec un emplacement de niveau 7 ou supérieur, la durée est de 24 heures. Avec un emplacement de niveau 9, le sort dure jusqu'à ce qu'il soit dissipé. Utiliser un emplacement de sort de niveau 5 ou supérieur donne une durée qui ne nécessite pas de concentration.
+
+### Blink => Clignotement
+Lancez un d20 à la fin de chacun de vos tours pendant la durée du sort. Sur un résultat de 11 ou plus, vous disparaissez de votre plan d'existence actuel et apparaissez dans le plan éthéré (le sort échoue et l'incantation est perdue si vous étiez déjà sur ce plan). Au début de votre prochain tour, ainsi qu'à la fin du sort si vous êtes dans le plan éthéré, vous revenez dans un espace inoccupé de votre choix que vous pouvez voir, à 3 mètres ou moins de l'espace d'où vous avez disparu. Si aucun espace inoccupé n'est disponible à cette distance, vous apparaissez dans l'espace inoccupé le plus proche (choisi au hasard si plusieurs espaces sont aussi proches). Vous pouvez mettre fin à ce sort par une action.
+
+Lorsque vous êtes dans le plan éthéré, vous pouvez voir et entendre le plan d'où vous venez, qui apparaît en nuances de gris, et vous ne pouvez rien voir au-delà de 18 mètres. Vous ne pouvez affecter et être affecté que par les autres créatures du plan éthéré. Les créatures qui ne s'y trouvent pas ne peuvent pas vous percevoir ni interagir avec vous, à moins d'en avoir la capacité.
+
+### Call Lightning => Appel de la foudre
+Un nuage d'orage apparaît sous la forme d'un cylindre de 3 mètres de haut et de 18 mètres de rayon, centré sur un point que vous pouvez voir à 30 mètres directement au-dessus de vous. Le sort échoue si vous ne pouvez pas voir de point dans les airs où le nuage d'orage pourrait apparaître (par exemple, si vous êtes dans une salle qui ne peut pas contenir le nuage).
+
+Lorsque vous lancez le sort, choisissez un point que vous pouvez voir à portée. Un éclair jaillit du nuage vers ce point. Chaque créature située à 1,50 mètre ou moins de ce point doit effectuer un jet de sauvegarde de Dextérité. Une créature subit 3d10 dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite. À chacun de vos tours jusqu'à la fin du sort, vous pouvez utiliser votre action pour faire de nouveau tomber la foudre de cette manière, sur le même point ou sur un autre.
+
+Si vous êtes en extérieur pendant un orage lorsque vous lancez ce sort, le sort vous donne le contrôle de l'orage existant au lieu d'en créer un nouveau. Dans ces conditions, les dégâts du sort augmentent de 1d10.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, les dégâts augmentent de 1d10 par niveau d'emplacement au-delà du niveau 3.
+
+### Clairvoyance => Clairvoyance
+M: un focaliseur d'une valeur minimale de 100 po, soit une corne ornée de joyaux pour l'ouïe, soit un œil de verre pour la vue
+Vous créez à portée un capteur invisible, dans un lieu qui vous est familier (un endroit que vous avez déjà visité ou vu) ou dans un lieu évident qui ne vous est pas familier (comme derrière une porte, au détour d'un angle ou dans un bosquet). Le capteur reste en place pour la durée du sort, et il ne peut être ni attaqué ni manipulé de quelque façon que ce soit.
+
+Lorsque vous lancez le sort, vous choisissez la vue ou l'ouïe. Vous pouvez utiliser le sens choisi à travers le capteur comme si vous étiez dans son espace. Par une action, vous pouvez passer de la vue à l'ouïe, et inversement.
+
+Une créature qui peut voir le capteur (comme une créature bénéficiant de détection de l'invisibilité ou de la vision véritable) voit un orbe lumineux et intangible de la taille de votre poing environ.
+
+### Conjure Animals => Invocation d'animaux
+Vous convoquez des esprits féeriques qui prennent la forme de bêtes et apparaissent dans des espaces inoccupés que vous pouvez voir à portée. Choisissez l'une des options suivantes pour déterminer ce qui apparaît.
+
+• Une bête de puissance 2 ou inférieure
+
+• Deux bêtes de puissance 1 ou inférieure
+
+• Quatre bêtes de puissance 1/2 ou inférieure
+
+• Huit bêtes de puissance 1/4 ou inférieure
+
+Chaque bête est également considérée comme une fée, et elle disparaît lorsqu'elle tombe à 0 point de vie ou lorsque le sort prend fin.
+
+Les créatures convoquées sont amicales envers vous et vos compagnons. Lancez l'initiative des créatures convoquées en tant que groupe, qui a ses propres tours. Elles obéissent à tous les ordres verbaux que vous leur donnez (aucune action requise de votre part). Si vous ne leur donnez aucun ordre, elles se défendent contre les créatures hostiles, mais n'effectuent aucune autre action. Le MD dispose des statistiques des créatures.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant certains emplacements de niveau supérieur, vous choisissez l'une des options de convocation ci-dessus, et davantage de créatures apparaissent : deux fois plus avec un emplacement de niveau 5, trois fois plus avec un emplacement de niveau 7 et quatre fois plus avec un emplacement de niveau 9.
+
+### Counterspell => Contresort
+Vous tentez d'interrompre une créature en train de lancer un sort. Si la créature lance un sort de niveau 3 ou inférieur, son sort échoue et n'a aucun effet. Si elle lance un sort de niveau 4 ou supérieur, effectuez un test de caractéristique avec votre caractéristique d'incantation. Le DD est égal à 10 + le niveau du sort. En cas de réussite, le sort de la créature échoue et n'a aucun effet.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, le sort interrompu n'a aucun effet si son niveau est inférieur ou égal au niveau de l'emplacement de sort utilisé.
+
+### Create Food and Water => Création de nourriture et d'eau
+Vous créez 22,5 kg de nourriture et 120 litres d'eau, sur le sol ou dans des récipients à portée, de quoi sustenter jusqu'à quinze humanoïdes ou cinq montures pendant 24 heures. La nourriture est fade mais nourrissante, et elle se gâte si elle n'est pas mangée au bout de 24 heures. L'eau est propre et ne se gâte pas.
+
+### Daylight => Lumière du jour
+Une sphère de lumière de 18 mètres de rayon se répand à partir d'un point de votre choix à portée. La sphère est emplie de lumière vive et émet une lumière faible sur 18 mètres supplémentaires.
+
+Si vous choisissez un point sur un objet que vous tenez, ou sur un objet qui n'est ni porté ni transporté, la lumière émane de l'objet et se déplace avec lui. Recouvrir entièrement l'objet affecté avec un objet opaque, comme un bol ou un heaume, bloque la lumière.
+
+Si une partie de la zone de ce sort chevauche une zone de ténèbres créée par un sort de niveau 2 ou inférieur, le sort qui a créé les ténèbres est dissipé.
+
+### Dispel Magic => Dissipation de la magie
+Choisissez une créature, un objet ou un effet magique à portée. Tout sort de niveau 3 ou inférieur affectant la cible prend fin. Pour chaque sort de niveau 4 ou supérieur affectant la cible, effectuez un test de caractéristique avec votre caractéristique d'incantation. Le DD est égal à 10 + le niveau du sort. En cas de réussite, le sort prend fin.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, vous mettez automatiquement fin aux effets d'un sort affectant la cible si le niveau de ce sort est inférieur ou égal au niveau de l'emplacement de sort utilisé.
+
+### Fear => Terreur
+M: une plume blanche ou un cœur de poule
+Vous projetez l'image illusoire des pires peurs d'une créature. Chaque créature située dans un cône de 9 mètres doit réussir un jet de sauvegarde de Sagesse ou lâcher ce qu'elle tient et être effrayée pour la durée du sort.
+
+Tant qu'elle est effrayée par ce sort, une créature doit effectuer l'action Foncer et s'éloigner de vous par le chemin le plus sûr à chacun de ses tours, à moins qu'elle n'ait nulle part où aller. Si la créature termine son tour à un endroit d'où elle n'a pas de ligne de vue sur vous, elle peut effectuer un jet de sauvegarde de Sagesse. En cas de réussite, le sort prend fin pour cette créature.
+
+### Fireball => Boule de feu
+M: une minuscule boule de guano de chauve-souris et de soufre
+Un trait lumineux jaillit de votre doigt pointé vers un point de votre choix à portée, puis s'épanouit dans un grondement sourd en une explosion de flammes. Chaque créature située dans une sphère de 6 mètres de rayon centrée sur ce point doit effectuer un jet de sauvegarde de Dextérité. Une cible subit 8d6 dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Le feu contourne les angles. Il embrase les objets inflammables de la zone qui ne sont ni portés ni transportés.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, les dégâts augmentent de 1d6 par niveau d'emplacement au-delà du niveau 3.

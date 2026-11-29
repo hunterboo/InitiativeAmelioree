@@ -259,6 +259,10 @@ export class LibrariesCommander {
   };
 
   public ReferenceSpell = (spellListing: Listing<Spell>): boolean => {
+    if (this.tracker.Livres.Ouvert() !== null) {
+      // Dans un livre, le sort s'ouvre dans le Livre des sorts
+      return this.tracker.Livres.ChoisirSort(spellListing);
+    }
     const prompt = SpellPrompt(spellListing);
     this.tracker.PromptQueue.Add(prompt);
     return true;

@@ -17,7 +17,9 @@
   }
 
   .left-column,
-  .right-column {
+  .right-column,
+  .livre-liste,
+  .livre-page {
     .card-bg(@larger-spacer, @larger-spacer);
     margin: @large-spacer;
     padding: @large-spacer;
@@ -43,6 +45,42 @@
       left: -3px;
       right: -3px;
     }
+  }
+
+  // Initiative Améliorée : livres de consultation. Classes propres (et non
+  // left-column / right-column) pour rester visibles sur tablette.
+  .livre-liste {
+    min-width: 0;
+  }
+
+  // Fiche d'un livre (monstres ou sorts) en grand
+  .livre-page {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    .livre-page__contenu {
+      flex: 1;
+      overflow-y: auto;
+      overflow-x: hidden;
+    }
+
+    .livre-page__vide {
+      font-style: italic;
+      margin: @large-spacer;
+    }
+
+
+    .c-prompt {
+      margin-bottom: @large-spacer;
+    }
+  }
+
+  .c-listing.c-listing--choisi .c-listing-button--wide {
+    font-weight: bold;
+    color: var(--red);
   }
 
   .vertical-resizer {

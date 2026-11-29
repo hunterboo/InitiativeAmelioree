@@ -28,3 +28,4 @@ tmp
 # Initiative Améliorée
 *.exe
 lanceur.ini
+__pycache__/

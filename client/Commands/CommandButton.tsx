@@ -4,7 +4,11 @@ import * as React from "react";
 
 import { useSubscription } from "../Combatant/linkComponentToObservables";
 
-export function CommandButton(props: { command: Command; showLabel: boolean }) {
+export function CommandButton(props: {
+  command: Command;
+  showLabel: boolean;
+  active?: boolean;
+}) {
   const c = props.command;
   const buttonIsOnActionBar = useSubscription(c.ShowOnActionBar);
   const fontAwesomeIcon = useSubscription(c.FontAwesomeIcon);
@@ -16,7 +20,9 @@ export function CommandButton(props: { command: Command; showLabel: boolean }) {
   const buttonText = props.showLabel && c.Description;
   return (
     <Button
-      additionalClassNames={"c-button--" + c.Id}
+      additionalClassNames={
+        "c-button--" + c.Id + (props.active ? " c-button--actif" : "")
+      }
       key={c.Description}
       tooltip={commandButtonTooltip(c)}
       tooltipProps={{

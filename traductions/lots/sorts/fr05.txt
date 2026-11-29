@@ -1,0 +1,148 @@
+### Barkskin => Peau d'écorce
+M: une poignée d'écorce de chêne
+Vous touchez une créature consentante. Jusqu'à la fin du sort, la peau de la cible prend un aspect rugueux, semblable à de l'écorce, et sa CA ne peut pas être inférieure à 16, quel que soit le type d'armure qu'elle porte.
+
+### Blindness/Deafness => Cécité/Surdité
+Vous pouvez aveugler ou assourdir un adversaire. Choisissez une créature que vous pouvez voir à portée ; elle doit effectuer un jet de sauvegarde de Constitution. En cas d'échec, la cible est aveuglée ou assourdie (au choix) pour la durée du sort. À la fin de chacun de ses tours, la cible peut effectuer un jet de sauvegarde de Constitution. En cas de réussite, le sort prend fin.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 2.
+
+### Blur => Flou
+Votre corps devient flou, mouvant et ondulant aux yeux de tous ceux qui peuvent vous voir. Pour la durée du sort, toute créature a un désavantage aux jets d'attaque contre vous. Un attaquant est immunisé contre cet effet s'il ne dépend pas de la vue, par exemple grâce à la vision aveugle, ou s'il peut voir à travers les illusions, par exemple grâce à la vision véritable.
+
+### Branding Smite => Châtiment révélateur
+La prochaine fois que vous touchez une créature avec une attaque d'arme avant la fin de ce sort, l'arme brille d'un éclat astral au moment où vous frappez. L'attaque inflige 2d6 dégâts radiants supplémentaires à la cible, qui devient visible si elle était invisible ; la cible émet une lumière faible dans un rayon de 1,50 mètre et ne peut pas devenir invisible jusqu'à la fin du sort.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, les dégâts supplémentaires augmentent de 1d6 par niveau d'emplacement au-delà du niveau 2.
+
+### Calm Emotions => Apaisement des émotions
+Vous tentez de réprimer les émotions fortes d'un groupe de personnes. Chaque humanoïde situé dans une sphère de 6 mètres de rayon centrée sur un point de votre choix à portée doit effectuer un jet de sauvegarde de Charisme ; une créature peut choisir d'échouer volontairement à ce jet. Si une créature échoue, choisissez l'un des deux effets suivants.
+
+Vous pouvez réprimer tout effet qui rend une cible charmée ou effrayée. Lorsque ce sort prend fin, tout effet réprimé reprend, à condition que sa durée n'ait pas expiré entre-temps.
+
+Vous pouvez aussi rendre une cible indifférente envers les créatures de votre choix qui lui sont hostiles. Cette indifférence prend fin si la cible est attaquée ou blessée par un sort, ou si elle voit l'un de ses amis être blessé. Lorsque le sort prend fin, la créature redevient hostile, sauf décision contraire du MD.
+
+### Continual Flame => Flamme éternelle
+M: de la poussière de rubis d'une valeur de 50 po, que le sort consume
+Une flamme, aussi lumineuse qu'une torche, jaillit d'un objet que vous touchez. L'effet ressemble à une flamme ordinaire, mais il ne dégage aucune chaleur et ne consomme pas d'oxygène. Une flamme éternelle peut être couverte ou cachée, mais pas étouffée ni éteinte.
+
+### Darkness => Ténèbres
+M: des poils de chauve-souris et une goutte de poix ou un morceau de charbon
+Des ténèbres magiques se répandent à partir d'un point de votre choix à portée et remplissent une sphère de 4,50 mètres de rayon pour la durée du sort. Les ténèbres contournent les angles. Une créature dotée de vision dans le noir ne peut pas voir à travers ces ténèbres, et une lumière non magique ne peut pas les éclairer.
+
+Si le point choisi se trouve sur un objet que vous tenez, ou sur un objet qui n'est ni porté ni transporté, les ténèbres émanent de l'objet et se déplacent avec lui. Recouvrir entièrement la source des ténèbres avec un objet opaque, comme un bol ou un heaume, bloque les ténèbres.
+
+Si une partie de la zone de ce sort chevauche une zone de lumière créée par un sort de niveau 2 ou inférieur, le sort qui a créé la lumière est dissipé.
+
+### Darkvision => Vision dans le noir
+M: une pincée de carotte séchée ou une agate
+Vous touchez une créature consentante pour lui donner la capacité de voir dans l'obscurité. Pour la durée du sort, cette créature bénéficie de la vision dans le noir jusqu'à une portée de 18 mètres.
+
+### Detect Thoughts => Détection des pensées
+M: une pièce de cuivre
+Pour la durée du sort, vous pouvez lire les pensées de certaines créatures. Lorsque vous lancez le sort, puis par une action à chaque tour jusqu'à la fin du sort, vous pouvez concentrer votre esprit sur une créature que vous pouvez voir à 9 mètres ou moins de vous. Si la créature choisie a une Intelligence de 3 ou moins, ou si elle ne parle aucune langue, elle n'est pas affectée.
+
+Vous apprenez d'abord les pensées superficielles de la créature, ce qui occupe le plus son esprit à cet instant. Par une action, vous pouvez soit porter votre attention sur les pensées d'une autre créature, soit tenter de sonder plus profondément l'esprit de la même créature. Si vous sondez plus profondément, la cible doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec, vous comprenez son raisonnement (le cas échéant), son état émotionnel et quelque chose qui occupe une grande place dans son esprit (comme ce qui l'inquiète, ce qu'elle aime ou ce qu'elle déteste). En cas de réussite, le sort prend fin. Dans les deux cas, la cible sait que vous sondez son esprit et, à moins que vous ne portiez votre attention sur les pensées d'une autre créature, elle peut utiliser son action lors de son tour pour effectuer un test d'Intelligence opposé à votre test d'Intelligence ; si elle réussit, le sort prend fin.
+
+Les questions adressées oralement à la créature ciblée orientent naturellement le cours de ses pensées, ce qui rend ce sort particulièrement efficace lors d'un interrogatoire.
+
+Vous pouvez aussi utiliser ce sort pour détecter la présence de créatures pensantes que vous ne pouvez pas voir. Lorsque vous lancez le sort, ou par une action pendant sa durée, vous pouvez rechercher des pensées à 9 mètres ou moins de vous. Le sort peut traverser les obstacles, mais 60 centimètres de roche, 5 centimètres de tout métal autre que le plomb ou une mince feuille de plomb vous bloquent. Vous ne pouvez pas détecter une créature qui a une Intelligence de 3 ou moins, ni une créature qui ne parle aucune langue.
+
+Une fois que vous avez détecté la présence d'une créature de cette manière, vous pouvez lire ses pensées pour le reste de la durée comme décrit ci-dessus, même si vous ne pouvez pas la voir, mais elle doit toujours se trouver à portée.
+
+### Enhance Ability => Amélioration de caractéristique
+M: des poils ou une plume d'une bête
+Vous touchez une créature et lui conférez une amélioration magique. Choisissez l'un des effets suivants ; la cible en bénéficie jusqu'à la fin du sort.
+
+Endurance de l'ours : la cible a un avantage aux tests de Constitution. Elle gagne également 2d6 points de vie temporaires, qui sont perdus à la fin du sort.
+
+Force du taureau : la cible a un avantage aux tests de Force, et sa capacité de charge double.
+
+Grâce du chat : la cible a un avantage aux tests de Dextérité. De plus, elle ne subit aucun dégât en cas de chute de 6 mètres ou moins si elle n'est pas neutralisée.
+
+Splendeur de l'aigle : la cible a un avantage aux tests de Charisme.
+
+Ruse du renard : la cible a un avantage aux tests d'Intelligence.
+
+Sagesse du hibou : la cible a un avantage aux tests de Sagesse.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 2.
+
+### Enlarge/Reduce => Agrandissement/Rapetissement
+M: une pincée de poudre de fer
+Vous faites grandir ou rapetisser une créature ou un objet que vous pouvez voir à portée pour la durée du sort. Choisissez une créature ou un objet qui n'est ni porté ni transporté. Si la cible n'est pas consentante, elle peut effectuer un jet de sauvegarde de Constitution. En cas de réussite, le sort n'a aucun effet.
+
+Si la cible est une créature, tout ce qu'elle porte et transporte change de taille avec elle. Tout objet lâché par une créature affectée reprend aussitôt sa taille normale.
+
+Agrandissement. Les dimensions de la cible doublent dans toutes les directions et son poids est multiplié par huit. Cette croissance augmente sa taille d'une catégorie (de M à G, par exemple). S'il n'y a pas assez de place pour que la cible double de taille, la créature ou l'objet atteint la taille maximale possible dans l'espace disponible. Jusqu'à la fin du sort, la cible a également un avantage aux tests de Force et aux jets de sauvegarde de Force. Les armes de la cible grandissent aussi pour s'adapter à sa nouvelle taille. Tant que ces armes sont agrandies, les attaques de la cible avec elles infligent 1d4 dégâts supplémentaires.
+
+Rapetissement. Les dimensions de la cible sont réduites de moitié dans toutes les directions et son poids est réduit au huitième de la normale. Cette réduction diminue sa taille d'une catégorie (de M à P, par exemple). Jusqu'à la fin du sort, la cible a également un désavantage aux tests de Force et aux jets de sauvegarde de Force. Les armes de la cible rapetissent aussi pour s'adapter à sa nouvelle taille. Tant que ces armes sont réduites, les attaques de la cible avec elles infligent 1d4 dégâts de moins (sans que les dégâts puissent descendre en dessous de 1).
+
+### Enthrall => Discours captivant
+Vous tissez un flot de paroles captivantes, ce qui oblige les créatures de votre choix que vous pouvez voir à portée et qui peuvent vous entendre à effectuer un jet de sauvegarde de Sagesse. Toute créature qui ne peut pas être charmée réussit automatiquement ce jet, et si vous ou vos compagnons combattez une créature, celle-ci a un avantage à ce jet. En cas d'échec, la cible a un désavantage aux tests de Sagesse (Perception) effectués pour percevoir toute créature autre que vous, jusqu'à la fin du sort ou jusqu'à ce qu'elle ne puisse plus vous entendre. Le sort prend fin si vous êtes neutralisé ou si vous ne pouvez plus parler.
+
+### Find Steed => Appel de destrier
+Vous convoquez un esprit qui prend la forme d'un destrier inhabituellement intelligent, fort et loyal, et vous créez avec lui un lien durable. Apparaissant dans un espace inoccupé à portée, le destrier prend la forme de votre choix, comme un cheval de guerre, un poney, un chameau, un élan ou un molosse. (Votre MD peut autoriser d'autres animaux à être convoqués comme destriers.) Le destrier a les statistiques de la forme choisie, mais c'est un céleste, une fée ou un fiélon (au choix) plutôt que son type habituel. De plus, si votre destrier a une Intelligence de 5 ou moins, son Intelligence passe à 6 et il gagne la capacité de comprendre une langue de votre choix que vous parlez.
+
+Votre destrier vous sert de monture, en combat comme en dehors, et vous partagez avec lui un lien instinctif qui vous permet de combattre comme une seule entité. Lorsque vous chevauchez votre destrier, tout sort que vous lancez et qui ne cible que vous peut également cibler votre destrier.
+
+Lorsque le destrier tombe à 0 point de vie, il disparaît sans laisser de forme physique. Vous pouvez aussi congédier votre destrier à tout moment par une action, ce qui le fait disparaître. Dans les deux cas, lancer de nouveau ce sort convoque le même destrier, avec son maximum de points de vie.
+
+Tant que votre destrier se trouve à 1,5 kilomètre ou moins de vous, vous pouvez communiquer avec lui par télépathie.
+
+Vous ne pouvez pas avoir plus d'un destrier lié par ce sort à la fois. Par une action, vous pouvez à tout moment libérer le destrier de son lien, ce qui le fait disparaître.
+
+### Find Traps => Détection des pièges
+Vous percevez la présence de tout piège situé à portée et dans votre champ de vision. Pour ce sort, un piège désigne tout ce qui infligerait un effet soudain ou inattendu que vous jugez nuisible ou indésirable, et qui a été spécifiquement conçu comme tel par son créateur. Ainsi, le sort détecterait une zone affectée par le sort alarme, un glyphe de protection ou une fosse piégée mécanique, mais il ne révélerait pas une faiblesse naturelle du sol, un plafond instable ou une doline cachée.
+
+Ce sort révèle seulement la présence d'un piège. Vous n'apprenez pas l'emplacement de chaque piège, mais vous apprenez la nature générale du danger que représente un piège que vous percevez.
+
+### Flame Blade => Lame de feu
+M: une feuille de sumac
+Vous faites apparaître une lame enflammée dans votre main libre. La lame a la taille et la forme d'un cimeterre, et elle dure pour toute la durée du sort. Si vous lâchez la lame, elle disparaît, mais vous pouvez la faire réapparaître par une action bonus.
+
+Vous pouvez utiliser votre action pour effectuer une attaque de sort au corps à corps avec la lame enflammée. En cas de réussite, la cible subit 3d6 dégâts de feu.
+
+La lame enflammée émet une lumière vive dans un rayon de 3 mètres et une lumière faible sur 3 mètres supplémentaires.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, les dégâts augmentent de 1d6 tous les deux niveaux d'emplacement au-delà du niveau 2.
+
+### Flaming Sphere => Sphère de feu
+M: un peu de suif, une pincée de soufre et un saupoudrage de poudre de fer
+Une sphère de feu de 1,50 mètre de diamètre apparaît dans un espace inoccupé de votre choix à portée et dure pour toute la durée du sort. Toute créature qui termine son tour à 1,50 mètre ou moins de la sphère doit effectuer un jet de sauvegarde de Dextérité. Elle subit 2d6 dégâts de feu en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Par une action bonus, vous pouvez déplacer la sphère de 9 mètres au maximum. Si vous projetez la sphère contre une créature, celle-ci doit effectuer le jet de sauvegarde contre les dégâts de la sphère, et la sphère cesse de se déplacer pour ce tour.
+
+Lorsque vous déplacez la sphère, vous pouvez lui faire franchir des obstacles de 1,50 mètre de haut au maximum et sauter par-dessus des fosses de 3 mètres de large au maximum. La sphère embrase les objets inflammables qui ne sont ni portés ni transportés, et elle émet une lumière vive dans un rayon de 6 mètres et une lumière faible sur 6 mètres supplémentaires.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, les dégâts augmentent de 1d6 par niveau d'emplacement au-delà du niveau 2.
+
+### Gentle Repose => Préservation des morts
+M: une pincée de sel et une pièce de cuivre posée sur chaque œil du cadavre, qui doivent y rester pour toute la durée du sort
+Vous touchez un cadavre ou d'autres restes. Pour la durée du sort, la cible est protégée de la décomposition et ne peut pas devenir un mort-vivant.
+
+Le sort prolonge également, dans les faits, le délai pour ramener la cible à la vie, car les jours passés sous l'effet de ce sort ne sont pas décomptés du délai de sorts comme rappel à la vie.
+
+### Gust of Wind => Bourrasque
+M: une graine de légumineuse
+Une ligne de vent violent de 18 mètres de long et 3 mètres de large souffle à partir de vous dans la direction de votre choix pour la durée du sort. Chaque créature qui commence son tour dans la ligne doit réussir un jet de sauvegarde de Force ou être repoussée de 4,50 mètres, dans la direction de la ligne.
+
+Toute créature située dans la ligne doit dépenser 3 mètres de déplacement pour chaque 1,50 mètre parcouru lorsqu'elle se rapproche de vous.
+
+La bourrasque disperse les gaz et les vapeurs, et elle éteint les bougies, les torches et les flammes non protégées similaires dans la zone. Elle fait danser violemment les flammes protégées, comme celles des lanternes, et a 50 % de chances de les éteindre.
+
+Par une action bonus à chacun de vos tours avant la fin du sort, vous pouvez changer la direction dans laquelle la ligne souffle à partir de vous.
+
+### Heat Metal => Chauffer le métal
+M: un morceau de fer et une flamme
+Choisissez un objet métallique manufacturé que vous pouvez voir à portée, comme une arme en métal ou une armure intermédiaire ou lourde en métal. Vous faites rougeoyer l'objet. Toute créature en contact physique avec l'objet subit 2d8 dégâts de feu lorsque vous lancez le sort. Jusqu'à la fin du sort, vous pouvez utiliser une action bonus à chacun de vos tours suivants pour infliger de nouveau ces dégâts.
+
+Si une créature tient ou porte l'objet et subit ses dégâts, elle doit réussir un jet de sauvegarde de Constitution ou lâcher l'objet si elle le peut. Si elle ne lâche pas l'objet, elle a un désavantage aux jets d'attaque et aux tests de caractéristique jusqu'au début de votre prochain tour.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, les dégâts augmentent de 1d8 par niveau d'emplacement au-delà du niveau 2.
+
+### Hold Person => Immobilisation de personne
+M: un petit morceau de fer droit
+Choisissez un humanoïde que vous pouvez voir à portée. La cible doit réussir un jet de sauvegarde de Sagesse ou être paralysée pour la durée du sort. À la fin de chacun de ses tours, la cible peut effectuer un nouveau jet de sauvegarde de Sagesse. En cas de réussite, le sort prend fin pour elle.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, vous pouvez cibler un humanoïde supplémentaire par niveau d'emplacement au-delà du niveau 2. Les humanoïdes doivent se trouver à 9 mètres ou moins les uns des autres lorsque vous les ciblez.

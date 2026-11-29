@@ -1,0 +1,127 @@
+### Invisibility => Invisibilité
+M: un cil enrobé de gomme arabique
+Une créature que vous touchez devient invisible jusqu'à la fin du sort. Tout ce que la cible porte ou transporte est invisible tant que cela reste sur elle. Le sort prend fin pour une cible qui attaque ou lance un sort.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 2.
+
+### Knock => Déblocage
+Choisissez un objet que vous pouvez voir à portée. Il peut s'agir d'une porte, d'une boîte, d'un coffre, d'une paire de menottes, d'un cadenas ou d'un autre objet doté d'un moyen ordinaire ou magique d'en empêcher l'accès.
+
+Une cible maintenue fermée par une serrure ordinaire, ou qui est coincée ou barrée, se déverrouille, se décoince ou se débarre. Si l'objet a plusieurs serrures, une seule d'entre elles est déverrouillée.
+
+Si vous choisissez une cible maintenue fermée par verrou magique, ce sort est suspendu pendant 10 minutes, durant lesquelles la cible peut être ouverte et fermée normalement.
+
+Lorsque vous lancez le sort, un coup sonore, audible jusqu'à 90 mètres, retentit depuis l'objet ciblé.
+
+### Lesser Restoration => Restauration partielle
+Vous touchez une créature et pouvez mettre fin à une maladie ou à un état qui l'afflige. L'état peut être aveuglé, assourdi, paralysé ou empoisonné.
+
+### Levitate => Lévitation
+M: une petite boucle de cuir, ou un morceau de fil d'or recourbé en forme de coupe avec une longue tige à une extrémité
+Une créature ou un objet de votre choix que vous pouvez voir à portée s'élève verticalement de 6 mètres au maximum et reste suspendu ainsi pour la durée du sort. Le sort peut faire léviter une cible pesant jusqu'à 250 kg. Une créature non consentante qui réussit un jet de sauvegarde de Constitution n'est pas affectée.
+
+La cible ne peut se déplacer qu'en poussant ou en tirant sur un objet ou une surface fixe à sa portée (comme un mur ou un plafond), ce qui lui permet de se déplacer comme si elle escaladait. Lors de votre tour, vous pouvez modifier l'altitude de la cible de 6 mètres au maximum dans un sens ou dans l'autre. Si vous êtes la cible, vous pouvez monter ou descendre dans le cadre de votre déplacement. Sinon, vous pouvez utiliser votre action pour déplacer la cible, qui doit rester à portée du sort.
+
+Lorsque le sort prend fin, la cible redescend doucement au sol si elle est toujours en l'air.
+
+### Locate Animals or Plants => Localisation d'animaux ou de plantes
+M: un peu de poils de limier
+Décrivez ou nommez une espèce précise de bête ou de plante. En vous concentrant sur la voix de la nature qui vous entoure, vous apprenez la direction et la distance de la créature ou de la plante de cette espèce la plus proche, dans un rayon de 7,5 kilomètres, s'il y en a.
+
+### Locate Object => Localisation d'objet
+M: une brindille fourchue
+Décrivez ou nommez un objet qui vous est familier. Vous percevez la direction dans laquelle il se trouve, tant que cet objet est à 300 mètres ou moins de vous. Si l'objet est en mouvement, vous connaissez la direction de son déplacement.
+
+Le sort peut localiser un objet précis que vous connaissez, à condition que vous l'ayez vu de près (à 9 mètres ou moins) au moins une fois. Il peut aussi localiser l'objet le plus proche d'un type particulier, comme un certain type de vêtement, de bijou, de meuble, d'outil ou d'arme.
+
+Ce sort ne peut pas localiser un objet si du plomb, quelle que soit son épaisseur, même une mince feuille, bloque le chemin direct entre vous et l'objet.
+
+### Magic Mouth => Bouche magique
+M: un petit morceau de rayon de miel et de la poussière de jade d'une valeur minimale de 10 po, que le sort consume
+Vous implantez dans un objet à portée un message qui sera prononcé lorsqu'une condition de déclenchement sera remplie. Choisissez un objet que vous pouvez voir et qui n'est ni porté ni transporté par une autre créature. Prononcez ensuite le message, qui doit compter 25 mots au maximum, mais peut être délivré sur une durée allant jusqu'à 10 minutes. Enfin, déterminez la circonstance qui déclenchera le sort pour délivrer votre message.
+
+Lorsque cette circonstance se produit, une bouche magique apparaît sur l'objet et récite le message avec votre voix, au même volume que lorsque vous l'avez prononcé. Si l'objet choisi a une bouche ou quelque chose qui y ressemble (par exemple la bouche d'une statue), la bouche magique y apparaît, de sorte que les mots semblent sortir de la bouche de l'objet. Lorsque vous lancez ce sort, vous pouvez décider qu'il prenne fin après avoir délivré son message, ou qu'il persiste et répète son message chaque fois que la condition se produit.
+
+La circonstance de déclenchement peut être aussi générale ou détaillée que vous le souhaitez, mais elle doit reposer sur des conditions visuelles ou sonores qui se produisent à 9 mètres ou moins de l'objet. Par exemple, vous pouvez ordonner à la bouche de parler lorsqu'une créature quelconque s'approche à 9 mètres ou moins de l'objet, ou lorsqu'une clochette d'argent sonne à 9 mètres ou moins de lui.
+
+### Magic Weapon => Arme magique
+Vous touchez une arme non magique. Jusqu'à la fin du sort, cette arme devient une arme magique qui confère un bonus de +1 aux jets d'attaque et de dégâts.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, le bonus passe à +2. Avec un emplacement de niveau 6 ou supérieur, le bonus passe à +3.
+
+### Mirror Image => Image miroir
+Trois doubles illusoires de vous-même apparaissent dans votre espace. Jusqu'à la fin du sort, les doubles se déplacent avec vous et imitent vos actions, en changeant de position de sorte qu'il est impossible de savoir quelle image est réelle. Vous pouvez utiliser votre action pour congédier les doubles illusoires.
+
+Chaque fois qu'une créature vous cible avec une attaque pendant la durée du sort, lancez un d20 pour déterminer si l'attaque cible plutôt l'un de vos doubles.
+
+Si vous avez trois doubles, vous devez obtenir 6 ou plus pour que l'attaque cible un double. Avec deux doubles, vous devez obtenir 8 ou plus. Avec un double, vous devez obtenir 11 ou plus.
+
+La CA d'un double est égale à 10 + votre modificateur de Dextérité. Si une attaque touche un double, celui-ci est détruit. Un double ne peut être détruit que par une attaque qui le touche. Il ignore tous les autres dégâts et effets. Le sort prend fin lorsque les trois doubles sont détruits.
+
+Une créature n'est pas affectée par ce sort si elle ne peut pas voir, si elle dépend d'autres sens que la vue, comme la vision aveugle, ou si elle peut percevoir les illusions comme telles, par exemple grâce à la vision véritable.
+
+### Misty Step => Foulée brumeuse
+Brièvement entouré d'une brume argentée, vous vous téléportez de 9 mètres au maximum vers un espace inoccupé que vous pouvez voir.
+
+### Moonbeam => Rayon de lune
+M: quelques graines de ménisperme et un morceau de feldspath opalescent
+Un rayon argenté de lumière pâle descend dans un cylindre de 1,50 mètre de rayon et 12 mètres de haut centré sur un point à portée. Jusqu'à la fin du sort, une lumière faible emplit le cylindre.
+
+Lorsqu'une créature entre dans la zone du sort pour la première fois lors d'un tour, ou y commence son tour, elle est enveloppée de flammes fantomatiques qui lui causent une douleur cuisante, et elle doit effectuer un jet de sauvegarde de Constitution. Elle subit 2d10 dégâts radiants en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Un métamorphe effectue son jet de sauvegarde avec un désavantage. S'il échoue, il reprend aussi instantanément sa forme d'origine et ne peut pas prendre une autre forme tant qu'il n'a pas quitté la lumière du sort.
+
+À chacun de vos tours après avoir lancé ce sort, vous pouvez utiliser une action pour déplacer le rayon de 18 mètres dans n'importe quelle direction.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, les dégâts augmentent de 1d10 par niveau d'emplacement au-delà du niveau 2.
+
+### Pass without Trace => Passage sans trace
+M: des cendres d'une feuille de gui brûlée et un brin d'épicéa
+Un voile d'ombres et de silence émane de vous, vous dissimulant, vous et vos compagnons, à toute détection. Pour la durée du sort, chaque créature de votre choix située à 9 mètres ou moins de vous (vous y compris) bénéficie d'un bonus de +10 aux tests de Dextérité (Discrétion) et ne peut être pistée que par des moyens magiques. Une créature qui reçoit ce bonus ne laisse derrière elle ni empreintes ni autres traces de son passage.
+
+### Prayer of Healing => Prière de guérison
+Jusqu'à six créatures de votre choix que vous pouvez voir à portée récupèrent chacune un nombre de points de vie égal à 2d8 + le modificateur de votre caractéristique d'incantation. Ce sort n'a aucun effet sur les morts-vivants et les créatures artificielles.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, les soins augmentent de 1d8 par niveau d'emplacement au-delà du niveau 2.
+
+### Protection from Poison => Protection contre le poison
+Vous touchez une créature. Si elle est empoisonnée, vous neutralisez le poison. Si plusieurs poisons affligent la cible, vous neutralisez un poison dont vous connaissez la présence, ou un poison au hasard.
+
+Pour la durée du sort, la cible a un avantage aux jets de sauvegarde contre l'état empoisonné et bénéficie de la résistance aux dégâts de poison.
+
+### Ray of Enfeeblement => Rayon affaiblissant
+Un rayon noir d'énergie débilitante jaillit de votre doigt vers une créature à portée. Faites une attaque de sort à distance contre la cible. En cas de réussite, la cible n'inflige que la moitié des dégâts avec les attaques d'arme qui utilisent la Force, jusqu'à la fin du sort.
+
+À la fin de chacun de ses tours, la cible peut effectuer un jet de sauvegarde de Constitution contre le sort. En cas de réussite, le sort prend fin.
+
+### Rope Trick => Corde enchantée
+M: de la poudre d'extrait de maïs et une boucle de parchemin torsadée
+Vous touchez une corde de 18 mètres de long au maximum. L'une de ses extrémités s'élève alors dans les airs jusqu'à ce que toute la corde pende perpendiculairement au sol. À l'extrémité supérieure de la corde, une entrée invisible s'ouvre sur un espace extradimensionnel qui dure jusqu'à la fin du sort.
+
+On peut atteindre l'espace extradimensionnel en grimpant au sommet de la corde. L'espace peut accueillir jusqu'à huit créatures de taille M ou inférieure. La corde peut être tirée dans l'espace, ce qui la fait disparaître aux yeux de ceux qui sont à l'extérieur.
+
+Les attaques et les sorts ne peuvent pas franchir l'entrée, ni pour entrer dans l'espace extradimensionnel ni pour en sortir, mais ceux qui sont à l'intérieur peuvent voir dehors comme à travers une fenêtre de 90 centimètres sur 1,50 mètre centrée sur la corde.
+
+Tout ce qui se trouve dans l'espace extradimensionnel en tombe lorsque le sort prend fin.
+
+### Scorching Ray => Rayon ardent
+Vous créez trois rayons de feu et les lancez sur des cibles à portée. Vous pouvez les lancer sur une seule cible ou sur plusieurs.
+
+Faites une attaque de sort à distance pour chaque rayon. En cas de réussite, la cible subit 2d6 dégâts de feu.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, vous créez un rayon supplémentaire par niveau d'emplacement au-delà du niveau 2.
+
+### See Invisibility => Détection de l'invisibilité
+M: une pincée de talc et un léger saupoudrage de poudre d'argent
+Pour la durée du sort, vous voyez les créatures et les objets invisibles comme s'ils étaient visibles, et vous pouvez voir dans le plan éthéré. Les créatures et les objets éthérés paraissent fantomatiques et translucides.
+
+### Shatter => Fracassement
+M: un éclat de mica
+Un bruit retentissant soudain, d'une intensité douloureuse, éclate en un point de votre choix à portée. Chaque créature située dans une sphère de 3 mètres de rayon centrée sur ce point doit effectuer un jet de sauvegarde de Constitution. Une créature subit 3d8 dégâts de tonnerre en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Une créature faite d'une matière inorganique comme la pierre, le cristal ou le métal a un désavantage à ce jet de sauvegarde.
+
+Un objet non magique qui n'est ni porté ni transporté subit également les dégâts s'il se trouve dans la zone du sort.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 3 ou supérieur, les dégâts augmentent de 1d8 par niveau d'emplacement au-delà du niveau 2.
+
+### Silence => Silence
+Pour la durée du sort, aucun son ne peut être produit dans une sphère de 6 mètres de rayon centrée sur un point de votre choix à portée, ni la traverser. Toute créature ou tout objet se trouvant entièrement dans la sphère est immunisé contre les dégâts de tonnerre, et les créatures sont assourdies tant qu'elles s'y trouvent entièrement. Il est impossible d'y lancer un sort qui comporte une composante verbale.

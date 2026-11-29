@@ -534,7 +534,14 @@ export const Termes: Record<string, string> = {
   "and": "et",
   "Contributors": "les contributeurs",
   "Player View - Improved Initiative": "Vue des joueurs - Initiative Améliorée",
-  "Combat Tracker - Improved Initiative": "Suivi de combat - Initiative Améliorée"
+  "Combat Tracker - Improved Initiative": "Suivi de combat - Initiative Améliorée",
+  "Sorted by name": "Trié par nom",
+  "Sorted by recently used": "Trié par utilisation récente",
+  "Grouped by Folder": "Regroupé par dossier",
+  "Grouped by Challenge": "Regroupé par puissance",
+  "Grouped by Source": "Regroupé par source",
+  "Grouped by Type": "Regroupé par type",
+  "Grouped by Level": "Regroupé par niveau"
 };
 
 // Messages contenant des noms ou des nombres ($1, $2 = parties reprises telles quelles)
@@ -551,6 +558,8 @@ export const Motifs: [RegExp, string][] = [
   [/^Initiative rewound to (.+)\.$/, "Initiative ramenée à $1."],
   [/^Round (\d+)$/, "Round $1"],
   [/^(\d+) XP$/, "$1 XP"],
+  [/^Challenge (\d+(?:\/\d+)?)$/, "Puissance $1"],
+  [/^Level (\d+)$/, "Niveau $1"],
   [/^other combatants removed from encounter\.$/, "autres combattants retirés de la rencontre."],
   [/^Player View launched\. Encounter ID: (.+)$/, "Vue des joueurs ouverte. Identifiant de la rencontre : $1"]
 ];

@@ -39,6 +39,7 @@ import { EventLog } from "./Widgets/EventLog";
 import { SpellEditorProps } from "./StatBlockEditor/SpellEditor";
 import axios from "axios";
 import { Spell } from "../common/Spell";
+import { Livres } from "./Livres/Livres";
 
 export class TrackerViewModel {
   private rules = new DefaultRules();
@@ -76,11 +77,13 @@ export class TrackerViewModel {
     }
   };
   public ToolbarWide = ko.observable(false);
+  public Livres = new Livres();
 
   constructor(private Socket: SocketIOClient.Socket) {
     const allCommands = [
       ...this.EncounterToolbar,
-      ...this.CombatantCommander.Commands
+      ...this.CombatantCommander.Commands,
+      ...this.Livres.Commandes
     ];
     UpdateLegacyCommandSettingsAndSave(CurrentSettings(), allCommands);
     SubscribeCommandsToSettingsChanges(allCommands);

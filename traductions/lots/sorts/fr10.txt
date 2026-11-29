@@ -1,0 +1,161 @@
+### Divination => Divination
+M: de l'encens et une offrande sacrificielle adaptée à votre religion, d'une valeur totale minimale de 25 po, que le sort consume
+Votre magie et une offrande vous mettent en contact avec un dieu ou ses serviteurs. Vous posez une unique question concernant un objectif, un événement ou une activité précise qui doit avoir lieu dans les 7 jours. Le MD donne une réponse véridique. La réponse peut être une courte phrase, une rime énigmatique ou un présage.
+
+Le sort ne tient pas compte des circonstances qui pourraient changer l'issue, comme l'incantation d'autres sorts ou la perte ou l'arrivée d'un compagnon.
+
+Si vous lancez ce sort deux fois ou plus avant la fin de votre prochain repos long, il y a, pour chaque incantation après la première, 25 % de chances cumulatives d'obtenir une lecture aléatoire. Le MD effectue ce jet en secret.
+
+### Dominate Beast => Domination de bête
+Vous tentez d'envoûter une bête que vous pouvez voir à portée. Elle doit réussir un jet de sauvegarde de Sagesse ou être charmée par vous pour la durée du sort. Si vous ou des créatures qui vous sont amicales la combattez, elle a un avantage à ce jet.
+
+Tant que la bête est charmée, vous partagez avec elle un lien télépathique, à condition que vous soyez tous deux sur le même plan d'existence. Vous pouvez utiliser ce lien pour donner des ordres à la créature tant que vous êtes conscient (aucune action requise), et elle fait de son mieux pour obéir. Vous pouvez indiquer une ligne de conduite simple et générale, comme « Attaque cette créature », « Cours là-bas » ou « Va chercher cet objet ». Si la créature accomplit l'ordre et ne reçoit pas d'autres instructions de votre part, elle se défend et se préserve de son mieux.
+
+Vous pouvez utiliser votre action pour prendre le contrôle total et précis de la cible. Jusqu'à la fin de votre prochain tour, la créature n'effectue que les actions que vous choisissez et ne fait rien que vous ne l'autorisiez à faire. Pendant ce temps, vous pouvez aussi faire utiliser une réaction à la créature, mais vous devez alors utiliser également votre propre réaction.
+
+Chaque fois que la cible subit des dégâts, elle effectue un nouveau jet de sauvegarde de Sagesse contre le sort. En cas de réussite, le sort prend fin.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort avec un emplacement de sort de niveau 5, la durée devient « concentration, jusqu'à 10 minutes ». Avec un emplacement de niveau 6, la durée devient « concentration, jusqu'à 1 heure ». Avec un emplacement de niveau 7 ou supérieur, la durée devient « concentration, jusqu'à 8 heures ».
+
+### Fabricate => Fabrication
+Vous transformez des matières premières en produits faits de la même matière. Par exemple, vous pouvez fabriquer un pont en bois à partir d'un bosquet d'arbres, une corde à partir d'un champ de chanvre, ou des vêtements à partir de lin ou de laine.
+
+Choisissez des matières premières que vous pouvez voir à portée. Vous pouvez fabriquer un objet de taille G ou inférieure (tenant dans un cube de 3 mètres d'arête, ou dans huit cubes de 1,50 mètre d'arête reliés entre eux), à condition de disposer d'une quantité suffisante de matière première. Si vous travaillez le métal, la pierre ou une autre substance minérale, l'objet fabriqué ne peut toutefois pas dépasser la taille M (tenant dans un seul cube de 1,50 mètre d'arête). La qualité des objets créés par le sort dépend de la qualité des matières premières.
+
+Ce sort ne peut ni créer ni transmuter des créatures ou des objets magiques. Vous ne pouvez pas non plus l'utiliser pour créer des objets qui demandent habituellement un grand savoir-faire, comme des bijoux, des armes, du verre ou des armures, à moins de maîtriser le type d'outils d'artisan utilisé pour fabriquer de tels objets.
+
+### Faithful Hound => Chien de garde de Mordenkainen
+M: un minuscule sifflet en argent, un morceau d'os et un fil
+Vous invoquez un chien de garde fantôme dans un espace inoccupé que vous pouvez voir à portée. Il y reste pour toute la durée du sort, jusqu'à ce que vous le congédiiez par une action ou jusqu'à ce que vous vous éloigniez de plus de 30 mètres de lui.
+
+Le chien est invisible pour toutes les créatures sauf vous et ne peut pas être blessé. Lorsqu'une créature de taille P ou supérieure s'approche à 9 mètres ou moins de lui sans avoir d'abord prononcé le mot de passe que vous avez défini en lançant ce sort, le chien se met à aboyer bruyamment. Le chien voit les créatures invisibles et peut voir dans le plan éthéré. Il ignore les illusions.
+
+Au début de chacun de vos tours, le chien tente de mordre une créature qui vous est hostile et qui se trouve à 1,50 mètre ou moins de lui. Le bonus d'attaque du chien est égal au modificateur de votre caractéristique d'incantation + votre bonus de maîtrise. En cas de réussite, il inflige 4d8 dégâts perforants.
+
+### Fire Shield => Bouclier de feu
+M: un peu de phosphore ou une luciole
+De fines flammes vaporeuses enveloppent votre corps pour la durée du sort, émettant une lumière vive dans un rayon de 3 mètres et une lumière faible sur 3 mètres supplémentaires. Vous pouvez mettre fin au sort prématurément en utilisant une action pour le congédier.
+
+Les flammes vous procurent un bouclier chaud ou un bouclier froid, au choix. Le bouclier chaud vous confère la résistance aux dégâts de froid, et le bouclier froid la résistance aux dégâts de feu.
+
+De plus, chaque fois qu'une créature située à 1,50 mètre ou moins de vous vous touche avec une attaque au corps à corps, le bouclier s'embrase. L'attaquant subit 2d8 dégâts de feu avec un bouclier chaud, ou 2d8 dégâts de froid avec un bouclier froid.
+
+### Freedom of Movement => Liberté de mouvement
+M: une lanière de cuir, attachée autour du bras ou d'un appendice similaire
+Vous touchez une créature consentante. Pour la durée du sort, le déplacement de la cible n'est pas affecté par le terrain difficile, et les sorts et autres effets magiques ne peuvent ni réduire sa vitesse, ni la rendre paralysée ou entravée.
+
+La cible peut aussi dépenser 1,50 mètre de déplacement pour se libérer automatiquement d'entraves non magiques, comme des menottes ou une créature qui l'agrippe. Enfin, le fait d'être sous l'eau n'impose aucune pénalité à son déplacement ni à ses attaques.
+
+### Giant Insect => Insecte géant
+Vous transformez, à portée, jusqu'à dix mille-pattes, trois araignées, cinq guêpes ou un scorpion en versions géantes de leur forme naturelle pour la durée du sort. Un mille-pattes devient un mille-pattes géant, une araignée une araignée géante, une guêpe une guêpe géante et un scorpion un scorpion géant.
+
+Chaque créature obéit à vos ordres verbaux et, en combat, elles agissent lors de votre tour à chaque round. Le MD dispose des statistiques de ces créatures et résout leurs actions et leurs déplacements.
+
+Une créature conserve sa taille géante pour la durée du sort, jusqu'à ce qu'elle tombe à 0 point de vie ou jusqu'à ce que vous utilisiez une action pour mettre fin à l'effet sur elle.
+
+Le MD peut vous permettre de choisir d'autres cibles. Par exemple, si vous transformez une abeille, sa version géante peut avoir les mêmes statistiques qu'une guêpe géante.
+
+### Greater Invisibility => Invisibilité supérieure
+Vous, ou une créature que vous touchez, devenez invisible jusqu'à la fin du sort. Tout ce que la cible porte ou transporte est invisible tant que cela reste sur elle.
+
+### Guardian of Faith => Gardien de la foi
+Un gardien spectral de taille G apparaît et flotte, pour la durée du sort, dans un espace inoccupé de votre choix que vous pouvez voir à portée. Le gardien occupe cet espace ; il est indistinct, à l'exception d'une épée étincelante et d'un bouclier frappé du symbole de votre divinité.
+
+Toute créature qui vous est hostile et qui se déplace pour la première fois lors d'un tour dans un espace situé à 3 mètres ou moins du gardien doit réussir un jet de sauvegarde de Dextérité. Elle subit 20 dégâts radiants en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Le gardien disparaît lorsqu'il a infligé un total de 60 dégâts.
+
+### Hallucinatory Terrain => Terrain hallucinatoire
+M: une pierre, une brindille et un morceau de plante verte
+Vous donnez à un terrain naturel situé dans un cube de 45 mètres d'arête à portée l'apparence, les sons et les odeurs d'un autre type de terrain naturel. Ainsi, des champs ou une route peuvent ressembler à un marécage, une colline, une crevasse ou un autre terrain difficile ou infranchissable. Un étang peut sembler être une prairie herbeuse, un précipice une pente douce, ou un ravin jonché de rochers une route large et lisse. Les structures construites, l'équipement et les créatures de la zone ne changent pas d'apparence.
+
+Les caractéristiques tactiles du terrain ne changent pas : les créatures qui entrent dans la zone ont donc de bonnes chances de percer l'illusion à jour. Si la différence n'est pas évidente au toucher, une créature qui examine attentivement l'illusion peut tenter un test d'Intelligence (Investigation) contre le DD de sauvegarde de votre sort pour ne plus y croire. Une créature qui perce l'illusion à jour la voit comme une image floue superposée au terrain.
+
+### Ice Storm => Tempête de grêle
+M: une pincée de poussière et quelques gouttes d'eau
+Une grêle de glace dure comme la pierre s'abat sur le sol dans un cylindre de 6 mètres de rayon et 12 mètres de haut centré sur un point à portée. Chaque créature dans le cylindre doit effectuer un jet de sauvegarde de Dextérité. Une créature subit 2d8 dégâts contondants et 4d6 dégâts de froid en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Les grêlons transforment la zone d'effet de la tempête en terrain difficile jusqu'à la fin de votre prochain tour.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 5 ou supérieur, les dégâts contondants augmentent de 1d8 par niveau d'emplacement au-delà du niveau 4.
+
+### Locate Creature => Localisation de créature
+M: un peu de poils de limier
+Décrivez ou nommez une créature qui vous est familière. Vous percevez la direction dans laquelle elle se trouve, tant que cette créature est à 300 mètres ou moins de vous. Si la créature se déplace, vous connaissez la direction de son déplacement.
+
+Le sort peut localiser une créature précise que vous connaissez, ou la créature la plus proche d'une espèce particulière (comme un humain ou une licorne), à condition que vous ayez vu une telle créature de près (à 9 mètres ou moins) au moins une fois. Si la créature que vous avez décrite ou nommée a une autre forme, par exemple parce qu'elle est sous l'effet d'un sort de métamorphose, ce sort ne la localise pas.
+
+Ce sort ne peut pas localiser une créature si une eau courante d'au moins 3 mètres de large bloque le chemin direct entre vous et la créature.
+
+### Phantasmal Killer => Assassin imaginaire
+Vous puisez dans les cauchemars d'une créature que vous pouvez voir à portée et créez une manifestation illusoire de ses peurs les plus profondes, visible d'elle seule. La cible doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec, elle est effrayée pour la durée du sort. À la fin de chacun des tours de la cible avant la fin du sort, celle-ci doit réussir un jet de sauvegarde de Sagesse ou subir 4d10 dégâts psychiques. En cas de réussite, le sort prend fin.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 5 ou supérieur, les dégâts augmentent de 1d10 par niveau d'emplacement au-delà du niveau 4.
+
+### Polymorph => Métamorphose
+M: un cocon de chenille
+Ce sort transforme une créature ayant au moins 1 point de vie, que vous pouvez voir à portée, en une nouvelle forme. Une créature non consentante doit effectuer un jet de sauvegarde de Sagesse pour éviter l'effet. Un métamorphe réussit automatiquement ce jet.
+
+La transformation dure pour toute la durée du sort, ou jusqu'à ce que la cible tombe à 0 point de vie ou meure. La nouvelle forme peut être n'importe quelle bête dont la puissance est inférieure ou égale à celle de la cible (ou à son niveau, si elle n'a pas de puissance). Les statistiques de jeu de la cible, y compris ses caractéristiques mentales, sont remplacées par celles de la bête choisie. Elle conserve son alignement et sa personnalité.
+
+La cible prend les points de vie de sa nouvelle forme. Lorsqu'elle reprend sa forme normale, la créature retrouve le nombre de points de vie qu'elle avait avant sa transformation. Si elle reprend sa forme normale parce qu'elle est tombée à 0 point de vie, l'excédent de dégâts est reporté sur sa forme normale. Tant que cet excédent ne fait pas tomber la forme normale de la créature à 0 point de vie, elle ne perd pas connaissance.
+
+Les actions que la créature peut effectuer sont limitées par la nature de sa nouvelle forme, et elle ne peut ni parler, ni lancer de sorts, ni effectuer toute autre action nécessitant des mains ou la parole.
+
+L'équipement de la cible se fond dans sa nouvelle forme. La créature ne peut ni activer, ni utiliser, ni manier son équipement, ni en tirer le moindre bénéfice.
+
+### Private Sanctum => Sanctuaire privé de Mordenkainen
+M: une mince feuille de plomb, un morceau de verre opaque, une boule de coton ou de tissu et de la poudre de chrysolite
+Vous protégez magiquement une zone à portée. La zone est un cube dont l'arête peut aller de 1,50 mètre à 30 mètres. Le sort dure pour toute sa durée ou jusqu'à ce que vous utilisiez une action pour y mettre fin.
+
+Lorsque vous lancez le sort, vous décidez du type de protection qu'il offre, en choisissant tout ou partie des propriétés suivantes.
+
+• Le son ne peut pas traverser la barrière située en bordure de la zone protégée.
+
+• La barrière de la zone protégée paraît sombre et brumeuse, ce qui empêche de voir à travers (y compris avec la vision dans le noir).
+
+• Les capteurs créés par des sorts de divination ne peuvent pas apparaître à l'intérieur de la zone protégée ni traverser la barrière qui l'entoure.
+
+• Les créatures situées dans la zone ne peuvent pas être ciblées par des sorts de divination.
+
+• Rien ne peut se téléporter vers la zone protégée ni hors de celle-ci.
+
+• Les voyages planaires sont bloqués dans la zone protégée.
+
+Lancer ce sort au même endroit chaque jour pendant un an rend cet effet permanent.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 5 ou supérieur, vous pouvez augmenter l'arête du cube de 30 mètres par niveau d'emplacement au-delà du niveau 4. Ainsi, avec un emplacement de niveau 5, vous pourriez protéger un cube de 60 mètres d'arête au maximum.
+
+### Resilient Sphere => Sphère résiliente d'Otiluke
+M: un morceau hémisphérique de cristal transparent et un morceau hémisphérique de gomme arabique assorti
+Une sphère de force chatoyante enferme une créature ou un objet de taille G ou inférieure à portée. Une créature non consentante doit effectuer un jet de sauvegarde de Dextérité. En cas d'échec, la créature est enfermée pour la durée du sort.
+
+Rien, ni objet physique, ni énergie, ni effet d'un autre sort, ne peut traverser la barrière, que ce soit pour entrer ou pour sortir, mais une créature dans la sphère peut y respirer. La sphère est immunisée contre tous les dégâts, et une créature ou un objet à l'intérieur ne peut pas être blessé par des attaques ou des effets provenant de l'extérieur ; une créature à l'intérieur ne peut pas non plus blesser quoi que ce soit à l'extérieur.
+
+La sphère est sans poids et juste assez grande pour contenir la créature ou l'objet qui s'y trouve. Une créature enfermée peut utiliser son action pour pousser contre les parois de la sphère et la faire rouler à la moitié de sa vitesse au maximum. De même, d'autres créatures peuvent soulever et déplacer le globe.
+
+Un sort de désintégration ciblant le globe le détruit sans blesser ce qui se trouve à l'intérieur.
+
+### Secret Chest => Coffre secret de Léomund
+M: un coffre raffiné de 90 centimètres sur 60 centimètres sur 60 centimètres, fabriqué dans des matériaux rares d'une valeur minimale de 5 000 po, et une réplique de taille TP faite des mêmes matériaux, d'une valeur minimale de 50 po
+Vous cachez un coffre et tout son contenu dans le plan éthéré. Vous devez toucher le coffre et la réplique miniature qui sert de composante matérielle au sort. Le coffre peut contenir jusqu'à 340 litres de matière non vivante (90 centimètres sur 60 centimètres sur 60 centimètres).
+
+Tant que le coffre reste dans le plan éthéré, vous pouvez utiliser une action et toucher la réplique pour le rappeler. Il apparaît dans un espace inoccupé au sol, à 1,50 mètre ou moins de vous. Vous pouvez renvoyer le coffre dans le plan éthéré en utilisant une action et en touchant à la fois le coffre et la réplique.
+
+Au bout de 60 jours, il y a 5 % de chances cumulatives par jour que l'effet du sort prenne fin. Cet effet prend fin si vous lancez de nouveau ce sort, si la petite réplique est détruite, ou si vous choisissez de mettre fin au sort par une action. Si le sort prend fin alors que le grand coffre se trouve dans le plan éthéré, celui-ci est définitivement perdu.
+
+### Stone Shape => Façonnage de la pierre
+M: de l'argile molle, qui doit être modelée pour prendre grossièrement la forme voulue de l'objet de pierre
+Vous touchez un objet de pierre de taille M ou inférieure, ou une portion de pierre dont aucune dimension ne dépasse 1,50 mètre, et lui donnez la forme qui vous convient. Vous pourriez ainsi, par exemple, façonner un gros rocher en arme, en idole ou en coffret, ou percer un petit passage dans un mur, à condition que celui-ci fasse moins de 1,50 mètre d'épaisseur. Vous pourriez aussi façonner une porte de pierre ou son encadrement pour sceller la porte. L'objet créé peut comporter jusqu'à deux charnières et un loquet, mais des détails mécaniques plus fins ne sont pas possibles.
+
+### Stoneskin => Peau de pierre
+M: de la poussière de diamant d'une valeur de 100 po, que le sort consume
+Ce sort rend la chair d'une créature consentante que vous touchez aussi dure que la pierre. Jusqu'à la fin du sort, la cible a la résistance aux dégâts contondants, perforants et tranchants non magiques.
+
+### Wall of Fire => Mur de feu
+M: un petit morceau de phosphore
+Vous créez un mur de feu sur une surface solide à portée. Le mur peut mesurer jusqu'à 18 mètres de long, 6 mètres de haut et 30 centimètres d'épaisseur, ou former un cercle de 6 mètres de diamètre au maximum, 6 mètres de haut et 30 centimètres d'épaisseur. Le mur est opaque et dure pour toute la durée du sort.
+
+Lorsque le mur apparaît, chaque créature située dans sa zone doit effectuer un jet de sauvegarde de Dextérité. En cas d'échec, une créature subit 5d8 dégâts de feu, ou la moitié de ces dégâts en cas de réussite.
+
+L'une des faces du mur, choisie lorsque vous lancez ce sort, inflige 5d8 dégâts de feu à chaque créature qui termine son tour à 3 mètres ou moins de cette face ou à l'intérieur du mur. Une créature subit les mêmes dégâts lorsqu'elle entre dans le mur pour la première fois lors d'un tour ou y termine son tour. L'autre face du mur n'inflige aucun dégât.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 5 ou supérieur, les dégâts augmentent de 1d8 par niveau d'emplacement au-delà du niveau 4.

@@ -1,0 +1,174 @@
+### Speak with Plants => Communication avec les plantes
+Vous dotez les plantes situées à 9 mètres ou moins de vous d'une conscience et d'une mobilité limitées, ce qui leur permet de communiquer avec vous et de suivre vos ordres simples. Vous pouvez interroger les plantes sur les événements survenus dans la zone du sort au cours de la journée écoulée, et obtenir des informations sur les créatures qui sont passées, le temps qu'il a fait et d'autres circonstances.
+
+Vous pouvez aussi transformer un terrain difficile dû à la végétation (comme des fourrés et des broussailles) en terrain ordinaire pour la durée du sort. Ou vous pouvez transformer un terrain ordinaire où poussent des plantes en terrain difficile pour la durée du sort, en faisant par exemple en sorte que des lianes et des branches gênent vos poursuivants.
+
+Les plantes peuvent accomplir d'autres tâches pour vous, à la discrétion du MD. Le sort ne permet pas aux plantes de se déraciner pour se déplacer, mais elles peuvent librement mouvoir leurs branches, leurs vrilles et leurs tiges.
+
+Si une créature végétale se trouve dans la zone, vous pouvez communiquer avec elle comme si vous partagiez une langue commune, mais vous n'obtenez aucun pouvoir magique pour l'influencer.
+
+Ce sort peut amener les plantes créées par le sort enchevêtrement à libérer une créature entravée.
+
+### Spirit Guardians => Esprits gardiens
+M: un symbole sacré
+Vous appelez des esprits pour vous protéger. Ils virevoltent autour de vous jusqu'à une distance de 4,50 mètres pour la durée du sort. Si vous êtes bon ou neutre, leur forme spectrale paraît angélique ou féerique (au choix). Si vous êtes mauvais, ils paraissent fiélons.
+
+Lorsque vous lancez ce sort, vous pouvez désigner un nombre quelconque de créatures que vous pouvez voir et qui ne seront pas affectées. La vitesse d'une créature affectée est réduite de moitié dans la zone et, lorsqu'elle entre dans la zone pour la première fois lors d'un tour ou y commence son tour, elle doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec, la créature subit 3d8 dégâts radiants (si vous êtes bon ou neutre) ou 3d8 dégâts nécrotiques (si vous êtes mauvais). En cas de réussite, elle subit la moitié de ces dégâts.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, les dégâts augmentent de 1d8 par niveau d'emplacement au-delà du niveau 3.
+
+### Stinking Cloud => Nuage puant
+M: un œuf pourri ou quelques feuilles de chou puant
+Vous créez une sphère de gaz jaune et nauséabond de 6 mètres de rayon centrée sur un point à portée. Le nuage se répand en contournant les angles, et sa zone est une zone à visibilité nulle. Le nuage persiste dans l'air pour la durée du sort.
+
+Chaque créature qui se trouve entièrement dans le nuage au début de son tour doit effectuer un jet de sauvegarde de Constitution contre le poison. En cas d'échec, la créature passe son action de ce tour à avoir des haut-le-cœur et à tituber. Les créatures qui n'ont pas besoin de respirer ou qui sont immunisées contre le poison réussissent automatiquement ce jet.
+
+Un vent modéré (au moins 15 kilomètres par heure) disperse le nuage au bout de 4 rounds. Un vent fort (au moins 30 kilomètres par heure) le disperse au bout de 1 round.
+
+### Tiny Hut => Abri de Léomund
+M: une petite perle de cristal
+Un dôme de force immobile de 3 mètres de rayon apparaît autour et au-dessus de vous, et reste en place pour la durée du sort. Le sort prend fin si vous quittez sa zone.
+
+Neuf créatures de taille M ou inférieure peuvent tenir dans le dôme avec vous. Le sort échoue si sa zone contient une créature plus grande ou plus de neuf créatures. Les créatures et les objets qui se trouvent dans le dôme lorsque vous lancez ce sort peuvent le traverser librement. Toutes les autres créatures et tous les autres objets ne peuvent pas le traverser. Les sorts et autres effets magiques ne peuvent pas traverser le dôme ni être lancés à travers lui. L'atmosphère à l'intérieur est agréable et sèche, quel que soit le temps à l'extérieur.
+
+Jusqu'à la fin du sort, vous pouvez ordonner que l'intérieur soit faiblement éclairé ou plongé dans l'obscurité. Le dôme est opaque vu de l'extérieur, de la couleur de votre choix, mais transparent vu de l'intérieur.
+
+### Tongues => Don des langues
+M: une petite maquette de ziggourat en argile
+Ce sort confère à la créature que vous touchez la capacité de comprendre toute langue parlée qu'elle entend. De plus, lorsque la cible parle, toute créature qui connaît au moins une langue et qui peut l'entendre comprend ce qu'elle dit.
+
+### Vampiric Touch => Caresse du vampire
+Le contact de votre main enveloppée d'ombre peut aspirer la force vitale d'autrui pour soigner vos blessures. Faites une attaque de sort au corps à corps contre une créature à votre allonge. En cas de réussite, la cible subit 3d6 dégâts nécrotiques, et vous récupérez un nombre de points de vie égal à la moitié des dégâts nécrotiques infligés. Jusqu'à la fin du sort, vous pouvez refaire cette attaque à chacun de vos tours par une action.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, les dégâts augmentent de 1d6 par niveau d'emplacement au-delà du niveau 3.
+
+### Water Breathing => Respiration aquatique
+M: un petit roseau ou un brin de paille
+Ce sort confère à un maximum de dix créatures consentantes que vous pouvez voir à portée la capacité de respirer sous l'eau jusqu'à la fin du sort. Les créatures affectées conservent également leur mode de respiration normal.
+
+### Water Walk => Marche sur l'onde
+M: un morceau de liège
+Ce sort confère la capacité de se déplacer sur toute surface liquide (eau, acide, boue, neige, sables mouvants ou lave, par exemple) comme s'il s'agissait d'un sol solide et inoffensif (les créatures qui traversent de la lave en fusion peuvent tout de même subir des dégâts dus à la chaleur). Jusqu'à dix créatures consentantes que vous pouvez voir à portée gagnent cette capacité pour la durée du sort.
+
+Si vous ciblez une créature immergée dans un liquide, le sort la ramène à la surface du liquide à raison de 18 mètres par round.
+
+### Wind Wall => Mur de vent
+M: un minuscule éventail et une plume d'origine exotique
+Un mur de vent violent s'élève du sol en un point de votre choix à portée. Le mur peut mesurer jusqu'à 15 mètres de long, 4,50 mètres de haut et 30 centimètres d'épaisseur. Vous pouvez lui donner la forme de votre choix, à condition qu'il suive un tracé continu au sol. Le mur dure pour toute la durée du sort.
+
+Lorsque le mur apparaît, chaque créature située dans sa zone doit effectuer un jet de sauvegarde de Force. Une créature subit 3d8 dégâts contondants en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Le vent violent tient à distance le brouillard, la fumée et les autres gaz. Les créatures ou objets volants de taille P ou inférieure ne peuvent pas traverser le mur. Les matériaux légers et non fixés emportés dans le mur s'envolent vers le haut. Les flèches, carreaux et autres projectiles ordinaires lancés sur des cibles situées derrière le mur sont déviés vers le haut et ratent automatiquement leur cible. (Les rochers lancés par les géants ou les engins de siège, et les projectiles similaires, ne sont pas affectés.) Les créatures sous forme gazeuse ne peuvent pas le traverser.
+
+### Arcane Eye => Œil magique
+M: un peu de poils de chauve-souris
+Vous créez à portée un œil magique invisible qui flotte dans les airs pour la durée du sort.
+
+Vous recevez mentalement les informations visuelles de l'œil, qui dispose d'une vision normale et de la vision dans le noir jusqu'à 9 mètres. L'œil peut regarder dans toutes les directions.
+
+Par une action, vous pouvez déplacer l'œil de 9 mètres au maximum dans n'importe quelle direction. L'œil peut s'éloigner de vous sans limite de distance, mais il ne peut pas entrer dans un autre plan d'existence. Une barrière solide bloque son déplacement, mais l'œil peut passer par une ouverture d'à peine 2,5 centimètres de diamètre.
+
+### Banishment => Bannissement
+M: un objet que la cible trouve répugnant
+Vous tentez d'envoyer une créature que vous pouvez voir à portée vers un autre plan d'existence. La cible doit réussir un jet de sauvegarde de Charisme ou être bannie.
+
+Si la cible est originaire du plan d'existence où vous vous trouvez, vous la bannissez dans un demi-plan inoffensif. Tant qu'elle s'y trouve, la cible est neutralisée. Elle y reste jusqu'à la fin du sort ; elle réapparaît alors dans l'espace qu'elle a quitté, ou dans l'espace inoccupé le plus proche si celui-ci est occupé.
+
+Si la cible est originaire d'un autre plan d'existence que celui où vous vous trouvez, elle est bannie dans un léger bruit sec et retourne sur son plan d'origine. Si le sort prend fin avant qu'une minute se soit écoulée, la cible réapparaît dans l'espace qu'elle a quitté, ou dans l'espace inoccupé le plus proche si celui-ci est occupé. Sinon, la cible ne revient pas.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 5 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 4.
+
+### Black Tentacles => Tentacules noirs d'Evard
+M: un morceau de tentacule de pieuvre géante ou de calmar géant
+Des tentacules d'ébène grouillants remplissent un carré de 6 mètres de côté sur un sol que vous pouvez voir à portée. Pour la durée du sort, ces tentacules transforment le sol de la zone en terrain difficile.
+
+Lorsqu'une créature entre dans la zone affectée pour la première fois lors d'un tour, ou y commence son tour, elle doit réussir un jet de sauvegarde de Dextérité ou subir 3d6 dégâts contondants et être entravée par les tentacules jusqu'à la fin du sort. Une créature qui commence son tour dans la zone alors qu'elle est déjà entravée par les tentacules subit 3d6 dégâts contondants.
+
+Une créature entravée par les tentacules peut utiliser son action pour effectuer un test de Force ou de Dextérité (à son choix) contre le DD de sauvegarde de votre sort. En cas de réussite, elle se libère.
+
+### Blight => Flétrissement
+Une énergie nécromantique déferle sur une créature de votre choix que vous pouvez voir à portée, la vidant de son humidité et de sa vitalité. La cible doit effectuer un jet de sauvegarde de Constitution. Elle subit 8d8 dégâts nécrotiques en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Ce sort n'a aucun effet sur les morts-vivants et les créatures artificielles.
+
+Si vous ciblez une créature végétale ou une plante magique, elle effectue son jet de sauvegarde avec un désavantage, et le sort lui inflige le maximum de dégâts.
+
+Si vous ciblez une plante non magique qui n'est pas une créature, comme un arbre ou un arbuste, elle n'effectue pas de jet de sauvegarde : elle se flétrit et meurt.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 5 ou supérieur, les dégâts augmentent de 1d8 par niveau d'emplacement au-delà du niveau 4.
+
+### Compulsion => Compulsion
+Les créatures de votre choix que vous pouvez voir à portée et qui peuvent vous entendre doivent effectuer un jet de sauvegarde de Sagesse. Une cible réussit automatiquement ce jet si elle ne peut pas être charmée. En cas d'échec, la cible est affectée par ce sort. Jusqu'à la fin du sort, vous pouvez utiliser une action bonus à chacun de vos tours pour désigner une direction horizontale par rapport à vous. Chaque cible affectée doit utiliser autant de son déplacement que possible pour se déplacer dans cette direction lors de son prochain tour. Elle peut effectuer son action avant de se déplacer. Après s'être déplacée de cette manière, elle peut effectuer un nouveau jet de sauvegarde de Sagesse pour tenter de mettre fin à l'effet.
+
+Une cible n'est pas obligée de se diriger vers un danger manifestement mortel, comme une fosse de feu, mais elle provoquera des attaques d'opportunité pour se déplacer dans la direction désignée.
+
+### Confusion => Confusion
+M: trois coquilles de noix
+Ce sort assaille et déforme l'esprit des créatures, engendrant des illusions et provoquant des actes incontrôlés. Chaque créature située dans une sphère de 3 mètres de rayon centrée sur un point de votre choix à portée doit réussir un jet de sauvegarde de Sagesse lorsque vous lancez ce sort, sans quoi elle est affectée.
+
+Une cible affectée ne peut pas effectuer de réaction et doit lancer un d10 au début de chacun de ses tours pour déterminer son comportement pendant ce tour.
+
+1 : la créature utilise tout son déplacement pour se déplacer dans une direction aléatoire. Pour déterminer la direction, lancez un d8 en attribuant une direction à chaque face du dé. La créature n'effectue aucune action ce tour-ci.
+
+2-6 : la créature ne se déplace pas et n'effectue aucune action ce tour-ci.
+
+7-8 : la créature utilise son action pour effectuer une attaque au corps à corps contre une créature déterminée au hasard à son allonge. S'il n'y a aucune créature à son allonge, elle ne fait rien ce tour-ci.
+
+9-10 : la créature peut agir et se déplacer normalement.
+
+À la fin de chacun de ses tours, une cible affectée peut effectuer un jet de sauvegarde de Sagesse. En cas de réussite, l'effet prend fin pour cette cible.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 5 ou supérieur, le rayon de la sphère augmente de 1,50 mètre par niveau d'emplacement au-delà du niveau 4.
+
+### Conjure Minor Elementals => Invocation d'élémentaires mineurs
+Vous convoquez des élémentaires qui apparaissent dans des espaces inoccupés que vous pouvez voir à portée. Choisissez l'une des options suivantes pour déterminer ce qui apparaît.
+
+• Un élémentaire de puissance 2 ou inférieure
+
+• Deux élémentaires de puissance 1 ou inférieure
+
+• Quatre élémentaires de puissance 1/2 ou inférieure
+
+• Huit élémentaires de puissance 1/4 ou inférieure
+
+Un élémentaire convoqué par ce sort disparaît lorsqu'il tombe à 0 point de vie ou lorsque le sort prend fin.
+
+Les créatures convoquées sont amicales envers vous et vos compagnons. Lancez l'initiative des créatures convoquées en tant que groupe, qui a ses propres tours. Elles obéissent à tous les ordres verbaux que vous leur donnez (aucune action requise de votre part). Si vous ne leur donnez aucun ordre, elles se défendent contre les créatures hostiles, mais n'effectuent aucune autre action. Le MD dispose des statistiques des créatures.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant certains emplacements de niveau supérieur, vous choisissez l'une des options de convocation ci-dessus, et davantage de créatures apparaissent : deux fois plus avec un emplacement de niveau 6 et trois fois plus avec un emplacement de niveau 8.
+
+### Conjure Woodland Beings => Invocation d'êtres sylvestres
+M: une baie de houx par créature convoquée
+Vous convoquez des fées qui apparaissent dans des espaces inoccupés que vous pouvez voir à portée. Choisissez l'une des options suivantes pour déterminer ce qui apparaît.
+
+• Une fée de puissance 2 ou inférieure
+
+• Deux fées de puissance 1 ou inférieure
+
+• Quatre fées de puissance 1/2 ou inférieure
+
+• Huit fées de puissance 1/4 ou inférieure
+
+Une créature convoquée disparaît lorsqu'elle tombe à 0 point de vie ou lorsque le sort prend fin. Les créatures convoquées sont amicales envers vous et vos compagnons. Lancez l'initiative des créatures convoquées en tant que groupe, qui a ses propres tours. Elles obéissent à tous les ordres verbaux que vous leur donnez (aucune action requise de votre part). Si vous ne leur donnez aucun ordre, elles se défendent contre les créatures hostiles, mais n'effectuent aucune autre action. Le MD dispose des statistiques des créatures.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant certains emplacements de niveau supérieur, vous choisissez l'une des options de convocation ci-dessus, et davantage de créatures apparaissent : deux fois plus avec un emplacement de niveau 6 et trois fois plus avec un emplacement de niveau 8.
+
+### Control Water => Contrôle de l'eau
+M: une goutte d'eau et une pincée de poussière
+Jusqu'à la fin du sort, vous contrôlez toute étendue d'eau libre située dans une zone de votre choix, un cube de 30 mètres d'arête au maximum. Lorsque vous lancez ce sort, vous pouvez choisir l'un des effets suivants. Par une action lors de votre tour, vous pouvez répéter le même effet ou en choisir un autre.
+
+Crue : vous faites monter le niveau de toute l'eau stagnante de la zone de 6 mètres au maximum. Si la zone comprend un rivage, l'eau déborde sur la terre ferme. Si vous choisissez une zone située dans une grande étendue d'eau, vous créez plutôt une vague de 6 mètres de haut qui traverse la zone d'un côté à l'autre, puis s'abat. Tout véhicule de taille TG ou inférieure sur le passage de la vague est emporté avec elle de l'autre côté. Tout véhicule de taille TG ou inférieure frappé par la vague a 25 % de chances de chavirer. Le niveau de l'eau reste élevé jusqu'à la fin du sort ou jusqu'à ce que vous choisissiez un autre effet. Si cet effet a produit une vague, celle-ci se reproduit au début de votre prochain tour tant que l'effet de crue dure.
+
+Séparation des eaux : vous faites s'écarter l'eau de la zone pour créer une tranchée. La tranchée traverse la zone du sort, et l'eau séparée forme un mur de chaque côté. La tranchée subsiste jusqu'à la fin du sort ou jusqu'à ce que vous choisissiez un autre effet. L'eau remplit ensuite lentement la tranchée au cours du round suivant, jusqu'à retrouver son niveau normal.
+
+Détournement du courant : vous faites couler l'eau courante de la zone dans la direction de votre choix, même si elle doit passer par-dessus des obstacles, remonter des murs ou suivre d'autres directions improbables. L'eau de la zone se déplace comme vous l'ordonnez, mais une fois sortie de la zone du sort, elle reprend son cours selon le terrain. L'eau continue de se déplacer dans la direction choisie jusqu'à la fin du sort ou jusqu'à ce que vous choisissiez un autre effet.
+
+Tourbillon : cet effet nécessite une étendue d'eau d'au moins 15 mètres de côté et 7,50 mètres de profondeur. Vous faites se former un tourbillon au centre de la zone. Le tourbillon forme un vortex de 1,50 mètre de large à la base, jusqu'à 15 mètres de large au sommet, et 7,50 mètres de haut. Toute créature ou tout objet se trouvant dans l'eau à 7,50 mètres ou moins du vortex est attiré de 3 mètres vers lui. Une créature peut s'éloigner du vortex à la nage en réussissant un test de Force (Athlétisme) contre le DD de sauvegarde de votre sort. Lorsqu'une créature entre dans le vortex pour la première fois lors d'un tour, ou y commence son tour, elle doit effectuer un jet de sauvegarde de Force. En cas d'échec, elle subit 2d8 dégâts contondants et est prise dans le vortex jusqu'à la fin du sort. En cas de réussite, elle subit la moitié de ces dégâts et n'est pas prise dans le vortex. Une créature prise dans le vortex peut utiliser son action pour tenter de s'en éloigner à la nage comme décrit ci-dessus, mais avec un désavantage au test de Force (Athlétisme). La première fois à chaque tour qu'un objet entre dans le vortex, il subit 2d8 dégâts contondants ; ces dégâts se répètent à chaque round où il reste dans le vortex.
+
+### Death Ward => Protection contre la mort
+Vous touchez une créature et lui accordez une certaine protection contre la mort. La première fois que la cible devrait tomber à 0 point de vie à la suite de dégâts, elle tombe plutôt à 1 point de vie, et le sort prend fin. Si le sort est toujours actif lorsque la cible est soumise à un effet qui la tuerait instantanément sans lui infliger de dégâts, cet effet est annulé pour la cible, et le sort prend fin.
+
+### Dimension Door => Porte dimensionnelle
+Vous vous téléportez de votre emplacement actuel vers n'importe quel autre point à portée. Vous arrivez exactement à l'endroit voulu. Il peut s'agir d'un lieu que vous pouvez voir, que vous pouvez visualiser, ou que vous pouvez décrire en indiquant une distance et une direction, comme « 60 mètres droit vers le bas » ou « vers le haut en direction du nord-ouest, à un angle de 45 degrés, sur 90 mètres ».
+
+Vous pouvez emporter des objets tant que leur poids ne dépasse pas ce que vous pouvez porter. Vous pouvez aussi emmener une créature consentante de votre taille ou plus petite, qui porte un équipement dans la limite de sa capacité de charge. La créature doit se trouver à 1,50 mètre ou moins de vous lorsque vous lancez ce sort.
+
+Si vous deviez arriver dans un lieu déjà occupé par un objet ou une créature, vous et toute créature voyageant avec vous subissez chacun 4d6 dégâts de force, et le sort ne parvient pas à vous téléporter.

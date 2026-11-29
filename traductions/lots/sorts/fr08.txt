@@ -1,0 +1,147 @@
+### Fly => Vol
+M: une plume d'aile de n'importe quel oiseau
+Vous touchez une créature consentante. La cible gagne une vitesse de vol de 18 mètres pour la durée du sort. Lorsque le sort prend fin, la cible tombe si elle est toujours en l'air, à moins de pouvoir arrêter sa chute.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 3.
+
+### Gaseous Form => Forme gazeuse
+M: un bout de gaze et une volute de fumée
+Vous transformez une créature consentante que vous touchez, ainsi que tout ce qu'elle porte et transporte, en un nuage brumeux pour la durée du sort. Le sort prend fin si la créature tombe à 0 point de vie. Une créature intangible n'est pas affectée.
+
+Sous cette forme, le seul moyen de déplacement de la cible est une vitesse de vol de 3 mètres. La cible peut entrer dans l'espace d'une autre créature et l'occuper. Elle a la résistance aux dégâts non magiques et un avantage aux jets de sauvegarde de Force, de Dextérité et de Constitution. La cible peut passer par de petits trous, des ouvertures étroites et même de simples fissures, mais elle considère les liquides comme des surfaces solides. La cible ne peut pas tomber et reste en suspension dans les airs, même lorsqu'elle est étourdie ou neutralisée d'une autre manière.
+
+Sous la forme d'un nuage brumeux, la cible ne peut ni parler ni manipuler d'objets, et les objets qu'elle transportait ou tenait ne peuvent être ni lâchés, ni utilisés, ni manipulés. La cible ne peut ni attaquer ni lancer de sorts.
+
+### Glyph of Warding => Glyphe de protection
+M: de l'encens et de la poudre de diamant d'une valeur minimale de 200 po, que le sort consume
+Lorsque vous lancez ce sort, vous inscrivez un glyphe qui blesse les autres créatures, soit sur une surface (comme une table ou une portion de sol ou de mur), soit à l'intérieur d'un objet qui peut être fermé (comme un livre, un parchemin ou un coffre au trésor) afin de dissimuler le glyphe. Si vous choisissez une surface, le glyphe peut couvrir une zone de cette surface de 3 mètres de diamètre au maximum. Si vous choisissez un objet, celui-ci doit rester en place : si l'objet est déplacé de plus de 3 mètres de l'endroit où vous avez lancé ce sort, le glyphe est brisé et le sort prend fin sans avoir été déclenché.
+
+Le glyphe est presque invisible ; il faut réussir un test d'Intelligence (Investigation) contre le DD de sauvegarde de votre sort pour le trouver.
+
+Vous décidez de ce qui déclenche le glyphe lorsque vous lancez le sort. Pour les glyphes inscrits sur une surface, les déclencheurs les plus courants sont : toucher le glyphe ou se tenir dessus, retirer un autre objet qui le recouvre, s'en approcher à une certaine distance, ou manipuler l'objet sur lequel il est inscrit. Pour les glyphes inscrits à l'intérieur d'un objet, les déclencheurs les plus courants sont : ouvrir cet objet, s'en approcher à une certaine distance, ou voir ou lire le glyphe. Une fois le glyphe déclenché, ce sort prend fin.
+
+Vous pouvez affiner le déclencheur pour que le sort ne s'active que dans certaines circonstances, ou selon des caractéristiques physiques (comme la taille ou le poids), le type de créature (par exemple, la protection peut être réglée pour affecter les aberrations ou les drows) ou l'alignement. Vous pouvez aussi définir des conditions pour les créatures qui ne déclenchent pas le glyphe, comme celles qui prononcent un certain mot de passe.
+
+Lorsque vous inscrivez le glyphe, choisissez des runes explosives ou un glyphe de sort.
+
+Runes explosives : lorsqu'il est déclenché, le glyphe libère une énergie magique dans une sphère de 6 mètres de rayon centrée sur le glyphe. La sphère contourne les angles. Chaque créature dans la zone doit effectuer un jet de sauvegarde de Dextérité. Une créature subit 5d8 dégâts d'acide, de froid, de feu, de foudre ou de tonnerre en cas d'échec (au choix, lorsque vous créez le glyphe), ou la moitié de ces dégâts en cas de réussite.
+
+Glyphe de sort : vous pouvez stocker dans le glyphe un sort préparé de niveau 3 ou inférieur en le lançant au moment où vous créez le glyphe. Le sort doit cibler une seule créature ou une zone. Le sort stocké n'a aucun effet immédiat lorsqu'il est lancé de cette manière. Lorsque le glyphe est déclenché, le sort stocké est lancé. Si le sort a une cible, il cible la créature qui a déclenché le glyphe. Si le sort affecte une zone, celle-ci est centrée sur cette créature. Si le sort convoque des créatures hostiles ou crée des objets ou des pièges nuisibles, ceux-ci apparaissent aussi près que possible de l'intrus et l'attaquent. Si le sort nécessite une concentration, il dure jusqu'à la fin de sa durée complète.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, les dégâts d'un glyphe de runes explosives augmentent de 1d8 par niveau d'emplacement au-delà du niveau 3. Si vous créez un glyphe de sort, vous pouvez y stocker un sort de niveau inférieur ou égal à celui de l'emplacement utilisé pour le glyphe de protection.
+
+### Haste => Hâte
+M: un copeau de racine de réglisse
+Choisissez une créature consentante que vous pouvez voir à portée. Jusqu'à la fin du sort, la vitesse de la cible est doublée, elle bénéficie d'un bonus de +2 à la CA, elle a un avantage aux jets de sauvegarde de Dextérité et elle obtient une action supplémentaire à chacun de ses tours. Cette action ne peut servir qu'à effectuer les actions Attaquer (une seule attaque d'arme), Foncer, Se désengager, Se cacher ou Utiliser un objet.
+
+Lorsque le sort prend fin, la cible ne peut ni se déplacer ni effectuer d'action avant la fin de son prochain tour, car une vague de léthargie la submerge.
+
+### Hypnotic Pattern => Motif hypnotique
+M: un bâtonnet d'encens incandescent ou une fiole de cristal remplie d'une matière phosphorescente
+Vous créez un motif de couleurs tourbillonnantes qui ondule dans les airs à l'intérieur d'un cube de 9 mètres d'arête à portée. Le motif apparaît un instant puis disparaît. Chaque créature de la zone qui voit le motif doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec, la créature est charmée pour la durée du sort. Tant qu'elle est charmée par ce sort, la créature est neutralisée et sa vitesse est de 0.
+
+Le sort prend fin pour une créature affectée si elle subit des dégâts ou si quelqu'un d'autre utilise une action pour la secouer et la tirer de sa torpeur.
+
+### Lightning Bolt => Éclair
+M: un peu de fourrure et une baguette d'ambre, de cristal ou de verre
+Un éclair formant une ligne de 30 mètres de long et 1,50 mètre de large jaillit de vous dans la direction de votre choix. Chaque créature dans la ligne doit effectuer un jet de sauvegarde de Dextérité. Une créature subit 8d6 dégâts de foudre en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+L'éclair embrase les objets inflammables de la zone qui ne sont ni portés ni transportés.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, les dégâts augmentent de 1d6 par niveau d'emplacement au-delà du niveau 3.
+
+### Magic Circle => Cercle magique
+M: de l'eau bénite ou de la poudre d'argent et de fer d'une valeur minimale de 100 po, que le sort consume
+Vous créez un cylindre d'énergie magique de 3 mètres de rayon et 6 mètres de haut, centré sur un point du sol que vous pouvez voir à portée. Des runes lumineuses apparaissent partout où le cylindre croise le sol ou une autre surface.
+
+Choisissez un ou plusieurs des types de créatures suivants : célestes, élémentaires, fées, fiélons ou morts-vivants. Le cercle affecte une créature du type choisi de la manière suivante.
+
+• La créature ne peut pas entrer volontairement dans le cylindre par des moyens non magiques. Si elle tente de le faire par téléportation ou par voyage interplanaire, elle doit d'abord réussir un jet de sauvegarde de Charisme.
+
+• La créature a un désavantage aux jets d'attaque contre les cibles situées dans le cylindre.
+
+• Les cibles situées dans le cylindre ne peuvent pas être charmées, effrayées ni possédées par la créature.
+
+Lorsque vous lancez ce sort, vous pouvez choisir d'inverser le fonctionnement de sa magie : il empêche alors une créature du type choisi de sortir du cylindre et protège les cibles situées à l'extérieur.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, la durée augmente de 1 heure par niveau d'emplacement au-delà du niveau 3.
+
+### Major Image => Image majeure
+M: un bout de laine de mouton
+Vous créez l'image d'un objet, d'une créature ou d'un autre phénomène visible qui ne dépasse pas un cube de 6 mètres d'arête. L'image apparaît en un point que vous pouvez voir à portée et dure pour toute la durée du sort. Elle semble entièrement réelle, avec les sons, les odeurs et la température qui conviennent à ce qu'elle représente. Vous ne pouvez pas créer une chaleur ou un froid suffisants pour infliger des dégâts, un son assez fort pour infliger des dégâts de tonnerre ou assourdir une créature, ni une odeur capable de rendre une créature malade (comme la puanteur d'un troglodyte).
+
+Tant que vous êtes à portée de l'illusion, vous pouvez utiliser votre action pour déplacer l'image vers n'importe quel autre point à portée. Lorsque l'image change de place, vous pouvez modifier son apparence pour que ses mouvements paraissent naturels. Par exemple, si vous créez l'image d'une créature et la déplacez, vous pouvez la modifier pour qu'elle semble marcher. De même, vous pouvez faire émettre à l'illusion des sons différents à différents moments, et même lui faire tenir une conversation, par exemple.
+
+Une interaction physique avec l'image révèle qu'il s'agit d'une illusion, car les choses peuvent la traverser. Une créature qui utilise son action pour examiner l'image peut comprendre qu'il s'agit d'une illusion en réussissant un test d'Intelligence (Investigation) contre le DD de sauvegarde de votre sort. Si une créature perce l'illusion à jour, elle peut voir à travers l'image, et ses autres qualités sensorielles s'estompent pour elle.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, le sort dure jusqu'à ce qu'il soit dissipé, sans nécessiter votre concentration.
+
+### Mass Healing Word => Mot de guérison de groupe
+Alors que vous prononcez des paroles de rétablissement, jusqu'à six créatures de votre choix que vous pouvez voir à portée récupèrent un nombre de points de vie égal à 1d4 + le modificateur de votre caractéristique d'incantation. Ce sort n'a aucun effet sur les morts-vivants et les créatures artificielles.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 4 ou supérieur, les soins augmentent de 1d4 par niveau d'emplacement au-delà du niveau 3.
+
+### Meld into Stone => Fusion dans la pierre
+Vous pénétrez dans un objet ou une surface de pierre assez grand pour contenir entièrement votre corps, vous fondant, vous et tout l'équipement que vous transportez, dans la pierre pour la durée du sort. En utilisant votre déplacement, vous entrez dans la pierre en un point que vous pouvez toucher. Rien de votre présence ne reste visible ni détectable par des sens non magiques.
+
+Tant que vous êtes fondu dans la pierre, vous ne pouvez pas voir ce qui se passe à l'extérieur, et vous avez un désavantage aux tests de Sagesse (Perception) effectués pour entendre les sons extérieurs. Vous restez conscient de l'écoulement du temps et pouvez lancer des sorts sur vous-même. Vous pouvez utiliser votre déplacement pour sortir de la pierre par l'endroit où vous y êtes entré, ce qui met fin au sort. Sinon, vous ne pouvez pas vous déplacer.
+
+Des dégâts physiques mineurs infligés à la pierre ne vous blessent pas, mais sa destruction partielle ou un changement de sa forme (au point que vous n'y teniez plus) vous expulse et vous inflige 6d6 dégâts contondants. La destruction complète de la pierre (ou sa transmutation en une autre substance) vous expulse et vous inflige 50 dégâts contondants. Si vous êtes expulsé, vous tombez à terre dans l'espace inoccupé le plus proche de l'endroit où vous étiez entré.
+
+### Nondetection => Antidétection
+M: une pincée de poussière de diamant d'une valeur de 25 po répandue sur la cible, que le sort consume
+Pour la durée du sort, vous dissimulez une cible que vous touchez à la magie de divination. La cible peut être une créature consentante, ou un lieu ou un objet dont aucune dimension ne dépasse 3 mètres. La cible ne peut être ciblée par aucune magie de divination ni perçue par des capteurs magiques de scrutation.
+
+### Phantom Steed => Destrier fantôme
+Une créature quasi réelle de taille G, semblable à un cheval, apparaît au sol dans un espace inoccupé de votre choix à portée. Vous décidez de l'apparence de la créature, mais elle est équipée d'une selle, d'un mors et d'une bride. Tout équipement créé par le sort disparaît dans un nuage de fumée s'il est emporté à plus de 3 mètres du destrier.
+
+Pour la durée du sort, vous ou une créature de votre choix pouvez chevaucher le destrier. La créature utilise les statistiques d'un cheval de selle, mais sa vitesse est de 30 mètres et elle peut parcourir 15 kilomètres en une heure, ou 19,5 kilomètres à allure rapide. Lorsque le sort prend fin, le destrier s'estompe progressivement, laissant au cavalier 1 minute pour mettre pied à terre. Le sort prend fin si vous utilisez une action pour y mettre fin ou si le destrier subit le moindre dégât.
+
+### Plant Growth => Croissance végétale
+Ce sort insuffle de la vitalité aux plantes d'une zone donnée. Il a deux utilisations possibles, qui apportent des bienfaits immédiats ou à long terme.
+
+Si vous lancez ce sort en 1 action, choisissez un point à portée. Toutes les plantes normales situées dans un rayon de 30 mètres centré sur ce point deviennent épaisses et envahissantes. Une créature qui traverse la zone doit dépenser 6 mètres de déplacement pour chaque 1,50 mètre parcouru.
+
+Vous pouvez exclure de l'effet une ou plusieurs zones de n'importe quelle taille dans la zone du sort.
+
+Si vous lancez ce sort en 8 heures, vous enrichissez la terre. Toutes les plantes situées dans un rayon de 750 mètres centré sur un point à portée sont enrichies pendant 1 an. Les plantes donnent deux fois plus de nourriture que d'ordinaire lors de la récolte.
+
+### Protection from Energy => Protection contre l'énergie
+Pour la durée du sort, la créature consentante que vous touchez a la résistance à un type de dégâts de votre choix : acide, froid, feu, foudre ou tonnerre.
+
+### Remove Curse => Délivrance des malédictions
+À votre contact, toutes les malédictions qui affectent une créature ou un objet prennent fin. Si l'objet est un objet magique maudit, sa malédiction demeure, mais le sort rompt le lien de son propriétaire avec l'objet, afin qu'il puisse être retiré ou jeté.
+
+### Revivify => Retour à la vie
+M: des diamants d'une valeur de 300 po, que le sort consume
+Vous touchez une créature morte depuis moins d'une minute. Cette créature revient à la vie avec 1 point de vie. Ce sort ne peut pas ramener à la vie une créature morte de vieillesse, ni restaurer des parties du corps manquantes.
+
+### Sending => Communication à distance
+M: un petit morceau de fil de cuivre fin
+Vous envoyez un court message de vingt-cinq mots au maximum à une créature que vous connaissez bien. La créature entend le message dans son esprit, vous reconnaît comme l'expéditeur si elle vous connaît, et peut répondre immédiatement de la même manière. Le sort permet aux créatures dont la valeur d'Intelligence est d'au moins 1 de comprendre le sens de votre message.
+
+Vous pouvez envoyer le message à n'importe quelle distance, et même vers d'autres plans d'existence, mais si la cible se trouve sur un autre plan que vous, il y a 5 % de chances que le message n'arrive pas.
+
+### Sleet Storm => Tempête de neige
+M: une pincée de poussière et quelques gouttes d'eau
+Jusqu'à la fin du sort, une pluie verglaçante et du grésil tombent dans un cylindre de 6 mètres de haut et de 12 mètres de rayon centré sur un point de votre choix à portée. La zone est une zone à visibilité nulle, et les flammes exposées s'y éteignent.
+
+Le sol de la zone est recouvert de glace glissante, ce qui en fait un terrain difficile. Lorsqu'une créature entre dans la zone du sort pour la première fois lors d'un tour, ou y commence son tour, elle doit effectuer un jet de sauvegarde de Dextérité. En cas d'échec, elle tombe à terre.
+
+Si une créature se concentre dans la zone du sort, elle doit réussir un jet de sauvegarde de Constitution contre le DD de sauvegarde de votre sort, sans quoi elle perd sa concentration.
+
+### Slow => Lenteur
+M: une goutte de mélasse
+Vous altérez le temps autour d'un maximum de six créatures de votre choix situées dans un cube de 12 mètres d'arête à portée. Chaque cible doit réussir un jet de sauvegarde de Sagesse ou être affectée par ce sort pour sa durée.
+
+La vitesse d'une cible affectée est réduite de moitié, elle subit un malus de -2 à la CA et aux jets de sauvegarde de Dextérité, et elle ne peut pas utiliser de réactions. Lors de son tour, elle peut utiliser soit une action, soit une action bonus, mais pas les deux. Quels que soient les capacités ou objets magiques de la créature, elle ne peut pas effectuer plus d'une attaque au corps à corps ou à distance lors de son tour.
+
+Si la créature tente de lancer un sort dont le temps d'incantation est de 1 action, lancez un d20. Sur un résultat de 11 ou plus, le sort ne prend effet qu'au prochain tour de la créature, et celle-ci doit utiliser son action lors de ce tour pour achever le sort. Si elle ne le peut pas, le sort est perdu.
+
+Une créature affectée par ce sort effectue un nouveau jet de sauvegarde de Sagesse à la fin de son tour. En cas de réussite, l'effet prend fin pour elle.
+
+### Speak with Dead => Communication avec les morts
+M: de l'encens allumé
+Vous conférez un semblant de vie et d'intelligence à un cadavre de votre choix à portée, ce qui lui permet de répondre aux questions que vous lui posez. Le cadavre doit encore avoir une bouche et ne peut pas être un mort-vivant. Le sort échoue si le cadavre a été la cible de ce sort au cours des 10 derniers jours.
+
+Jusqu'à la fin du sort, vous pouvez poser jusqu'à cinq questions au cadavre. Le cadavre ne sait que ce qu'il savait de son vivant, y compris les langues qu'il connaissait. Les réponses sont généralement brèves, énigmatiques ou répétitives, et le cadavre n'est pas obligé de répondre sincèrement si vous lui êtes hostile ou s'il vous reconnaît comme un ennemi. Ce sort ne ramène pas l'âme de la créature dans son corps, seulement l'esprit qui l'animait. Ainsi, le cadavre ne peut pas apprendre de nouvelles informations, ne comprend rien de ce qui s'est passé depuis sa mort et ne peut pas faire de conjectures sur les événements futurs.

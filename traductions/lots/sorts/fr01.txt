@@ -1,0 +1,125 @@
+### Acid Splash => Aspersion acide
+Vous projetez une bulle d'acide. Choisissez une créature à portée, ou deux créatures à portée situées à 1,50 mètre ou moins l'une de l'autre. Une cible doit réussir un jet de sauvegarde de Dextérité ou subir 1d6 dégâts d'acide.
+
+Les dégâts de ce sort augmentent de 1d6 lorsque vous atteignez le niveau 5 (2d6), le niveau 11 (3d6) et le niveau 17 (4d6).
+
+### Chill Touch => Contact glacial
+Vous créez une main squelettique spectrale dans l'espace d'une créature à portée. Faites une attaque de sort à distance contre la créature pour l'assaillir du froid de la tombe. En cas de réussite, la cible subit 1d8 dégâts nécrotiques et ne peut pas récupérer de points de vie jusqu'au début de votre prochain tour. Jusque-là, la main reste agrippée à la cible.
+
+Si vous touchez une cible morte-vivante, celle-ci a également un désavantage aux jets d'attaque contre vous jusqu'à la fin de votre prochain tour.
+
+Les dégâts de ce sort augmentent de 1d8 lorsque vous atteignez le niveau 5 (2d8), le niveau 11 (3d8) et le niveau 17 (4d8).
+
+### Dancing Lights => Lumières dansantes
+Vous créez jusqu'à quatre lumières de la taille d'une torche, à portée, qui prennent l'apparence de torches, de lanternes ou d'orbes lumineux flottant dans les airs pour la durée du sort. Vous pouvez aussi combiner les quatre lumières en une seule forme lumineuse, vaguement humanoïde, de taille M. Quelle que soit la forme choisie, chaque lumière émet une lumière faible dans un rayon de 3 mètres.
+
+Par une action bonus lors de votre tour, vous pouvez déplacer les lumières de 18 mètres au maximum vers un nouvel emplacement à portée. Chaque lumière doit se trouver à 6 mètres ou moins d'une autre lumière créée par ce sort, et une lumière s'éteint si elle sort de la portée du sort.
+
+### Druidcraft => Druidisme
+En murmurant aux esprits de la nature, vous créez l'un des effets suivants à portée.
+
+• Vous créez un petit effet sensoriel inoffensif qui prédit le temps qu'il fera à votre emplacement au cours des prochaines 24 heures. L'effet peut prendre la forme d'un orbe doré pour un ciel dégagé, d'un nuage pour la pluie, de flocons qui tombent pour la neige, etc. Cet effet dure 1 round.
+
+• Vous faites instantanément éclore une fleur, s'ouvrir une gousse ou s'épanouir un bourgeon.
+
+• Vous créez un effet sensoriel instantané et inoffensif, comme des feuilles qui tombent, une bouffée de vent, le bruit d'un petit animal ou une légère odeur de putois. L'effet doit tenir dans un cube de 1,50 mètre d'arête.
+
+• Vous allumez ou éteignez instantanément une bougie, une torche ou un petit feu de camp.
+
+### Eldritch Blast => Décharge occulte
+Un rayon d'énergie crépitante file vers une créature à portée. Faites une attaque de sort à distance contre la cible. En cas de réussite, la cible subit 1d10 dégâts de force.
+
+Le sort crée plusieurs rayons lorsque vous atteignez des niveaux supérieurs : deux rayons au niveau 5, trois au niveau 11 et quatre au niveau 17. Vous pouvez diriger les rayons vers la même cible ou vers des cibles différentes. Faites un jet d'attaque distinct pour chaque rayon.
+
+### Fire Bolt => Trait de feu
+Vous lancez une particule de feu sur une créature ou un objet à portée. Faites une attaque de sort à distance contre la cible. En cas de réussite, la cible subit 1d10 dégâts de feu. Un objet inflammable touché par ce sort prend feu s'il n'est ni porté ni transporté.
+
+Les dégâts de ce sort augmentent de 1d10 lorsque vous atteignez le niveau 5 (2d10), le niveau 11 (3d10) et le niveau 17 (4d10).
+
+### Guidance => Assistance
+Vous touchez une créature consentante. Une fois avant la fin du sort, la cible peut lancer un d4 et ajouter le résultat à un test de caractéristique de son choix. Elle peut lancer le dé avant ou après avoir effectué le test. Le sort prend alors fin.
+
+### Light => Lumière
+M: une luciole ou de la mousse phosphorescente
+Vous touchez un objet dont aucune dimension ne dépasse 3 mètres. Jusqu'à la fin du sort, l'objet émet une lumière vive dans un rayon de 6 mètres et une lumière faible sur 6 mètres supplémentaires. La lumière peut avoir la couleur de votre choix. Recouvrir entièrement l'objet avec quelque chose d'opaque bloque la lumière. Le sort prend fin si vous le lancez de nouveau ou si vous y mettez fin par une action.
+
+Si vous ciblez un objet tenu ou porté par une créature hostile, celle-ci doit réussir un jet de sauvegarde de Dextérité pour éviter le sort.
+
+### Mage Hand => Main de mage
+Une main spectrale flottante apparaît en un point de votre choix à portée. La main dure pour toute la durée du sort ou jusqu'à ce que vous la congédiiez par une action. Elle disparaît si elle se trouve à plus de 9 mètres de vous ou si vous lancez de nouveau ce sort.
+
+Vous pouvez utiliser votre action pour contrôler la main. Vous pouvez vous en servir pour manipuler un objet, ouvrir une porte ou un contenant non verrouillés, ranger ou récupérer un objet dans un contenant ouvert, ou verser le contenu d'une fiole. Vous pouvez déplacer la main de 9 mètres au maximum chaque fois que vous l'utilisez.
+
+La main ne peut pas attaquer, activer d'objets magiques ni transporter plus de 5 kg.
+
+### Mending => Réparation
+M: deux magnétites
+Ce sort répare une unique cassure ou déchirure d'un objet que vous touchez, comme un maillon de chaîne brisé, les deux moitiés d'une clé cassée, une cape déchirée ou une outre qui fuit. Tant que la cassure ou la déchirure ne dépasse pas 30 centimètres dans aucune dimension, vous la réparez sans laisser la moindre trace des dégâts.
+
+Ce sort peut réparer physiquement un objet magique ou une créature artificielle, mais il ne peut pas rendre sa magie à un tel objet.
+
+### Message => Message
+M: un petit morceau de fil de cuivre
+Vous pointez le doigt vers une créature à portée et murmurez un message. La cible (et seulement la cible) entend le message et peut répondre dans un murmure que vous seul entendez.
+
+Vous pouvez lancer ce sort à travers des objets solides si vous connaissez bien la cible et savez qu'elle se trouve derrière l'obstacle. Un silence magique, 30 centimètres de pierre, 2,5 centimètres de métal ordinaire, une mince feuille de plomb ou 90 centimètres de bois bloquent le sort. Le sort n'a pas besoin de suivre une ligne droite et peut contourner librement les angles ou passer par des ouvertures.
+
+### Minor Illusion => Illusion mineure
+M: un bout de laine de mouton
+Vous créez, à portée, un son ou l'image d'un objet qui dure pour toute la durée du sort. L'illusion prend également fin si vous la congédiez par une action ou si vous lancez de nouveau ce sort.
+
+Si vous créez un son, son volume peut aller du murmure au hurlement. Il peut s'agir de votre voix, de la voix de quelqu'un d'autre, du rugissement d'un lion, d'un battement de tambours ou de tout autre son de votre choix. Le son peut se poursuivre sans faiblir pendant toute la durée du sort, ou vous pouvez émettre des sons distincts à différents moments avant la fin du sort.
+
+Si vous créez l'image d'un objet (une chaise, des empreintes boueuses ou un petit coffre, par exemple), elle ne doit pas dépasser un cube de 1,50 mètre d'arête. L'image ne peut produire ni son, ni lumière, ni odeur, ni aucun autre effet sensoriel. Une interaction physique avec l'image révèle qu'il s'agit d'une illusion, car les choses peuvent la traverser.
+
+Si une créature utilise son action pour examiner le son ou l'image, elle peut comprendre qu'il s'agit d'une illusion en réussissant un test d'Intelligence (Investigation) contre le DD de sauvegarde de votre sort. Si une créature perce l'illusion à jour, celle-ci devient floue pour elle.
+
+### Poison Spray => Bouffée de poison
+Vous tendez la main vers une créature que vous pouvez voir à portée et projetez une bouffée de gaz nocif de votre paume. La créature doit réussir un jet de sauvegarde de Constitution ou subir 1d12 dégâts de poison.
+
+Les dégâts de ce sort augmentent de 1d12 lorsque vous atteignez le niveau 5 (2d12), le niveau 11 (3d12) et le niveau 17 (4d12).
+
+### Prestidigitation => Prestidigitation
+Ce sort est un petit tour de magie que les lanceurs de sorts novices utilisent pour s'entraîner. Vous créez l'un des effets magiques suivants à portée.
+
+• Vous créez un effet sensoriel instantané et inoffensif, comme une pluie d'étincelles, une bouffée de vent, de légères notes de musique ou une odeur étrange.
+
+• Vous allumez ou éteignez instantanément une bougie, une torche ou un petit feu de camp.
+
+• Vous nettoyez ou salissez instantanément un objet d'un volume maximal de 30 décimètres cubes.
+
+• Vous refroidissez, réchauffez ou aromatisez jusqu'à 30 décimètres cubes de matière non vivante pendant 1 heure.
+
+• Vous faites apparaître une couleur, une petite marque ou un symbole sur un objet ou une surface pendant 1 heure.
+
+• Vous créez une babiole non magique ou une image illusoire qui tient dans votre main et qui dure jusqu'à la fin de votre prochain tour.
+
+Si vous lancez ce sort plusieurs fois, vous pouvez avoir jusqu'à trois de ses effets non instantanés actifs en même temps, et vous pouvez mettre fin à l'un d'eux par une action.
+
+### Produce Flame => Production de flamme
+Une flamme vacillante apparaît dans votre main. Elle y reste pour toute la durée du sort et ne vous blesse pas, pas plus qu'elle n'abîme votre équipement. La flamme émet une lumière vive dans un rayon de 3 mètres et une lumière faible sur 3 mètres supplémentaires. Le sort prend fin si vous y mettez fin par une action ou si vous le lancez de nouveau.
+
+Vous pouvez aussi attaquer avec la flamme, mais cela met fin au sort. Lorsque vous lancez ce sort, ou par une action lors d'un tour ultérieur, vous pouvez lancer la flamme sur une créature située à 9 mètres ou moins de vous. Faites une attaque de sort à distance. En cas de réussite, la cible subit 1d8 dégâts de feu.
+
+Les dégâts de ce sort augmentent de 1d8 lorsque vous atteignez le niveau 5 (2d8), le niveau 11 (3d8) et le niveau 17 (4d8).
+
+### Ray of Frost => Rayon de givre
+Un rayon glacial de lumière bleu-blanc file vers une créature à portée. Faites une attaque de sort à distance contre la cible. En cas de réussite, elle subit 1d8 dégâts de froid et sa vitesse est réduite de 3 mètres jusqu'au début de votre prochain tour.
+
+Les dégâts de ce sort augmentent de 1d8 lorsque vous atteignez le niveau 5 (2d8), le niveau 11 (3d8) et le niveau 17 (4d8).
+
+### Resistance => Résistance
+Vous touchez une créature consentante. Une fois avant la fin du sort, la cible peut lancer un d4 et ajouter le résultat à un jet de sauvegarde de son choix. Elle peut lancer le dé avant ou après le jet de sauvegarde. Le sort prend alors fin.
+
+### Sacred Flame => Flamme sacrée
+Un rayonnement semblable à une flamme descend sur une créature que vous pouvez voir à portée. La cible doit réussir un jet de sauvegarde de Dextérité ou subir 1d8 dégâts radiants. La cible ne bénéficie d'aucun abri contre ce jet de sauvegarde.
+
+Les dégâts de ce sort augmentent de 1d8 lorsque vous atteignez le niveau 5 (2d8), le niveau 11 (3d8) et le niveau 17 (4d8).
+
+### Shillelagh => Gourdin magique
+Le bois d'un gourdin ou d'un bâton que vous tenez est imprégné de la puissance de la nature. Pour la durée du sort, vous pouvez utiliser votre caractéristique d'incantation au lieu de la Force pour les jets d'attaque et de dégâts des attaques au corps à corps effectuées avec cette arme, et le dé de dégâts de l'arme devient un d8. L'arme devient également magique, si elle ne l'est pas déjà. Le sort prend fin si vous le lancez de nouveau ou si vous lâchez l'arme.
+
+### Shocking Grasp => Poigne électrique
+Un éclair jaillit de votre main pour électrocuter une créature que vous tentez de toucher. Faites une attaque de sort au corps à corps contre la cible. Vous avez un avantage au jet d'attaque si la cible porte une armure en métal. En cas de réussite, la cible subit 1d8 dégâts de foudre et ne peut pas effectuer de réaction jusqu'au début de son prochain tour.
+
+Les dégâts de ce sort augmentent de 1d8 lorsque vous atteignez le niveau 5 (2d8), le niveau 11 (3d8) et le niveau 17 (4d8).
