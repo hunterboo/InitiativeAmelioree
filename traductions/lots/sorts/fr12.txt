@@ -1,0 +1,170 @@
+### Flame Strike => Colonne de flamme
+M: une pincée de soufre
+Une colonne verticale de feu divin s'abat des cieux en grondant à l'endroit que vous désignez. Chaque créature située dans un cylindre de 3 mètres de rayon et 12 mètres de haut centré sur un point à portée doit effectuer un jet de sauvegarde de Dextérité. Une créature subit 4d6 dégâts de feu et 4d6 dégâts radiants en cas d'échec, ou la moitié de ces dégâts en cas de réussite.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, les dégâts de feu ou les dégâts radiants (au choix) augmentent de 1d6 par niveau d'emplacement au-delà du niveau 5.
+
+### Geas => Quête
+Vous placez un ordre magique sur une créature que vous pouvez voir à portée, la forçant à accomplir un service ou à s'abstenir d'une action ou d'une activité, selon votre décision. Si la créature peut vous comprendre, elle doit réussir un jet de sauvegarde de Sagesse ou être charmée par vous pour la durée du sort. Tant qu'elle est charmée par vous, la créature subit 5d10 dégâts psychiques chaque fois qu'elle agit d'une manière directement contraire à vos instructions, mais pas plus d'une fois par jour. Une créature qui ne peut pas vous comprendre n'est pas affectée par le sort.
+
+Vous pouvez donner l'ordre de votre choix, à l'exception d'une activité qui entraînerait une mort certaine. Si vous donnez un ordre suicidaire, le sort prend fin.
+
+Vous pouvez mettre fin au sort prématurément en utilisant une action pour le congédier. Un sort de délivrance des malédictions, de restauration supérieure ou de souhait y met également fin.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou 8, la durée est de 1 an. Avec un emplacement de niveau 9, le sort dure jusqu'à ce qu'il prenne fin grâce à l'un des sorts mentionnés ci-dessus.
+
+### Greater Restoration => Restauration supérieure
+M: de la poussière de diamant d'une valeur de 100 po, que le sort consume
+Vous imprégnez une créature que vous touchez d'énergie positive pour annuler un effet débilitant. Vous pouvez réduire de un le niveau d'épuisement de la cible, ou mettre fin à l'un des effets suivants qui l'affectent.
+
+• Un effet qui a charmé ou pétrifié la cible
+
+• Une malédiction, y compris le lien de la cible avec un objet magique maudit
+
+• Toute réduction de l'une des valeurs de caractéristique de la cible
+
+• Un effet qui réduit le maximum de points de vie de la cible
+
+### Hallow => Sanctification
+M: des herbes, des huiles et de l'encens d'une valeur minimale de 1 000 po, que le sort consume
+Vous touchez un point et imprégnez la zone qui l'entoure d'un pouvoir sacré (ou impie). La zone peut avoir un rayon de 18 mètres au maximum, et le sort échoue si ce rayon inclut une zone déjà soumise à un sort de sanctification. La zone affectée est soumise aux effets suivants.
+
+Premièrement, les célestes, les élémentaires, les fées, les fiélons et les morts-vivants ne peuvent pas entrer dans la zone, ni charmer, effrayer ou posséder les créatures qui s'y trouvent. Toute créature charmée, effrayée ou possédée par une telle créature cesse de l'être en entrant dans la zone. Vous pouvez exclure de cet effet un ou plusieurs de ces types de créatures.
+
+Deuxièmement, vous pouvez lier un effet supplémentaire à la zone. Choisissez l'effet dans la liste suivante, ou un effet proposé par le MD. Certains de ces effets s'appliquent aux créatures de la zone ; vous pouvez décider s'ils s'appliquent à toutes les créatures, à celles qui suivent une divinité ou un chef particulier, ou à celles d'une espèce donnée, comme les orques ou les trolls. Lorsqu'une créature susceptible d'être affectée entre dans la zone du sort pour la première fois lors d'un tour, ou y commence son tour, elle peut effectuer un jet de sauvegarde de Charisme. En cas de réussite, la créature ignore l'effet supplémentaire jusqu'à ce qu'elle quitte la zone.
+
+Courage : les créatures affectées ne peuvent pas être effrayées tant qu'elles sont dans la zone.
+
+Ténèbres : des ténèbres emplissent la zone. Ni la lumière normale ni la lumière magique créée par des sorts d'un niveau inférieur à celui de l'emplacement utilisé pour lancer ce sort ne peuvent éclairer la zone.
+
+Lumière du jour : une lumière vive emplit la zone. Les ténèbres magiques créées par des sorts d'un niveau inférieur à celui de l'emplacement utilisé pour lancer ce sort ne peuvent pas éteindre la lumière.
+
+Protection contre l'énergie : les créatures affectées dans la zone ont la résistance à un type de dégâts de votre choix, à l'exception des dégâts contondants, perforants et tranchants.
+
+Vulnérabilité à l'énergie : les créatures affectées dans la zone ont une vulnérabilité à un type de dégâts de votre choix, à l'exception des dégâts contondants, perforants et tranchants.
+
+Repos éternel : les cadavres enterrés dans la zone ne peuvent pas être transformés en morts-vivants.
+
+Interférence extradimensionnelle : les créatures affectées ne peuvent ni se déplacer ni voyager par téléportation ou par des moyens extradimensionnels ou interplanaires.
+
+Terreur : les créatures affectées sont effrayées tant qu'elles sont dans la zone.
+
+Silence : aucun son ne peut sortir de la zone, ni l'atteindre.
+
+Don des langues : les créatures affectées peuvent communiquer avec toute autre créature de la zone, même si elles n'ont aucune langue en commun.
+
+### Hold Monster => Immobilisation de monstre
+M: un petit morceau de fer droit
+Choisissez une créature que vous pouvez voir à portée. La cible doit réussir un jet de sauvegarde de Sagesse ou être paralysée pour la durée du sort. Ce sort n'a aucun effet sur les morts-vivants. À la fin de chacun de ses tours, la cible peut effectuer un nouveau jet de sauvegarde de Sagesse. En cas de réussite, le sort prend fin pour elle.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 5. Les créatures doivent se trouver à 9 mètres ou moins les unes des autres lorsque vous les ciblez.
+
+### Insect Plague => Fléau d'insectes
+M: quelques grains de sucre, quelques grains de céréales et une trace de graisse
+Des nuées de criquets voraces remplissent une sphère de 6 mètres de rayon centrée sur un point de votre choix à portée. La sphère contourne les angles. Elle persiste pour toute la durée du sort, et sa zone est une zone à visibilité réduite. La zone de la sphère est un terrain difficile.
+
+Lorsque la zone apparaît, chaque créature qui s'y trouve doit effectuer un jet de sauvegarde de Constitution. Une créature subit 4d10 dégâts perforants en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Une créature doit aussi effectuer ce jet lorsqu'elle entre dans la zone du sort pour la première fois lors d'un tour, ou qu'elle y termine son tour.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, les dégâts augmentent de 1d10 par niveau d'emplacement au-delà du niveau 5.
+
+### Legend Lore => Mythes et légendes
+M: de l'encens d'une valeur minimale de 250 po, que le sort consume, et quatre bandes d'ivoire d'une valeur minimale de 50 po chacune
+Nommez ou décrivez une personne, un lieu ou un objet. Le sort vous fait venir à l'esprit un bref résumé des connaissances importantes sur ce que vous avez nommé. Ces connaissances peuvent prendre la forme de récits actuels, d'histoires oubliées, voire de savoirs secrets qui n'ont jamais été largement connus. Si ce que vous avez nommé n'a pas d'importance légendaire, vous n'obtenez aucune information.
+
+Plus vous disposez déjà d'informations sur le sujet, plus celles que vous recevez sont précises et détaillées. Les informations obtenues sont exactes, mais peuvent être formulées de manière imagée. Par exemple, si vous tenez une mystérieuse hache magique, le sort pourrait vous apprendre ceci : « Malheur au malfaisant dont la main touche la hache, car même le manche tranche la main des méchants. Seul un véritable Enfant de la Pierre, qui aime Moradin et en est aimé, peut éveiller les véritables pouvoirs de la hache, et seulement en prononçant le mot sacré Rudnogg. »
+
+### Mass Cure Wounds => Soins de groupe
+Une vague d'énergie curative déferle à partir d'un point de votre choix à portée. Choisissez jusqu'à six créatures situées dans une sphère de 9 mètres de rayon centrée sur ce point. Chaque cible récupère un nombre de points de vie égal à 3d8 + le modificateur de votre caractéristique d'incantation. Ce sort n'a aucun effet sur les morts-vivants et les créatures artificielles.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, les soins augmentent de 1d8 par niveau d'emplacement au-delà du niveau 5.
+
+### Mislead => Double illusoire
+Vous devenez invisible au moment même où un double illusoire de vous-même apparaît là où vous vous tenez. Le double dure pour toute la durée du sort, mais l'invisibilité prend fin si vous attaquez ou lancez un sort.
+
+Vous pouvez utiliser votre action pour déplacer votre double illusoire d'une distance allant jusqu'à deux fois votre vitesse, et lui faire faire des gestes, parler et se comporter comme vous le souhaitez. Vous pouvez voir par ses yeux et entendre par ses oreilles comme si vous vous trouviez à sa place. À chacun de vos tours, par une action bonus, vous pouvez passer de ses sens aux vôtres, ou inversement. Tant que vous utilisez ses sens, vous êtes aveuglé et assourdi en ce qui concerne votre propre environnement.
+
+### Modify Memory => Modification de mémoire
+Vous tentez de remodeler les souvenirs d'une autre créature. Une créature que vous pouvez voir doit effectuer un jet de sauvegarde de Sagesse. Si vous la combattez, elle a un avantage à ce jet. En cas d'échec, la cible est charmée par vous pour la durée du sort. La cible charmée est neutralisée et n'a pas conscience de ce qui l'entoure, mais elle peut toujours vous entendre. Si elle subit des dégâts ou est ciblée par un autre sort, ce sort prend fin et aucun de ses souvenirs n'est modifié.
+
+Tant que dure le charme, vous pouvez modifier le souvenir qu'a la cible d'un événement qu'elle a vécu au cours des dernières 24 heures et qui n'a pas duré plus de 10 minutes. Vous pouvez effacer définitivement tout souvenir de l'événement, permettre à la cible de se le rappeler avec une clarté parfaite et dans les moindres détails, modifier son souvenir des détails de l'événement, ou créer le souvenir d'un autre événement.
+
+Vous devez parler à la cible pour décrire comment ses souvenirs sont modifiés, et elle doit pouvoir comprendre votre langue pour que les souvenirs modifiés s'enracinent. Son esprit comble les lacunes de votre description. Si le sort prend fin avant que vous ayez fini de décrire les souvenirs modifiés, la mémoire de la créature n'est pas altérée. Sinon, les souvenirs modifiés s'installent à la fin du sort.
+
+Un souvenir modifié n'affecte pas forcément le comportement d'une créature, notamment s'il contredit ses inclinations naturelles, son alignement ou ses convictions. Un souvenir modifié illogique, comme celui d'avoir adoré s'asperger d'acide, est rejeté, peut-être comme un mauvais rêve. Le MD peut juger un souvenir modifié trop absurde pour affecter la créature de manière significative.
+
+Un sort de délivrance des malédictions ou de restauration supérieure lancé sur la cible lui rend ses véritables souvenirs.
+
+Aux niveaux supérieurs : si vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, vous pouvez modifier les souvenirs de la cible concernant un événement remontant jusqu'à 7 jours (niveau 6), 30 jours (niveau 7), 1 an (niveau 8) ou à n'importe quel moment de son passé (niveau 9).
+
+### Passwall => Passe-muraille
+M: une pincée de graines de sésame
+Un passage apparaît en un point de votre choix que vous pouvez voir sur une surface en bois, en plâtre ou en pierre (comme un mur, un plafond ou un sol) à portée, et il dure pour toute la durée du sort. Vous choisissez les dimensions de l'ouverture : jusqu'à 1,50 mètre de large, 2,40 mètres de haut et 6 mètres de profondeur. Le passage ne crée aucune instabilité dans la structure qui l'entoure.
+
+Lorsque l'ouverture disparaît, les créatures ou objets qui se trouvent encore dans le passage créé par le sort sont expulsés sans dommage vers l'espace inoccupé le plus proche de la surface sur laquelle vous avez lancé le sort.
+
+### Planar Binding => Lien planaire
+M: un joyau d'une valeur minimale de 1 000 po, que le sort consume
+Grâce à ce sort, vous tentez de lier un céleste, un élémentaire, une fée ou un fiélon à votre service. La créature doit rester à portée pendant toute l'incantation du sort. (En général, la créature est d'abord convoquée au centre d'un cercle magique inversé pour la garder prisonnière pendant l'incantation.) À la fin de l'incantation, la cible doit effectuer un jet de sauvegarde de Charisme. En cas d'échec, elle est liée à votre service pour la durée du sort. Si la créature a été convoquée ou créée par un autre sort, la durée de ce sort est prolongée pour égaler celle de celui-ci.
+
+Une créature liée doit suivre vos instructions de son mieux. Vous pouvez lui ordonner de vous accompagner dans une aventure, de garder un lieu ou de transmettre un message. La créature obéit à la lettre de vos instructions mais, si elle vous est hostile, elle s'efforce de déformer vos paroles pour atteindre ses propres objectifs. Si la créature accomplit entièrement vos instructions avant la fin du sort, elle vient vous en rendre compte si vous êtes sur le même plan d'existence. Si vous êtes sur un autre plan d'existence, elle retourne à l'endroit où vous l'avez liée et y reste jusqu'à la fin du sort.
+
+Aux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau supérieur, la durée passe à 10 jours avec un emplacement de niveau 6, à 30 jours avec un emplacement de niveau 7, à 180 jours avec un emplacement de niveau 8, et à un an et un jour avec un emplacement de niveau 9.
+
+### Raise Dead => Rappel à la vie
+M: un diamant d'une valeur minimale de 500 po, que le sort consume
+Vous ramenez à la vie une créature morte que vous touchez, à condition qu'elle soit morte depuis 10 jours au plus. Si l'âme de la créature est à la fois consentante et libre de rejoindre son corps, la créature revient à la vie avec 1 point de vie.
+
+Ce sort neutralise également les poisons et guérit les maladies non magiques qui affectaient la créature au moment de sa mort. Il ne supprime cependant pas les maladies magiques, les malédictions ni les effets similaires ; si ceux-ci ne sont pas supprimés avant l'incantation, ils font effet lorsque la créature revient à la vie. Le sort ne peut pas ramener à la vie un mort-vivant.
+
+Ce sort referme toutes les blessures mortelles, mais il ne restaure pas les parties du corps manquantes. S'il manque à la créature des parties du corps ou des organes indispensables à sa survie (sa tête, par exemple), le sort échoue automatiquement.
+
+Revenir d'entre les morts est une épreuve. La cible subit un malus de -4 à tous ses jets d'attaque, jets de sauvegarde et tests de caractéristique. Chaque fois qu'elle termine un repos long, le malus diminue de 1, jusqu'à disparaître.
+
+### Reincarnate => Réincarnation
+M: des huiles et des onguents rares d'une valeur minimale de 1 000 po, que le sort consume
+Vous touchez un humanoïde mort ou un morceau d'humanoïde mort. À condition que la créature soit morte depuis 10 jours au plus, le sort lui forme un nouveau corps adulte, puis appelle son âme à y entrer. Si l'âme de la cible n'est pas libre ou n'est pas consentante, le sort échoue.
+
+La magie façonne un nouveau corps que la créature va habiter, ce qui change probablement sa race. Le MD lance un d100 et consulte la table suivante pour déterminer la forme que prend la créature en revenant à la vie, ou il choisit lui-même une forme.
+
+d100 - Race :
+01-04 Drakéide
+05-13 Nain des collines
+14-21 Nain des montagnes
+22-25 Elfe noir
+26-34 Haut-elfe
+35-42 Elfe des bois
+43-46 Gnome des forêts
+47-52 Gnome des roches
+53-56 Demi-elfe
+57-60 Demi-orc
+61-68 Halfelin pied-léger
+69-76 Halfelin robuste
+77-96 Humain
+97-00 Tieffelin
+
+La créature réincarnée se souvient de sa vie et de ses expériences passées. Elle conserve les capacités qu'elle avait sous sa forme d'origine, mais elle échange sa race d'origine contre la nouvelle et modifie ses traits raciaux en conséquence.
+
+### Scrying => Scrutation
+M: un focaliseur d'une valeur minimale de 1 000 po, comme une boule de cristal, un miroir en argent ou un bassin rempli d'eau bénite
+Vous pouvez voir et entendre une créature de votre choix qui se trouve sur le même plan d'existence que vous. La cible doit effectuer un jet de sauvegarde de Sagesse, modifié selon la façon dont vous la connaissez et le lien physique que vous avez avec elle. Si une cible sait que vous lancez ce sort, elle peut échouer volontairement à son jet si elle souhaite être observée.
+
+Connaissance - modificateur au jet
+
+Indirecte (vous avez entendu parler de la cible) - +5
+
+Directe (vous avez rencontré la cible) - +0
+Intime (vous connaissez bien la cible) - -5
+
+Lien - modificateur au jet
+
+Portrait ou image - -2
+
+Possession ou vêtement - -4
+
+Partie du corps, mèche de cheveux, morceau d'ongle ou autre - -10
+
+En cas de réussite, la cible n'est pas affectée, et vous ne pouvez plus utiliser ce sort contre elle pendant 24 heures.
+
+En cas d'échec, le sort crée un capteur invisible à 3 mètres ou moins de la cible. Vous pouvez voir et entendre à travers le capteur comme si vous y étiez. Le capteur se déplace avec la cible et reste à 3 mètres ou moins d'elle pour la durée du sort. Une créature capable de voir les objets invisibles voit le capteur comme un orbe lumineux de la taille de votre poing environ.
+
+Au lieu de cibler une créature, vous pouvez choisir comme cible de ce sort un lieu que vous avez déjà vu. Dans ce cas, le capteur apparaît à cet endroit et ne se déplace pas.

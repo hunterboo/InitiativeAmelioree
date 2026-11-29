@@ -2947,6 +2947,212 @@
   "Components": "V, S, M (une poignée de sable, une goutte d'encre et une plume d'écriture arrachée à un oiseau endormi)",
   "Description": "Ce sort façonne les rêves d'une créature. Choisissez comme cible une créature que vous connaissez. La cible doit se trouver sur le même plan d'existence que vous. Les créatures qui ne dorment pas, comme les elfes, ne peuvent pas être contactées par ce sort. Vous, ou une créature consentante que vous touchez, entrez en transe et servez de messager. Pendant la transe, le messager est conscient de ce qui l'entoure, mais il ne peut ni agir ni se déplacer.\n\nSi la cible est endormie, le messager apparaît dans ses rêves et peut converser avec elle tant qu'elle reste endormie, pendant toute la durée du sort. Le messager peut aussi façonner le décor du rêve, en créant des paysages, des objets et d'autres images. Il peut sortir de sa transe à tout moment, ce qui met fin prématurément à l'effet du sort. La cible se souvient parfaitement du rêve à son réveil. Si la cible est éveillée lorsque vous lancez le sort, le messager le sait, et il peut soit mettre fin à la transe (et au sort), soit attendre que la cible s'endorme, moment où il apparaît dans ses rêves.\n\nVous pouvez donner au messager une apparence monstrueuse et terrifiante aux yeux de la cible. Dans ce cas, le messager peut transmettre un message de dix mots au maximum, puis la cible doit effectuer un jet de sauvegarde de Sagesse. En cas d'échec, les échos de cette monstruosité fantasmagorique engendrent un cauchemar qui dure tout le sommeil de la cible et l'empêche de tirer le moindre bénéfice de ce repos. De plus, au réveil, la cible subit 3d6 dégâts psychiques.\n\nSi vous possédez une partie du corps de la cible, une mèche de cheveux, une rognure d'ongle ou un fragment similaire, la cible effectue son jet de sauvegarde avec un désavantage."
  },
+ "Flame Strike": {
+  "Name": "Colonne de flamme",
+  "School": "Évocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (une pincée de soufre)",
+  "Description": "Une colonne verticale de feu divin s'abat des cieux en grondant à l'endroit que vous désignez. Chaque créature située dans un cylindre de 3 mètres de rayon et 12 mètres de haut centré sur un point à portée doit effectuer un jet de sauvegarde de Dextérité. Une créature subit 4d6 dégâts de feu et 4d6 dégâts radiants en cas d'échec, ou la moitié de ces dégâts en cas de réussite.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, les dégâts de feu ou les dégâts radiants (au choix) augmentent de 1d6 par niveau d'emplacement au-delà du niveau 5."
+ },
+ "Geas": {
+  "Name": "Quête",
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide",
+   "Paladin",
+   "Magicien"
+  ],
+  "CastingTime": "1 minute",
+  "Range": "18 mètres",
+  "Duration": "30 jours",
+  "Components": "V",
+  "Description": "Vous placez un ordre magique sur une créature que vous pouvez voir à portée, la forçant à accomplir un service ou à s'abstenir d'une action ou d'une activité, selon votre décision. Si la créature peut vous comprendre, elle doit réussir un jet de sauvegarde de Sagesse ou être charmée par vous pour la durée du sort. Tant qu'elle est charmée par vous, la créature subit 5d10 dégâts psychiques chaque fois qu'elle agit d'une manière directement contraire à vos instructions, mais pas plus d'une fois par jour. Une créature qui ne peut pas vous comprendre n'est pas affectée par le sort.\n\nVous pouvez donner l'ordre de votre choix, à l'exception d'une activité qui entraînerait une mort certaine. Si vous donnez un ordre suicidaire, le sort prend fin.\n\nVous pouvez mettre fin au sort prématurément en utilisant une action pour le congédier. Un sort de délivrance des malédictions, de restauration supérieure ou de souhait y met également fin.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 7 ou 8, la durée est de 1 an. Avec un emplacement de niveau 9, le sort dure jusqu'à ce qu'il prenne fin grâce à l'un des sorts mentionnés ci-dessus."
+ },
+ "Greater Restoration": {
+  "Name": "Restauration supérieure",
+  "School": "Abjuration",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (de la poussière de diamant d'une valeur de 100 po, que le sort consume)",
+  "Description": "Vous imprégnez une créature que vous touchez d'énergie positive pour annuler un effet débilitant. Vous pouvez réduire de un le niveau d'épuisement de la cible, ou mettre fin à l'un des effets suivants qui l'affectent.\n\n• Un effet qui a charmé ou pétrifié la cible\n\n• Une malédiction, y compris le lien de la cible avec un objet magique maudit\n\n• Toute réduction de l'une des valeurs de caractéristique de la cible\n\n• Un effet qui réduit le maximum de points de vie de la cible"
+ },
+ "Hallow": {
+  "Name": "Sanctification",
+  "School": "Évocation",
+  "Classes": [
+   "Clerc"
+  ],
+  "CastingTime": "24 heures",
+  "Range": "Contact",
+  "Duration": "Jusqu'à dissipation",
+  "Components": "V, S, M (des herbes, des huiles et de l'encens d'une valeur minimale de 1 000 po, que le sort consume)",
+  "Description": "Vous touchez un point et imprégnez la zone qui l'entoure d'un pouvoir sacré (ou impie). La zone peut avoir un rayon de 18 mètres au maximum, et le sort échoue si ce rayon inclut une zone déjà soumise à un sort de sanctification. La zone affectée est soumise aux effets suivants.\n\nPremièrement, les célestes, les élémentaires, les fées, les fiélons et les morts-vivants ne peuvent pas entrer dans la zone, ni charmer, effrayer ou posséder les créatures qui s'y trouvent. Toute créature charmée, effrayée ou possédée par une telle créature cesse de l'être en entrant dans la zone. Vous pouvez exclure de cet effet un ou plusieurs de ces types de créatures.\n\nDeuxièmement, vous pouvez lier un effet supplémentaire à la zone. Choisissez l'effet dans la liste suivante, ou un effet proposé par le MD. Certains de ces effets s'appliquent aux créatures de la zone ; vous pouvez décider s'ils s'appliquent à toutes les créatures, à celles qui suivent une divinité ou un chef particulier, ou à celles d'une espèce donnée, comme les orques ou les trolls. Lorsqu'une créature susceptible d'être affectée entre dans la zone du sort pour la première fois lors d'un tour, ou y commence son tour, elle peut effectuer un jet de sauvegarde de Charisme. En cas de réussite, la créature ignore l'effet supplémentaire jusqu'à ce qu'elle quitte la zone.\n\nCourage : les créatures affectées ne peuvent pas être effrayées tant qu'elles sont dans la zone.\n\nTénèbres : des ténèbres emplissent la zone. Ni la lumière normale ni la lumière magique créée par des sorts d'un niveau inférieur à celui de l'emplacement utilisé pour lancer ce sort ne peuvent éclairer la zone.\n\nLumière du jour : une lumière vive emplit la zone. Les ténèbres magiques créées par des sorts d'un niveau inférieur à celui de l'emplacement utilisé pour lancer ce sort ne peuvent pas éteindre la lumière.\n\nProtection contre l'énergie : les créatures affectées dans la zone ont la résistance à un type de dégâts de votre choix, à l'exception des dégâts contondants, perforants et tranchants.\n\nVulnérabilité à l'énergie : les créatures affectées dans la zone ont une vulnérabilité à un type de dégâts de votre choix, à l'exception des dégâts contondants, perforants et tranchants.\n\nRepos éternel : les cadavres enterrés dans la zone ne peuvent pas être transformés en morts-vivants.\n\nInterférence extradimensionnelle : les créatures affectées ne peuvent ni se déplacer ni voyager par téléportation ou par des moyens extradimensionnels ou interplanaires.\n\nTerreur : les créatures affectées sont effrayées tant qu'elles sont dans la zone.\n\nSilence : aucun son ne peut sortir de la zone, ni l'atteindre.\n\nDon des langues : les créatures affectées peuvent communiquer avec toute autre créature de la zone, même si elles n'ont aucune langue en commun."
+ },
+ "Hold Monster": {
+  "Name": "Immobilisation de monstre",
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Ensorceleur",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "27 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S, M (un petit morceau de fer droit)",
+  "Description": "Choisissez une créature que vous pouvez voir à portée. La cible doit réussir un jet de sauvegarde de Sagesse ou être paralysée pour la durée du sort. Ce sort n'a aucun effet sur les morts-vivants. À la fin de chacun de ses tours, la cible peut effectuer un nouveau jet de sauvegarde de Sagesse. En cas de réussite, le sort prend fin pour elle.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, vous pouvez cibler une créature supplémentaire par niveau d'emplacement au-delà du niveau 5. Les créatures doivent se trouver à 9 mètres ou moins les unes des autres lorsque vous les ciblez."
+ },
+ "Insect Plague": {
+  "Name": "Fléau d'insectes",
+  "School": "Invocation",
+  "Classes": [
+   "Clerc",
+   "Druide",
+   "Ensorceleur"
+  ],
+  "CastingTime": "1 action",
+  "Range": "90 mètres",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S, M (quelques grains de sucre, quelques grains de céréales et une trace de graisse)",
+  "Description": "Des nuées de criquets voraces remplissent une sphère de 6 mètres de rayon centrée sur un point de votre choix à portée. La sphère contourne les angles. Elle persiste pour toute la durée du sort, et sa zone est une zone à visibilité réduite. La zone de la sphère est un terrain difficile.\n\nLorsque la zone apparaît, chaque créature qui s'y trouve doit effectuer un jet de sauvegarde de Constitution. Une créature subit 4d10 dégâts perforants en cas d'échec, ou la moitié de ces dégâts en cas de réussite. Une créature doit aussi effectuer ce jet lorsqu'elle entre dans la zone du sort pour la première fois lors d'un tour, ou qu'elle y termine son tour.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, les dégâts augmentent de 1d10 par niveau d'emplacement au-delà du niveau 5."
+ },
+ "Legend Lore": {
+  "Name": "Mythes et légendes",
+  "School": "Divination",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Magicien"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "Personnelle",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (de l'encens d'une valeur minimale de 250 po, que le sort consume, et quatre bandes d'ivoire d'une valeur minimale de 50 po chacune)",
+  "Description": "Nommez ou décrivez une personne, un lieu ou un objet. Le sort vous fait venir à l'esprit un bref résumé des connaissances importantes sur ce que vous avez nommé. Ces connaissances peuvent prendre la forme de récits actuels, d'histoires oubliées, voire de savoirs secrets qui n'ont jamais été largement connus. Si ce que vous avez nommé n'a pas d'importance légendaire, vous n'obtenez aucune information.\n\nPlus vous disposez déjà d'informations sur le sujet, plus celles que vous recevez sont précises et détaillées. Les informations obtenues sont exactes, mais peuvent être formulées de manière imagée. Par exemple, si vous tenez une mystérieuse hache magique, le sort pourrait vous apprendre ceci : « Malheur au malfaisant dont la main touche la hache, car même le manche tranche la main des méchants. Seul un véritable Enfant de la Pierre, qui aime Moradin et en est aimé, peut éveiller les véritables pouvoirs de la hache, et seulement en prononçant le mot sacré Rudnogg. »"
+ },
+ "Mass Cure Wounds": {
+  "Name": "Soins de groupe",
+  "School": "Évocation",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide"
+  ],
+  "CastingTime": "1 action",
+  "Range": "18 mètres",
+  "Duration": "Instantanée",
+  "Components": "V, S",
+  "Description": "Une vague d'énergie curative déferle à partir d'un point de votre choix à portée. Choisissez jusqu'à six créatures situées dans une sphère de 9 mètres de rayon centrée sur ce point. Chaque cible récupère un nombre de points de vie égal à 3d8 + le modificateur de votre caractéristique d'incantation. Ce sort n'a aucun effet sur les morts-vivants et les créatures artificielles.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, les soins augmentent de 1d8 par niveau d'emplacement au-delà du niveau 5."
+ },
+ "Mislead": {
+  "Name": "Double illusoire",
+  "School": "Illusion",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "Personnelle",
+  "Duration": "Concentration, jusqu'à 1 heure",
+  "Components": "S",
+  "Description": "Vous devenez invisible au moment même où un double illusoire de vous-même apparaît là où vous vous tenez. Le double dure pour toute la durée du sort, mais l'invisibilité prend fin si vous attaquez ou lancez un sort.\n\nVous pouvez utiliser votre action pour déplacer votre double illusoire d'une distance allant jusqu'à deux fois votre vitesse, et lui faire faire des gestes, parler et se comporter comme vous le souhaitez. Vous pouvez voir par ses yeux et entendre par ses oreilles comme si vous vous trouviez à sa place. À chacun de vos tours, par une action bonus, vous pouvez passer de ses sens aux vôtres, ou inversement. Tant que vous utilisez ses sens, vous êtes aveuglé et assourdi en ce qui concerne votre propre environnement."
+ },
+ "Modify Memory": {
+  "Name": "Modification de mémoire",
+  "School": "Enchantement",
+  "Classes": [
+   "Barde",
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "9 mètres",
+  "Duration": "Concentration, jusqu'à 1 minute",
+  "Components": "V, S",
+  "Description": "Vous tentez de remodeler les souvenirs d'une autre créature. Une créature que vous pouvez voir doit effectuer un jet de sauvegarde de Sagesse. Si vous la combattez, elle a un avantage à ce jet. En cas d'échec, la cible est charmée par vous pour la durée du sort. La cible charmée est neutralisée et n'a pas conscience de ce qui l'entoure, mais elle peut toujours vous entendre. Si elle subit des dégâts ou est ciblée par un autre sort, ce sort prend fin et aucun de ses souvenirs n'est modifié.\n\nTant que dure le charme, vous pouvez modifier le souvenir qu'a la cible d'un événement qu'elle a vécu au cours des dernières 24 heures et qui n'a pas duré plus de 10 minutes. Vous pouvez effacer définitivement tout souvenir de l'événement, permettre à la cible de se le rappeler avec une clarté parfaite et dans les moindres détails, modifier son souvenir des détails de l'événement, ou créer le souvenir d'un autre événement.\n\nVous devez parler à la cible pour décrire comment ses souvenirs sont modifiés, et elle doit pouvoir comprendre votre langue pour que les souvenirs modifiés s'enracinent. Son esprit comble les lacunes de votre description. Si le sort prend fin avant que vous ayez fini de décrire les souvenirs modifiés, la mémoire de la créature n'est pas altérée. Sinon, les souvenirs modifiés s'installent à la fin du sort.\n\nUn souvenir modifié n'affecte pas forcément le comportement d'une créature, notamment s'il contredit ses inclinations naturelles, son alignement ou ses convictions. Un souvenir modifié illogique, comme celui d'avoir adoré s'asperger d'acide, est rejeté, peut-être comme un mauvais rêve. Le MD peut juger un souvenir modifié trop absurde pour affecter la créature de manière significative.\n\nUn sort de délivrance des malédictions ou de restauration supérieure lancé sur la cible lui rend ses véritables souvenirs.\n\nAux niveaux supérieurs : si vous lancez ce sort en utilisant un emplacement de sort de niveau 6 ou supérieur, vous pouvez modifier les souvenirs de la cible concernant un événement remontant jusqu'à 7 jours (niveau 6), 30 jours (niveau 7), 1 an (niveau 8) ou à n'importe quel moment de son passé (niveau 9)."
+ },
+ "Passwall": {
+  "Name": "Passe-muraille",
+  "School": "Transmutation",
+  "Classes": [
+   "Magicien"
+  ],
+  "CastingTime": "1 action",
+  "Range": "9 mètres",
+  "Duration": "1 heure",
+  "Components": "V, S, M (une pincée de graines de sésame)",
+  "Description": "Un passage apparaît en un point de votre choix que vous pouvez voir sur une surface en bois, en plâtre ou en pierre (comme un mur, un plafond ou un sol) à portée, et il dure pour toute la durée du sort. Vous choisissez les dimensions de l'ouverture : jusqu'à 1,50 mètre de large, 2,40 mètres de haut et 6 mètres de profondeur. Le passage ne crée aucune instabilité dans la structure qui l'entoure.\n\nLorsque l'ouverture disparaît, les créatures ou objets qui se trouvent encore dans le passage créé par le sort sont expulsés sans dommage vers l'espace inoccupé le plus proche de la surface sur laquelle vous avez lancé le sort."
+ },
+ "Planar Binding": {
+  "Name": "Lien planaire",
+  "School": "Abjuration",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide",
+   "Magicien"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "18 mètres",
+  "Duration": "24 heures",
+  "Components": "V, S, M (un joyau d'une valeur minimale de 1 000 po, que le sort consume)",
+  "Description": "Grâce à ce sort, vous tentez de lier un céleste, un élémentaire, une fée ou un fiélon à votre service. La créature doit rester à portée pendant toute l'incantation du sort. (En général, la créature est d'abord convoquée au centre d'un cercle magique inversé pour la garder prisonnière pendant l'incantation.) À la fin de l'incantation, la cible doit effectuer un jet de sauvegarde de Charisme. En cas d'échec, elle est liée à votre service pour la durée du sort. Si la créature a été convoquée ou créée par un autre sort, la durée de ce sort est prolongée pour égaler celle de celui-ci.\n\nUne créature liée doit suivre vos instructions de son mieux. Vous pouvez lui ordonner de vous accompagner dans une aventure, de garder un lieu ou de transmettre un message. La créature obéit à la lettre de vos instructions mais, si elle vous est hostile, elle s'efforce de déformer vos paroles pour atteindre ses propres objectifs. Si la créature accomplit entièrement vos instructions avant la fin du sort, elle vient vous en rendre compte si vous êtes sur le même plan d'existence. Si vous êtes sur un autre plan d'existence, elle retourne à l'endroit où vous l'avez liée et y reste jusqu'à la fin du sort.\n\nAux niveaux supérieurs : lorsque vous lancez ce sort en utilisant un emplacement de sort de niveau supérieur, la durée passe à 10 jours avec un emplacement de niveau 6, à 30 jours avec un emplacement de niveau 7, à 180 jours avec un emplacement de niveau 8, et à un an et un jour avec un emplacement de niveau 9."
+ },
+ "Raise Dead": {
+  "Name": "Rappel à la vie",
+  "School": "Nécromancie",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Paladin"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (un diamant d'une valeur minimale de 500 po, que le sort consume)",
+  "Description": "Vous ramenez à la vie une créature morte que vous touchez, à condition qu'elle soit morte depuis 10 jours au plus. Si l'âme de la créature est à la fois consentante et libre de rejoindre son corps, la créature revient à la vie avec 1 point de vie.\n\nCe sort neutralise également les poisons et guérit les maladies non magiques qui affectaient la créature au moment de sa mort. Il ne supprime cependant pas les maladies magiques, les malédictions ni les effets similaires ; si ceux-ci ne sont pas supprimés avant l'incantation, ils font effet lorsque la créature revient à la vie. Le sort ne peut pas ramener à la vie un mort-vivant.\n\nCe sort referme toutes les blessures mortelles, mais il ne restaure pas les parties du corps manquantes. S'il manque à la créature des parties du corps ou des organes indispensables à sa survie (sa tête, par exemple), le sort échoue automatiquement.\n\nRevenir d'entre les morts est une épreuve. La cible subit un malus de -4 à tous ses jets d'attaque, jets de sauvegarde et tests de caractéristique. Chaque fois qu'elle termine un repos long, le malus diminue de 1, jusqu'à disparaître."
+ },
+ "Reincarnate": {
+  "Name": "Réincarnation",
+  "School": "Transmutation",
+  "Classes": [
+   "Druide"
+  ],
+  "CastingTime": "1 heure",
+  "Range": "Contact",
+  "Duration": "Instantanée",
+  "Components": "V, S, M (des huiles et des onguents rares d'une valeur minimale de 1 000 po, que le sort consume)",
+  "Description": "Vous touchez un humanoïde mort ou un morceau d'humanoïde mort. À condition que la créature soit morte depuis 10 jours au plus, le sort lui forme un nouveau corps adulte, puis appelle son âme à y entrer. Si l'âme de la cible n'est pas libre ou n'est pas consentante, le sort échoue.\n\nLa magie façonne un nouveau corps que la créature va habiter, ce qui change probablement sa race. Le MD lance un d100 et consulte la table suivante pour déterminer la forme que prend la créature en revenant à la vie, ou il choisit lui-même une forme.\n\nd100 - Race :\n01-04 Drakéide\n05-13 Nain des collines\n14-21 Nain des montagnes\n22-25 Elfe noir\n26-34 Haut-elfe\n35-42 Elfe des bois\n43-46 Gnome des forêts\n47-52 Gnome des roches\n53-56 Demi-elfe\n57-60 Demi-orc\n61-68 Halfelin pied-léger\n69-76 Halfelin robuste\n77-96 Humain\n97-00 Tieffelin\n\nLa créature réincarnée se souvient de sa vie et de ses expériences passées. Elle conserve les capacités qu'elle avait sous sa forme d'origine, mais elle échange sa race d'origine contre la nouvelle et modifie ses traits raciaux en conséquence."
+ },
+ "Scrying": {
+  "Name": "Scrutation",
+  "School": "Divination",
+  "Classes": [
+   "Barde",
+   "Clerc",
+   "Druide",
+   "Occultiste",
+   "Magicien"
+  ],
+  "CastingTime": "10 minutes",
+  "Range": "Personnelle",
+  "Duration": "Concentration, jusqu'à 10 minutes",
+  "Components": "V, S, M (un focaliseur d'une valeur minimale de 1 000 po, comme une boule de cristal, un miroir en argent ou un bassin rempli d'eau bénite)",
+  "Description": "Vous pouvez voir et entendre une créature de votre choix qui se trouve sur le même plan d'existence que vous. La cible doit effectuer un jet de sauvegarde de Sagesse, modifié selon la façon dont vous la connaissez et le lien physique que vous avez avec elle. Si une cible sait que vous lancez ce sort, elle peut échouer volontairement à son jet si elle souhaite être observée.\n\nConnaissance - modificateur au jet\n\nIndirecte (vous avez entendu parler de la cible) - +5\n\nDirecte (vous avez rencontré la cible) - +0\nIntime (vous connaissez bien la cible) - -5\n\nLien - modificateur au jet\n\nPortrait ou image - -2\n\nPossession ou vêtement - -4\n\nPartie du corps, mèche de cheveux, morceau d'ongle ou autre - -10\n\nEn cas de réussite, la cible n'est pas affectée, et vous ne pouvez plus utiliser ce sort contre elle pendant 24 heures.\n\nEn cas d'échec, le sort crée un capteur invisible à 3 mètres ou moins de la cible. Vous pouvez voir et entendre à travers le capteur comme si vous y étiez. Le capteur se déplace avec la cible et reste à 3 mètres ou moins d'elle pour la durée du sort. Une créature capable de voir les objets invisibles voit le capteur comme un orbe lumineux de la taille de votre poing environ.\n\nAu lieu de cibler une créature, vous pouvez choisir comme cible de ce sort un lieu que vous avez déjà vu. Dans ce cas, le capteur apparaît à cet endroit et ne se déplace pas."
+ },
  "Animal Shapes": {
   "School": "Transmutation",
   "Classes": [
@@ -3243,16 +3449,6 @@
   "Duration": "Instantanée",
   "Components": "V, S"
  },
- "Flame Strike": {
-  "School": "Évocation",
-  "Classes": [
-   "Clerc"
-  ],
-  "CastingTime": "1 action",
-  "Range": "18 mètres",
-  "Duration": "Instantanée",
-  "Components": "V, S, M (pinch of sulfur)"
- },
  "Flesh to Stone": {
   "School": "Transmutation",
   "Classes": [
@@ -3311,20 +3507,6 @@
   "Duration": "Concentration, jusqu'à 1 minute",
   "Components": "V, S, M (a diamond worth at least 5,000 gp)"
  },
- "Geas": {
-  "School": "Enchantement",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Druide",
-   "Paladin",
-   "Magicien"
-  ],
-  "CastingTime": "1 minute",
-  "Range": "18 mètres",
-  "Duration": "30 jours",
-  "Components": "V"
- },
  "Glibness": {
   "School": "Transmutation",
   "Classes": [
@@ -3347,18 +3529,6 @@
   "Duration": "Concentration, jusqu'à 1 minute",
   "Components": "V, S, M (a glass or crystal bead that shatters when the spell ends)"
  },
- "Greater Restoration": {
-  "School": "Abjuration",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Druide"
-  ],
-  "CastingTime": "1 action",
-  "Range": "Contact",
-  "Duration": "Instantanée",
-  "Components": "V, S, M (diamond dust worth 100 gp, which the spell consumes)"
- },
  "Guards and Wards": {
   "School": "Abjuration",
   "Classes": [
@@ -3369,16 +3539,6 @@
   "Range": "Contact",
   "Duration": "24 heures",
   "Components": "V, S, M (burning incense, a small measure of brimstone and oil, a knotted string, a small amount of umber hulk blood, and a small silver rod worth at least 10 gp)"
- },
- "Hallow": {
-  "School": "Évocation",
-  "Classes": [
-   "Clerc"
-  ],
-  "CastingTime": "24 heures",
-  "Range": "Contact",
-  "Duration": "Jusqu'à dissipation",
-  "Components": "V, S, M (herbs, oils, and incense worth at least 1,000 gp, which the spell consumes)"
  },
  "Harm": {
   "School": "Nécromancie",
@@ -3412,19 +3572,6 @@
   "Duration": "Instantanée",
   "Components": "V, S, M (a gem-encrusted bowl worth at least 1,000 gp, which the spell consumes)"
  },
- "Hold Monster": {
-  "School": "Enchantement",
-  "Classes": [
-   "Barde",
-   "Ensorceleur",
-   "Occultiste",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "27 mètres",
-  "Duration": "Concentration, jusqu'à 1 minute",
-  "Components": "V, S, M (a small, straight piece of iron)"
- },
  "Holy Aura": {
   "School": "Abjuration",
   "Classes": [
@@ -3457,30 +3604,6 @@
   "Duration": "Concentration, jusqu'à 1 minute",
   "Components": "V, S"
  },
- "Insect Plague": {
-  "School": "Invocation",
-  "Classes": [
-   "Clerc",
-   "Druide",
-   "Ensorceleur"
-  ],
-  "CastingTime": "1 action",
-  "Range": "90 mètres",
-  "Duration": "Concentration, jusqu'à 10 minutes",
-  "Components": "V, S, M (a few grains of sugar, some kernels of grain, and a smear of fat)"
- },
- "Legend Lore": {
-  "School": "Divination",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Magicien"
-  ],
-  "CastingTime": "10 minutes",
-  "Range": "Personnelle",
-  "Duration": "Instantanée",
-  "Components": "V, S, M (incense worth at least 250 gp, which the spell consumes, and four ivory strips worth at least 50 gp each)"
- },
  "Magic Jar": {
   "School": "Nécromancie",
   "Classes": [
@@ -3490,18 +3613,6 @@
   "Range": "Personnelle",
   "Duration": "Jusqu'à dissipation",
   "Components": "V, S, M (a gem, crystal, reliquary, or some other ornamental container worth at least 500 gp)"
- },
- "Mass Cure Wounds": {
-  "School": "Évocation",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Druide"
-  ],
-  "CastingTime": "1 action",
-  "Range": "18 mètres",
-  "Duration": "Instantanée",
-  "Components": "V, S"
  },
  "Mass Heal": {
   "School": "Évocation",
@@ -3570,28 +3681,6 @@
   "Duration": "10 jours",
   "Components": "V, S"
  },
- "Mislead": {
-  "School": "Illusion",
-  "Classes": [
-   "Barde",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "Personnelle",
-  "Duration": "Concentration, jusqu'à 1 heure",
-  "Components": "S"
- },
- "Modify Memory": {
-  "School": "Enchantement",
-  "Classes": [
-   "Barde",
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "9 mètres",
-  "Duration": "Concentration, jusqu'à 1 minute",
-  "Components": "V, S"
- },
  "Magnificent Mansion": {
   "School": "Invocation",
   "Classes": [
@@ -3647,16 +3736,6 @@
   "Duration": "Concentration, jusqu'à 1 minute",
   "Components": "V"
  },
- "Passwall": {
-  "School": "Transmutation",
-  "Classes": [
-   "Magicien"
-  ],
-  "CastingTime": "1 action",
-  "Range": "9 mètres",
-  "Duration": "1 heure",
-  "Components": "V, S, M (a pinch of sesame seeds)"
- },
  "Planar Ally": {
   "School": "Invocation",
   "Classes": [
@@ -3666,19 +3745,6 @@
   "Range": "18 mètres",
   "Duration": "Instantanée",
   "Components": "V, S"
- },
- "Planar Binding": {
-  "School": "Abjuration",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Druide",
-   "Magicien"
-  ],
-  "CastingTime": "1 heure",
-  "Range": "18 mètres",
-  "Duration": "24 heures",
-  "Components": "V, S, M (a jewel worth at least 1,000 gp, which the spell consumes)"
  },
  "Plane Shift": {
   "School": "Invocation",
@@ -3763,18 +3829,6 @@
   "Duration": "Concentration, jusqu'à 1 jour",
   "Components": "V, S, M (a small replica of you made from materials worth at least 5 gp)"
  },
- "Raise Dead": {
-  "School": "Nécromancie",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Paladin"
-  ],
-  "CastingTime": "1 heure",
-  "Range": "Contact",
-  "Duration": "Instantanée",
-  "Components": "V, S, M (a diamond worth at least 500 gp, which the spell consumes)"
- },
  "Telepathic Bond": {
   "School": "Divination",
   "Classes": [
@@ -3796,16 +3850,6 @@
   "Range": "Contact",
   "Duration": "1 heure",
   "Components": "V, S, M (a prayer wheel and holy water)"
- },
- "Reincarnate": {
-  "School": "Transmutation",
-  "Classes": [
-   "Druide"
-  ],
-  "CastingTime": "1 heure",
-  "Range": "Contact",
-  "Duration": "Instantanée",
-  "Components": "V, S, M (rare oils and unguents worth at least 1,000 gp, which the spell consumes)"
  },
  "Resurrection": {
   "School": "Nécromancie",
@@ -3829,20 +3873,6 @@
   "Range": "30 mètres",
   "Duration": "Concentration, jusqu'à 1 minute",
   "Components": "V, S, M (a lodestone and iron filings)"
- },
- "Scrying": {
-  "School": "Divination",
-  "Classes": [
-   "Barde",
-   "Clerc",
-   "Druide",
-   "Occultiste",
-   "Magicien"
-  ],
-  "CastingTime": "10 minutes",
-  "Range": "Personnelle",
-  "Duration": "Concentration, jusqu'à 10 minutes",
-  "Components": "V, S, M (a focus worth at least 1,000 gp, such as a crystal ball, a silver mirror, or a font filled with holy water)"
  },
  "Seeming": {
   "School": "Illusion",
