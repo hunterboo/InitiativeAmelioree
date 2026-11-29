@@ -1,0 +1,45 @@
+{
+  // Use IntelliSense to learn about possible Node.js debug attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Develop Improved Initiative",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "autoAttachChildProcesses": true,
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Run Improved Initiative Server",
+      "program": "${workspaceRoot}\\server\\server.js",
+      "runtimeVersion": "18.15.0",
+      "autoAttachChildProcesses": true,
+      "outFiles": [],
+      "env": {
+        "NODE_ENV": "development",
+        "BASE_URL": "http://localhost:3000",
+        "PATREON_URL": "https://api.patreon.com/campaigns/716070/posts",
+        "DEFAULT_ACCOUNT_LEVEL": "free",
+        //"DEFAULT_ACCOUNT_LEVEL": "epicinitiative",
+        "PORT": "3001",
+        "SKIP_OPEN5E_API": "1"
+      }
+    },
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug Tests for this File",
+      "program": "${workspaceRoot}/node_modules/jest/bin/jest",
+      "args": ["-i", "${fileBasenameNoExtension}"],
+      "internalConsoleOptions": "openOnSessionStart",
+      "outFiles": ["${fileDirname}"]
+    }
+  ]
+}
