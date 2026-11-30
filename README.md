@@ -1,12 +1,9 @@
-> **Initiative Améliorée** : version française et locale de ce projet. Mode d'emploi en français : [LISEZ-MOI.md](./LISEZ-MOI.md).
+_Suivi de combat pour Dungeons & Dragons (D&D) 5e édition_
 
-# improved-initiative
+L'application officielle « Improved Initiative » est disponible à l'adresse suivante : https://improvedinitiative.app/
+Vous pouvez donner pour soutenir le projet sur le Patreon du projet initial https://www.patreon.com/improvedinitiative.
 
-_Combat tracker for Dungeons and Dragons (D&amp;D) 5th Edition_
-
-The official Improved Initiative app lives at https://improvedinitiative.app/
-
-## Local Development
+# **Initiative Améliorée** : version française et locale du projet ImprovedUI. Mode d'emploi en français : [LISEZ-MOI.md](./LISEZ-MOI.md).
 
 ### Requirements
 
